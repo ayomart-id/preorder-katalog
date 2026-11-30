@@ -1,0 +1,228 @@
+{
+  "diperbarui": "2026-11-25T11:45:00+07:00",
+  "toko": {
+    "nama": "Ayomart",
+    "wa": "6285285390206",
+    "formOrder": "https://docs.google.com/forms/d/e/1FAIpQLSc3_zLckJCZIR0JSdH8hTdf_3udFo-OBzHCJG5E-qjg2oSXoA/viewform",
+    "entryBarang": "entry.1986027729",
+    "entryVarian": "entry.891217806",
+    "entryJumlah": "entry.95133750"
+  },
+  "barang": [
+    {
+      "kode": "FIG-002",
+      "contoh": true,
+      "status": "Tayang",
+      "kategori": "Figure",
+      "nama": "Figure Genshin Impact Seri Academy's Light and Shadow Poetry (Pop Mart)",
+      "deskripsi": "Figure blind box resmi Pop Mart x Genshin Impact dengan tema seragam akademi. Detail cat rapi, ukuran pas untuk dipajang di meja. Pilih karakter yang kamu mau, tidak perlu untung-untungan blind box.",
+      "harga": 200000,
+      "dp": 100000,
+      "varian": [
+        {
+          "nama": "Furina Eyes on Me",
+          "habis": true
+        },
+        {
+          "nama": "Xiao",
+          "habis": true
+        },
+        {
+          "nama": "Kokomi",
+          "harga": 225000,
+          "dp": 113000,
+          "foto": "assets/foto/fig-002-v-kokomi.webp"
+        },
+        {
+          "nama": "Kaedehara Kazuha",
+          "habis": true
+        },
+        {
+          "nama": "Freminet",
+          "harga": 200000,
+          "dp": 100000,
+          "foto": "assets/foto/fig-002-v-freminet.webp"
+        },
+        {
+          "nama": "Mualani",
+          "habis": true
+        },
+        {
+          "nama": "Bennett",
+          "harga": 200000,
+          "dp": 100000,
+          "foto": "assets/foto/fig-002-v-bennett.webp"
+        },
+        {
+          "nama": "SECRET Furina Waltz",
+          "habis": true
+        },
+        {
+          "nama": "Nilou",
+          "habis": true
+        },
+        {
+          "nama": "Citlali",
+          "harga": 265000,
+          "dp": 133000,
+          "foto": "assets/foto/fig-002-v-citlali.webp"
+        },
+        {
+          "nama": "Kinich",
+          "harga": 300000,
+          "dp": 150000,
+          "foto": "assets/foto/fig-002-v-kinich.webp"
+        },
+        {
+          "nama": "Charlotte",
+          "harga": 200000,
+          "dp": 100000,
+          "foto": "assets/foto/fig-002-v-charlotte.webp"
+        },
+        {
+          "nama": "Bundle Kazuha +1",
+          "harga": 500000,
+          "dp": 250000,
+          "foto": "assets/foto/fig-002-v-bundle-kazuha.webp"
+        },
+        {
+          "nama": "Bundle Kokomi +1",
+          "harga": 400000,
+          "dp": 200000,
+          "foto": "assets/foto/fig-002-v-bundle-kokomi.webp"
+        }
+      ],
+      "kuota": 8,
+      "terisi": 0,
+      "foto": [
+        "assets/foto/fig-002-1.webp",
+        "assets/foto/fig-002-2.webp",
+        "assets/foto/fig-002-3.webp",
+        "assets/foto/fig-002-4.webp"
+      ],
+      "catatan": "Varian bundle berisi 2 figure. Stok tiap karakter terbatas."
+    },
+    {
+      "kode": "MER-002",
+      "contoh": true,
+      "status": "Tayang",
+      "kategori": "Merchandise",
+      "nama": "Gantungan Plush Genshin Impact Seri Winter Cozy",
+      "deskripsi": "Gantungan boneka plush mini karakter Genshin Impact dengan kostum musim dingin yang hangat dan menggemaskan. Produk resmi berlisensi HoYoverse. Cocok digantung di tas atau dipajang di meja.",
+      "harga": 428000,
+      "dp": 214000,
+      "varian": [
+        {
+          "nama": "Klee",
+          "foto": "assets/foto/mer-002-v-klee.webp"
+        },
+        {
+          "nama": "Zhongli",
+          "foto": "assets/foto/mer-002-v-zhongli.webp"
+        },
+        {
+          "nama": "Tartaglia (Childe)",
+          "foto": "assets/foto/mer-002-v-tartaglia.webp"
+        },
+        {
+          "nama": "Neuvillette",
+          "foto": "assets/foto/mer-002-v-neuvillette.webp"
+        },
+        {
+          "nama": "Citlali",
+          "foto": "assets/foto/mer-002-v-citlali.webp"
+        }
+      ],
+      "kuota": 20,
+      "terisi": 0,
+      "foto": [
+        "assets/foto/mer-002-1.webp",
+        "assets/foto/mer-002-2.webp",
+        "assets/foto/mer-002-3.webp",
+        "assets/foto/mer-002-4.webp",
+        "assets/foto/mer-002-5.webp"
+      ],
+      "catatan": "Barang pre-order resmi, baru rilis sekitar Juni 2027, jadi ikut kloter setelah tanggal rilis.",
+      "siapKirim": "2027-06-10"
+    },
+    {
+      "kode": "MER-001",
+      "contoh": true,
+      "status": "Tayang",
+      "kategori": "Merchandise",
+      "nama": "Boneka Plush Chibi Honkai: Star Rail",
+      "deskripsi": "Boneka plush versi chibi, produk resmi berlisensi miHoYo. Bahan lembut, jahitan rapi, cocok dipajang atau dibawa jalan. Pilih karakter favoritmu di bagian varian.",
+      "harga": 375000,
+      "dp": 188000,
+      "varian": [
+        "Dan Heng",
+        "March 7th",
+        "Jing Yuan",
+        "Blade",
+        "Kafka",
+        "Acheron",
+        "Firefly"
+      ],
+      "kuota": 10,
+      "terisi": 3,
+      "foto": [
+        "assets/foto/mer-001-1.webp",
+        "assets/foto/mer-001-2.webp",
+        "assets/foto/mer-001-3.webp",
+        "assets/foto/mer-001-4.webp",
+        "assets/foto/mer-001-5.webp"
+      ],
+      "catatan": "Beberapa karakter masih menunggu jadwal rilis, jadi waktu tiba bisa berbeda per karakter."
+    }
+  ],
+  "kloter": [
+    {
+      "nama": "Kloter 1 2027",
+      "buka": "2026-12-14",
+      "tutup": "2027-01-20",
+      "kirim": "2027-01-30",
+      "tibaAwal": "2027-03-30",
+      "tibaAkhir": "2027-04-30"
+    },
+    {
+      "nama": "Kloter 2 2027",
+      "buka": "2027-02-14",
+      "tutup": "2027-03-20",
+      "kirim": "2027-03-30",
+      "tibaAwal": "2027-05-30",
+      "tibaAkhir": "2027-06-30"
+    },
+    {
+      "nama": "Kloter 3 2027",
+      "buka": "2027-04-14",
+      "tutup": "2027-05-20",
+      "kirim": "2027-05-30",
+      "tibaAwal": "2027-07-30",
+      "tibaAkhir": "2027-08-30"
+    },
+    {
+      "nama": "Kloter 4 2027",
+      "buka": "2027-06-14",
+      "tutup": "2027-07-20",
+      "kirim": "2027-07-30",
+      "tibaAwal": "2027-09-30",
+      "tibaAkhir": "2027-10-30"
+    },
+    {
+      "nama": "Kloter 5 2027",
+      "buka": "2027-08-14",
+      "tutup": "2027-09-20",
+      "kirim": "2027-09-30",
+      "tibaAwal": "2027-11-30",
+      "tibaAkhir": "2027-12-30"
+    },
+    {
+      "nama": "Kloter 6 2027",
+      "buka": "2027-10-14",
+      "tutup": "2027-11-20",
+      "kirim": "2027-11-30",
+      "tibaAwal": "2028-01-30",
+      "tibaAkhir": "2028-02-29"
+    }
+  ]
+}
