@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T15:45:00+07:00",
+ "diperbarui": "2026-12-01T19:00:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -2424,6 +2424,105 @@
    "catatan": "",
    "siapKirim": "",
    "ip": "Honkai: Star Rail"
+  },
+  {
+   "kode": "BOX-001",
+   "status": "Tayang",
+   "kategori": "Blind Box",
+   "ip": "Solo Leveling",
+   "nama": "Blind Box Mini Figure Solo Leveling COSBI (Hot Toys)",
+   "deskripsi": "Mini figure resmi Hot Toys seri COSBI Solo Leveling. Pilih blind box acak (satuan, paket 2 atau 3 isi tidak dobel), satu set box isi 8 dengan peluang dapat Secret, atau karakter pasti. Untuk karakter pasti, kemasan luar sudah dibuka untuk memastikan karakternya; figurenya tetap baru. Produk resmi berlisensi, baru dan bersegel.",
+   "harga": 184000,
+   "dp": 92000,
+   "varian": [
+    {
+     "nama": "Blind Box Acak (1 box)",
+     "harga": 187000,
+     "dp": 94000,
+     "foto": "assets/foto/box-001-v01.webp"
+    },
+    {
+     "nama": "Paket 2 Blind Box Acak (tidak dobel)",
+     "harga": 349000,
+     "dp": 175000,
+     "foto": "assets/foto/box-001-v02.webp"
+    },
+    {
+     "nama": "Paket 3 Blind Box Acak (tidak dobel)",
+     "harga": 529000,
+     "dp": 265000,
+     "foto": "assets/foto/box-001-v03.webp"
+    },
+    {
+     "nama": "1 Set Box Isi 8 (tidak dobel, peluang Secret)",
+     "harga": 1416000,
+     "dp": 708000,
+     "foto": "assets/foto/box-001-v04.webp"
+    },
+    {
+     "nama": "Sung Jinwoo (karakter pasti)",
+     "harga": 273000,
+     "dp": 137000,
+     "foto": "assets/foto/box-001-v05.webp"
+    },
+    {
+     "nama": "Sung Jinwoo Battle Ver. (karakter pasti)",
+     "harga": 285000,
+     "dp": 143000,
+     "foto": "assets/foto/box-001-v06.webp"
+    },
+    {
+     "nama": "Cha Hae-in (karakter pasti)",
+     "harga": 226000,
+     "dp": 113000,
+     "foto": "assets/foto/box-001-v07.webp"
+    },
+    {
+     "nama": "Igris (karakter pasti)",
+     "harga": 214000,
+     "dp": 107000
+    },
+    {
+     "nama": "Fangs (karakter pasti)",
+     "harga": 214000,
+     "dp": 107000,
+     "foto": "assets/foto/box-001-v09.webp"
+    },
+    {
+     "nama": "Iron (karakter pasti)",
+     "harga": 193000,
+     "dp": 97000,
+     "foto": "assets/foto/box-001-v10.webp"
+    },
+    {
+     "nama": "Tank (karakter pasti)",
+     "harga": 184000,
+     "dp": 92000,
+     "foto": "assets/foto/box-001-v11.webp"
+    },
+    {
+     "nama": "Beru (karakter pasti)",
+     "harga": 273000,
+     "dp": 137000,
+     "foto": "assets/foto/box-001-v12.webp"
+    },
+    {
+     "nama": "Secret Sung Jinwoo (karakter pasti)",
+     "harga": 1120000,
+     "dp": 560000,
+     "foto": "assets/foto/box-001-v13.webp",
+     "habis": true
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/box-001-1.webp",
+    "assets/foto/box-001-2.webp",
+    "assets/foto/box-001-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
   }
  ],
  "kloter": [
