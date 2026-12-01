@@ -69,6 +69,15 @@
   .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:none;border:1px solid var(--garis);background:#fff;color:var(--isi);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
+  .ip-baris{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 4px;margin:0 -2px}
+  .ip-baris::-webkit-scrollbar{display:none}
+  .ip{flex:none;display:flex;align-items:center;gap:10px;min-width:150px;height:58px;padding:0 16px 0 8px;border:1.5px solid var(--garis);border-radius:14px;background:#fff;color:var(--judul);font-weight:700;font-size:14px;text-align:left;box-shadow:0 2px 6px rgba(0,47,167,.05)}
+  .ip img.th{width:42px;height:42px;border-radius:10px;object-fit:cover;flex:none;background:var(--biru-pucat)}
+  .ip img.logo{height:40px;max-width:150px;object-fit:contain;margin:0 auto}
+  .ip.logo-saja{padding:0 12px;justify-content:center}
+  .ip small{display:block;font-weight:500;font-size:11px;color:var(--sekunder)}
+  .ip.semua{min-width:auto;padding:0 18px;justify-content:center}
+  .ip[aria-pressed="true"]{border-color:var(--biru);background:var(--biru-pucat);box-shadow:0 0 0 1.5px var(--biru) inset}
   .chip[aria-pressed="true"]{background:var(--biru);border-color:var(--biru);color:#fff}
 
   /* Grid kartu */
@@ -238,6 +247,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="cari" type="search" placeholder="Cari nama atau kode barang" autocomplete="off">
       </label>
+      <div class="ip-baris" role="group" aria-label="Filter seri / IP" id="ipBaris" hidden></div>
       <div class="chips" role="group" aria-label="Filter kategori" id="chips"></div>
     </div>
     <div class="grid" id="grid"></div>
@@ -292,7 +302,7 @@
 <script>
 (function(){
   "use strict";
-  var DATA=null, kategoriAktif="Semua", kataCari="";
+  var DATA=null, kategoriAktif="Semua", ipAktif="Semua", kataCari="";
   var KATEGORI=["Semua","Figure","Merchandise","Kostum cosplay"];
   var $=function(id){return document.getElementById(id)};
 
@@ -405,6 +415,7 @@
     var tiba=DATA.barang.filter(function(b){return b.status==="Barang tiba"});
     var hasil=tayang.filter(function(b){
       if(kategoriAktif!=="Semua"&&b.kategori!==kategoriAktif) return false;
+      if(ipAktif!=="Semua"&&(b.ip||"")!==ipAktif) return false;
       if(q&&(b.nama+" "+b.kode+" "+daftarVarian(b).map(function(v){return v.nama}).join(" ")).toLowerCase().indexOf(q)<0) return false;
       return true;
     }).sort(function(a,b){return (keadaan(b).bisa-keadaan(a).bisa)||((sisaHari(a)||999)-(sisaHari(b)||999))});
@@ -416,6 +427,21 @@
     $("gridTiba").innerHTML=tiba.map(kartu).join("");
   }
 
+  function daftarIP(){
+    var tayang=DATA.barang.filter(function(b){return b.status==="Tayang"||b.status==="PO ditutup"||b.status==="Barang tiba"});
+    var hit={}, foto={};
+    tayang.forEach(function(b){ if(!b.ip) return; hit[b.ip]=(hit[b.ip]||0)+1; if(!foto[b.ip]&&b.foto&&b.foto[0]) foto[b.ip]=b.foto[0]; });
+    var urut=(DATA.ip||[]).map(function(x){return x.nama});
+    return Object.keys(hit).sort(function(a,b){var ia=urut.indexOf(a),ib=urut.indexOf(b);return ((ia<0?999:ia)-(ib<0?999:ib))||(hit[b]-hit[a])})
+      .map(function(n){var m=(DATA.ip||[]).filter(function(x){return x.nama===n})[0]||{};return {nama:n,jumlah:hit[n],logo:m.logo||"",foto:m.foto||foto[n]||"assets/maskot.webp"}});
+  }
+  function tombolIP(){
+    var ips=daftarIP(), el=$("ipBaris");
+    el.hidden=ips.length<2;
+    el.innerHTML='<button class="ip semua" type="button" data-ip="Semua" aria-pressed="'+(ipAktif==="Semua")+'">Semua IP</button>'+
+      ips.map(function(x){return '<button class="ip'+(x.logo?' logo-saja':'')+'" type="button" data-ip="'+esc(x.nama)+'" aria-pressed="'+(x.nama===ipAktif)+'" aria-label="'+esc(x.nama)+'">'+
+        (x.logo?'<img class="logo" src="'+esc(x.logo)+'" alt="">':'<img class="th" src="'+esc(x.foto)+'" alt="" loading="lazy"><span>'+esc(x.nama)+'<small>'+x.jumlah+' barang</small></span>')+'</button>'}).join("");
+  }
   function chips(){
     $("chips").innerHTML=KATEGORI.map(function(k){return '<button class="chip" type="button" aria-pressed="'+(k===kategoriAktif)+'" data-k="'+k+'">'+k+'</button>'}).join("");
   }
@@ -521,7 +547,8 @@
       var t=new Date(DATA.diperbarui);
       $("diperbarui").textContent="Diperbarui "+t.toLocaleDateString("id-ID",{day:"numeric",month:"short",timeZone:"Asia/Jakarta"});
     }
-    bannerKloter(); chips(); render();
+    bannerKloter(); tombolIP(); chips(); render();
+    $("ipBaris").addEventListener("click",function(e){var t=e.target.closest(".ip");if(!t)return;ipAktif=t.dataset.ip;tombolIP();render()});
     $("chips").addEventListener("click",function(e){var t=e.target.closest(".chip");if(!t)return;kategoriAktif=t.dataset.k;chips();render()});
     $("cari").addEventListener("input",function(e){kataCari=e.target.value;render()});
     document.addEventListener("click",function(e){var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});

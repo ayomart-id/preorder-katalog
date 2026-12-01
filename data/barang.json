@@ -311,7 +311,8 @@
     "assets/foto/mer-001-5.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-002",
@@ -664,7 +665,8 @@
     "assets/foto/mer-002-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-003",
@@ -1001,7 +1003,8 @@
     "assets/foto/mer-003-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-004",
@@ -1381,7 +1384,8 @@
     "assets/foto/mer-004-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-005",
@@ -1808,7 +1812,8 @@
     "assets/foto/mer-005-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-006",
@@ -2078,7 +2083,8 @@
     "assets/foto/mer-006-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-007",
@@ -2217,7 +2223,8 @@
     "assets/foto/mer-007-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-008",
@@ -2267,7 +2274,8 @@
     "assets/foto/mer-008-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Genshin Impact"
   },
   {
    "kode": "MER-009",
@@ -2414,7 +2422,8 @@
     "assets/foto/mer-009-3.webp"
    ],
    "catatan": "",
-   "siapKirim": ""
+   "siapKirim": "",
+   "ip": "Honkai: Star Rail"
   }
  ],
  "kloter": [
@@ -2465,6 +2474,16 @@
    "kirim": "2027-11-30",
    "tibaAwal": "2028-01-30",
    "tibaAkhir": "2028-02-29"
+  }
+ ],
+ "ip": [
+  {
+   "nama": "Genshin Impact",
+   "logo": ""
+  },
+  {
+   "nama": "Honkai: Star Rail",
+   "logo": ""
   }
  ]
 }
