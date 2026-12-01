@@ -75,7 +75,23 @@
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
   @media (min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}}
   @media (min-width:980px){.grid{grid-template-columns:repeat(4,1fr)}}
-  .kartu{background:#fff;border-radius:var(--r-sedang);overflow:hidden;border:1px solid #EEF2FC;display:flex;flex-direction:column;text-align:left;padding:0;color:inherit;transition:transform .15s,box-shadow .15s}
+  .kartu{position:relative;background:#fff;border-radius:18px;border:1px solid #EEF2FC;display:flex;flex-direction:column;text-align:left;padding:10px 10px 14px;color:inherit;transition:transform .15s,box-shadow .15s;box-shadow:0 2px 10px rgba(40,40,40,.04)}
+  .k-foto{position:relative;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px;aspect-ratio:1;border-radius:10px;overflow:hidden;background:#E6EBF7;border:1px solid #E6EBF7}
+  .k-foto img{width:100%;height:100%;object-fit:cover;display:block;background:#fff}
+  .k-foto img:first-child{grid-row:1/3}
+  .k-foto.satu{grid-template-columns:1fr;grid-template-rows:1fr}
+  .k-foto.satu img:first-child{grid-row:auto}
+  .k-foto .lencana{left:auto;right:6px;top:auto;bottom:6px;font-size:10px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  .k-logo{position:absolute;left:-2px;top:-2px;z-index:2;width:42px;height:46px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#5B5E66;display:grid;place-items:center}
+  .k-logo i{width:36px;height:40px;clip-path:inherit;background:#fff url(assets/maskot.webp) center/78% no-repeat;display:block}
+  .k-kode{align-self:flex-start;position:relative;margin:12px 0 2px 10px;padding:3px 12px 3px 16px;background:#F5B800;color:#fff;font-family:var(--angka);font-size:13px;line-height:1.2;letter-spacing:.3px;transform:skewX(-8deg);border-radius:3px;box-shadow:3px 0 0 #B57CF2;text-shadow:0 1px 1px rgba(120,80,0,.45)}
+  .k-kode svg{position:absolute;left:-13px;top:50%;width:20px;height:28px;transform:translateY(-50%) skewX(8deg)}
+  .k-nama{margin-top:6px;font-weight:700;font-size:15px;line-height:1.3;color:var(--judul);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+  .k-tiba{font-size:12.5px;color:var(--sekunder);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .k-harga{font-family:var(--angka);color:var(--biru);font-size:19px;line-height:1.1;margin-top:12px}
+  .k-harga small{font-family:var(--font);font-size:11px;color:var(--sekunder)}
+  .k-dp{font-size:13px;color:var(--sekunder);margin-top:3px}
+  @media (max-width:420px){.k-nama{font-size:13.5px}.k-harga{font-size:16px}.k-kode{font-size:11.5px}.k-logo{width:34px;height:38px}.k-logo i{width:29px;height:33px}}
   .kartu:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,47,167,.10)}
   .kartu:focus-visible{outline:3px solid var(--biru-muda);outline-offset:2px}
   .foto{position:relative;aspect-ratio:1;background:var(--biru-pucat)}
@@ -365,20 +381,22 @@
     return u;
   }
 
+  var PETIR='<svg viewBox="0 0 20 28" aria-hidden="true"><path d="M12 0 1 16h7l-3 12L19 10h-7l3-10z" fill="#B57CF2"/><path d="M12 0 1 16h7l-1 4L19 10h-7l3-10z" fill="#D7B4FF"/></svg>';
   function kartu(b){
-    var k=keadaan(b), persen=b.kuota?Math.min(100,Math.round(b.terisi/b.kuota*100)):0;
-    var slot=b.kuota?('<div class="bar'+(b.kuota-b.terisi<=2?' hampir':'')+'"><i style="width:'+persen+'%"></i></div>'):"";
-    var kanan=b.kuota?(b.terisi+"/"+b.kuota+" slot"):"Slot bebas";
-    var sisa=teksSisa(b), h=sisaHari(b);
-    return '<button class="kartu" type="button" data-kode="'+esc(b.kode)+'" aria-label="'+esc(b.nama)+', '+(rentang(b).beda?'mulai ':'')+esc(rp(rentang(b).min))+'">'+
-      '<div class="foto"><img loading="lazy" src="'+esc(b.foto[0]||"assets/maskot.webp")+'" alt="" referrerpolicy="no-referrer">'+
-      '<span class="lencana '+k.kelas+'">'+esc(k.teks)+'</span>'+(b.contoh?'<span class="lencana contoh">CONTOH</span>':'')+'</div>'+
-      '<div class="badan"><span class="kode">'+esc(b.kode)+'</span><span class="nama">'+esc(b.nama)+'</span>'+
-      (function(){var r=rentang(b);return r.beda?'<span class="harga"><small>mulai </small>'+esc(rp(r.min))+'</span><span class="dp">DP mulai '+esc(rp(r.dpMin))+'</span>':'<span class="harga">'+esc(rp(b.harga))+'</span><span class="dp">DP '+esc(rp(b.dp))+'</span>'})()+
-      (function(){var vs=daftarVarian(b),n=vs.filter(function(v){return !v.habis}).length;return vs.length>1?'<span class="jml-varian">'+(n<vs.length?n+' dari '+vs.length+' varian tersedia':vs.length+' varian')+'</span>':''})()+
-      (b.status==="Barang tiba"?'':'<span class="eta">Tiba ± '+esc(rentangTiba(kloterBarang(b)))+'</span>')+
-      (b.status==="Barang tiba"?'':'<div class="meta"><span class="'+(h!==null&&h<=3&&h>=0?'mendesak':'')+'">'+esc(sisa)+'</span><span>'+esc(kanan)+'</span></div>'+slot)+
-      '</div></button>';
+    var k=keadaan(b), r=rentang(b), f=(b.foto||[]).slice(0,3);
+    if(!f.length) f=["assets/maskot.webp"];
+    var tiga=f.length>=3;
+    var tiba=b.status==="Barang tiba"?"Sudah tiba, siap dikirim":"Tiba "+rentangTiba(kloterBarang(b));
+    return '<button class="kartu" type="button" data-kode="'+esc(b.kode)+'" aria-label="'+esc(b.nama)+', '+(r.beda?'mulai ':'')+esc(rp(r.min))+'">'+
+      '<span class="k-logo" aria-hidden="true"><i></i></span>'+
+      '<div class="k-foto'+(tiga?'':' satu')+'">'+(tiga?f:[f[0]]).map(function(x,i){return '<img loading="lazy" src="'+esc(x)+'" alt="" referrerpolicy="no-referrer">'}).join("")+
+        '<span class="lencana '+k.kelas+'">'+esc(k.teks)+'</span>'+(b.contoh?'<span class="lencana contoh">CONTOH</span>':'')+'</div>'+
+      '<span class="k-kode">'+PETIR+esc(b.kode)+'</span>'+
+      '<span class="k-nama">'+esc(b.nama)+'</span>'+
+      '<span class="k-tiba">'+esc(tiba)+'</span>'+
+      '<span class="k-harga">'+(r.beda?'<small>mulai </small>':'')+'IDR '+esc(rp(r.min).replace(/^Rp\s?/,""))+'</span>'+
+      '<span class="k-dp">DP '+(r.beda?'mulai ':'')+'IDR '+esc(rp(r.beda?r.dpMin:b.dp).replace(/^Rp\s?/,""))+'</span>'+
+      '</button>';
   }
 
   function render(){
