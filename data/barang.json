@@ -2479,11 +2479,11 @@
  "ip": [
   {
    "nama": "Genshin Impact",
-   "logo": ""
+   "logo": "assets/ip/genshin-impact.webp"
   },
   {
    "nama": "Honkai: Star Rail",
-   "logo": ""
+   "logo": "assets/ip/honkai-star-rail.webp"
   }
  ]
 }
