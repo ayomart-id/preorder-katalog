@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T12:00:00+07:00",
+ "diperbarui": "2026-12-01T15:45:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -22,243 +22,294 @@
      "nama": "Phone Holder Kinich",
      "harga": 133000,
      "dp": 67000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v01.webp"
     },
     {
      "nama": "Badge Persegi Kinich (Pesta Musim Panas)",
      "harga": 83000,
-     "dp": 42000
+     "dp": 42000,
+     "foto": "assets/foto/mer-001-v02.webp"
     },
     {
      "nama": "Badge Reflektif Kinich (Kesan Tema, 58 mm)",
      "harga": 65000,
      "dp": 33000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v03.webp"
     },
     {
      "nama": "Tali HP Karakter Kinich (Kesan Tema)",
      "harga": 85000,
-     "dp": 43000
+     "dp": 43000,
+     "foto": "assets/foto/mer-001-v04.webp"
     },
     {
      "nama": "Badge Kinich (Ulang Tahun 2025, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-001-v05.webp"
     },
     {
      "nama": "Badge Kinich (Jejak Lukisan Indah, 75 mm)",
      "harga": 65000,
      "dp": 33000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v06.webp"
     },
     {
      "nama": "Badge + Pelindung Badge Kinich (Fantasi Malam Sunyi)",
      "harga": 65000,
-     "dp": 33000
+     "dp": 33000,
+     "foto": "assets/foto/mer-001-v07.webp"
     },
     {
      "nama": "Badge Kinich (Kotak Kenangan, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-001-v08.webp"
     },
     {
      "nama": "Badge Kinich (Natlan, Tema, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-001-v09.webp"
     },
     {
      "nama": "Badge Kinich (PV Karakter, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-001-v10.webp"
     },
     {
      "nama": "Badge Kinich (Tema, 58 mm)",
      "harga": 47000,
-     "dp": 24000
+     "dp": 24000,
+     "foto": "assets/foto/mer-001-v11.webp"
     },
     {
      "nama": "Badge Kinich Model B (Tema, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-001-v12.webp"
     },
     {
      "nama": "Badge Kinich (Stiker Chibi, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-001-v13.webp"
     },
     {
      "nama": "Badge Kinich (Anekdot, 58 mm)",
      "harga": 41000,
      "dp": 21000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v14.webp"
     },
     {
      "nama": "Badge Kinich (Bukti Keberanian, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-001-v15.webp"
     },
     {
      "nama": "Badge Kinich (Kenangan Jalan Bintang, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-001-v16.webp"
     },
     {
      "nama": "Badge Kinich (Preview Versi, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v17.webp"
     },
     {
      "nama": "Kartu Transparan Kinich (Preview Versi)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-001-v18.webp"
     },
     {
      "nama": "Tiket Laser Kinich (Jejak Lukisan Indah)",
      "harga": 62000,
      "dp": 31000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v19.webp"
     },
     {
      "nama": "Photo Card (isi 3) Kinich (PV Karakter)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-001-v20.webp"
     },
     {
      "nama": "Buku Spiral Kinich (Stiker Chibi)",
      "harga": 70000,
-     "dp": 35000
+     "dp": 35000,
+     "foto": "assets/foto/mer-001-v21.webp"
     },
     {
      "nama": "Gantungan Akrilik Kinich (Stiker Chibi)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-001-v22.webp"
     },
     {
      "nama": "Shikishi Kinich (Anekdot)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-001-v23.webp"
     },
     {
      "nama": "Kartu Lenticular dengan Klip Kinich (Bukti Keberanian)",
      "harga": 89000,
-     "dp": 45000
+     "dp": 45000,
+     "foto": "assets/foto/mer-001-v24.webp"
     },
     {
      "nama": "Pajangan Akrilik Quicksand Kinich (Anekdot)",
      "harga": 148000,
-     "dp": 74000
+     "dp": 74000,
+     "foto": "assets/foto/mer-001-v25.webp"
     },
     {
      "nama": "Tiket Tarik Kinich (Berangkat ke Negeri Api)",
      "harga": 149000,
-     "dp": 75000
+     "dp": 75000,
+     "foto": "assets/foto/mer-001-v26.webp"
     },
     {
      "nama": "Standee Kinich (Natlan, Tema)",
      "harga": 178000,
      "dp": 89000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v27.webp"
     },
     {
      "nama": "Standee Kinich (Natlan Membara)",
      "harga": 235000,
-     "dp": 118000
+     "dp": 118000,
+     "foto": "assets/foto/mer-001-v28.webp"
     },
     {
      "nama": "Gantungan Chibi Kinich (Natlan Membara)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-001-v29.webp"
     },
     {
      "nama": "Gantungan Akrilik Tema Kinich",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-001-v30.webp"
     },
     {
      "nama": "Cermin Gantung Kinich (Berangkat ke Negeri Api)",
      "harga": 133000,
-     "dp": 67000
+     "dp": 67000,
+     "foto": "assets/foto/mer-001-v31.webp"
     },
     {
      "nama": "Tas Serbaguna Awan Kinich (Bisikan Mimpi Manis)",
      "harga": 243000,
      "dp": 122000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v32.webp"
     },
     {
      "nama": "Badge Kinich (Berangkat ke Negeri Api)",
      "harga": 59000,
      "dp": 30000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v33.webp"
     },
     {
      "nama": "Standee Akrilik Kecil Kinich (Kenangan Jalan Bintang)",
      "harga": 112000,
      "dp": 56000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v34.webp"
     },
     {
      "nama": "Lukisan Akrilik Tebal Kinich (PV Karakter)",
      "harga": 232000,
-     "dp": 116000
+     "dp": 116000,
+     "foto": "assets/foto/mer-001-v35.webp"
     },
     {
      "nama": "Gantungan Plush Kinich (Bisikan Mimpi Manis)",
      "harga": 287000,
-     "dp": 144000
+     "dp": 144000,
+     "foto": "assets/foto/mer-001-v36.webp"
     },
     {
      "nama": "Boneka Plush Kinich (Bisikan Mimpi Manis)",
      "harga": 351000,
-     "dp": 176000
+     "dp": 176000,
+     "foto": "assets/foto/mer-001-v37.webp"
     },
     {
      "nama": "Notepad Chibi Kinich (Natlan Membara)",
      "harga": 70000,
-     "dp": 35000
+     "dp": 35000,
+     "foto": "assets/foto/mer-001-v38.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal Chibi Kinich (Natlan Membara)",
      "harga": 148000,
-     "dp": 74000
+     "dp": 74000,
+     "foto": "assets/foto/mer-001-v39.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal Kinich (Natlan Membara, Ilustrasi)",
      "harga": 268000,
-     "dp": 134000
+     "dp": 134000,
+     "foto": "assets/foto/mer-001-v40.webp"
     },
     {
      "nama": "Bingkai Akrilik Penyimpan Badge Kinich",
      "harga": 166000,
      "dp": 83000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v41.webp"
     },
     {
      "nama": "Gantungan Akrilik Kinich (PV Karakter)",
      "harga": 123000,
      "dp": 62000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-001-v42.webp"
     },
     {
      "nama": "Gift Box Set Kinich (Ulang Tahun, badge, shikishi, surat)",
      "harga": 216000,
-     "dp": 108000
+     "dp": 108000,
+     "foto": "assets/foto/mer-001-v43.webp"
     },
     {
      "nama": "Set Arsip Kinich (Kotak Kenangan, pelindung, photo card, halaman arsip, polaroid)",
      "harga": 234000,
-     "dp": 117000
+     "dp": 117000,
+     "foto": "assets/foto/mer-001-v44.webp"
     },
     {
      "nama": "Tatakan Gelas Akrilik Tebal Kinich (Ulang Tahun 2025)",
      "harga": 172000,
-     "dp": 86000
+     "dp": 86000,
+     "foto": "assets/foto/mer-001-v45.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-001-1.webp",
+    "assets/foto/mer-001-2.webp",
+    "assets/foto/mer-001-3.webp",
+    "assets/foto/mer-001-4.webp",
+    "assets/foto/mer-001-5.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -274,288 +325,344 @@
     {
      "nama": "Kartu Pos (Tempat Kembali Bulan)",
      "harga": 62000,
-     "dp": 31000
+     "dp": 31000,
+     "foto": "assets/foto/mer-002-v01.webp"
     },
     {
      "nama": "Tali HP dengan Cermin Akrilik Mini Columbina (Perjalanan Mimpi Bintang)",
      "harga": 204000,
-     "dp": 102000
+     "dp": 102000,
+     "foto": "assets/foto/mer-002-v02.webp"
     },
     {
      "nama": "Rangkaian Badge Model Tanghulu Chibi Columbina (Perjalanan Mimpi Bintang)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-002-v03.webp"
     },
     {
      "nama": "Kipas Lipat Columbina (Perjalanan Mimpi Bintang)",
      "harga": 103000,
-     "dp": 52000
+     "dp": 52000,
+     "foto": "assets/foto/mer-002-v04.webp"
     },
     {
      "nama": "Badge Columbina (Perjalanan Mimpi Bintang, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-002-v05.webp"
     },
     {
      "nama": "Stempel Kayu dalam Kaleng Columbina (Perjalanan Mimpi Bintang)",
      "harga": 163000,
-     "dp": 82000
+     "dp": 82000,
+     "foto": "assets/foto/mer-002-v06.webp"
     },
     {
      "nama": "Standee Multi-slot Columbina (Perjalanan Mimpi Bintang)",
      "harga": 202000,
-     "dp": 101000
+     "dp": 101000,
+     "foto": "assets/foto/mer-002-v07.webp"
     },
     {
      "nama": "Shikishi Akrilik Columbina (Cahaya Bulan yang Sirna)",
      "harga": 166000,
      "dp": 83000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v08.webp"
     },
     {
      "nama": "Tiket Laser (isi 3) Columbina",
      "harga": 113000,
-     "dp": 57000
+     "dp": 57000,
+     "foto": "assets/foto/mer-002-v09.webp"
     },
     {
      "nama": "Buku Stiker (Malam Doa Bulan)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-002-v10.webp"
     },
     {
      "nama": "Badge Columbina (Stiker Chibi, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-002-v11.webp"
     },
     {
      "nama": "Badge Columbina (Nod-Krai, 75 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-002-v12.webp"
     },
     {
      "nama": "Badge Columbina (Musafir di Malam Musim Dingin, 58 mm)",
      "harga": 62000,
-     "dp": 31000
+     "dp": 31000,
+     "foto": "assets/foto/mer-002-v13.webp"
     },
     {
      "nama": "Badge Columbina (Tema, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v14.webp"
     },
     {
      "nama": "Badge Columbina (Lagu Bulan Hampa, Tema)",
      "harga": 53000,
      "dp": 27000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v15.webp"
     },
     {
      "nama": "Badge Columbina (Puisi Malam Utara, 58 mm)",
      "harga": 56000,
-     "dp": 28000
+     "dp": 28000,
+     "foto": "assets/foto/mer-002-v16.webp"
     },
     {
      "nama": "Badge Columbina (Berkah Bulan Baru, 75 mm)",
      "harga": 59000,
      "dp": 30000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v17.webp"
     },
     {
      "nama": "Badge Tin Columbina (Teater Meja)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-002-v18.webp"
     },
     {
      "nama": "Standee Akrilik Columbina (Teater Meja)",
      "harga": 214000,
-     "dp": 107000
+     "dp": 107000,
+     "foto": "assets/foto/mer-002-v19.webp"
     },
     {
      "nama": "Badge Jumbo (Ulang Tahun ke-5, 150 mm)",
      "harga": 138000,
-     "dp": 69000
+     "dp": 69000,
+     "foto": "assets/foto/mer-002-v20.webp"
     },
     {
      "nama": "Badge Columbina (Karnaval 2026)",
      "harga": 65000,
-     "dp": 33000
+     "dp": 33000,
+     "foto": "assets/foto/mer-002-v21.webp"
     },
     {
      "nama": "Badge Columbina (Ulang Tahun ke-5, 65 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-002-v22.webp"
     },
     {
      "nama": "Badge Cermin Columbina (Ulang Tahun Genshin)",
      "harga": 70000,
-     "dp": 35000
+     "dp": 35000,
+     "foto": "assets/foto/mer-002-v23.webp"
     },
     {
      "nama": "Standee Columbina (Nod-Krai, Tema)",
      "harga": 205000,
      "dp": 103000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v24.webp"
     },
     {
      "nama": "Standee Columbina (Ulang Tahun ke-5)",
      "harga": 232000,
      "dp": 116000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v25.webp"
     },
     {
      "nama": "Shikishi Lipat Columbina (Berkah Bulan Baru)",
      "harga": 151000,
      "dp": 76000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v26.webp"
     },
     {
      "nama": "Shikishi Akrilik Columbina (Musafir di Malam Musim Dingin)",
      "harga": 195000,
      "dp": 98000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v27.webp"
     },
     {
      "nama": "Set Tiket & Kartu Kenangan Columbina (Ulang Tahun Genshin)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-002-v28.webp"
     },
     {
      "nama": "Boneka Plush Duduk Columbina",
      "harga": 869000,
      "dp": 435000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v29.webp"
     },
     {
      "nama": "Bantal Columbina (Ulang Tahun Genshin, sarung + isi)",
      "harga": 300000,
      "dp": 150000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v30.webp"
     },
     {
      "nama": "Gantungan Putar Columbina (Karnaval 2026)",
      "harga": 156000,
      "dp": 78000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v31.webp"
     },
     {
      "nama": "Gantungan Akrilik Columbina (Tema)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-002-v32.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal Columbina (Balada Malam Bulan)",
      "harga": 145000,
      "dp": 73000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v33.webp"
     },
     {
      "nama": "Gantungan Pajangan Akrilik Columbina (Lagu Bulan Hampa)",
      "harga": 112000,
      "dp": 56000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v34.webp"
     },
     {
      "nama": "Standee Magnet Columbina Model B (Berkah Bulan Baru)",
      "harga": 118000,
      "dp": 59000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v35.webp"
     },
     {
      "nama": "Set Standee Columbina (Karnaval 2026)",
      "harga": 268000,
      "dp": 134000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v36.webp"
     },
     {
      "nama": "Standee Columbina (Berkah Bulan Baru)",
      "harga": 208000,
      "dp": 104000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v37.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal (Lagu Bulan Hampa, Tema)",
      "harga": 232000,
      "dp": 116000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v38.webp"
     },
     {
      "nama": "Pajangan Quicksand Columbina (Berkah Bulan Baru)",
      "harga": 208000,
      "dp": 104000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v39.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal Columbina (Puisi Malam Utara)",
      "harga": 265000,
      "dp": 133000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v40.webp"
     },
     {
      "nama": "Gift Box Segel Lilin Columbina (Karnaval 2026)",
      "harga": 362000,
      "dp": 181000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v41.webp"
     },
     {
      "nama": "Tongkat Foto (Karnaval 2026)",
      "harga": 97000,
      "dp": 49000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-002-v42.webp"
     },
     {
      "nama": "Badge Columbina Model A (Kisah Bersama Bulan)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-002-v43.webp"
     },
     {
      "nama": "Badge Columbina Model B (Kisah Bersama Bulan)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-002-v44.webp"
     },
     {
      "nama": "Badge Columbina Model C (Kisah Bersama Bulan)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-002-v45.webp"
     },
     {
      "nama": "Set Kartu Kenangan Columbina Model A (Kisah Bersama Bulan)",
      "harga": 126000,
-     "dp": 63000
+     "dp": 63000,
+     "foto": "assets/foto/mer-002-v46.webp"
     },
     {
      "nama": "Set Kartu Kenangan Columbina Model B (Kisah Bersama Bulan)",
      "harga": 126000,
-     "dp": 63000
+     "dp": 63000,
+     "foto": "assets/foto/mer-002-v47.webp"
     },
     {
      "nama": "Set Kartu Kenangan Columbina Model C (Kisah Bersama Bulan)",
      "harga": 126000,
-     "dp": 63000
+     "dp": 63000,
+     "foto": "assets/foto/mer-002-v48.webp"
     },
     {
      "nama": "Sticky Note Berdiri Columbina (Stiker Chibi, Nod-Krai)",
      "harga": 103000,
-     "dp": 52000
+     "dp": 52000,
+     "foto": "assets/foto/mer-002-v49.webp"
     },
     {
      "nama": "Badge Columbina (Fatui Curahan Bulan)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-002-v50.webp"
     },
     {
      "nama": "Set Card Holder Koleksi Columbina (Curahan Bulan)",
      "harga": 123000,
-     "dp": 62000
+     "dp": 62000,
+     "foto": "assets/foto/mer-002-v51.webp"
     },
     {
      "nama": "Pajangan Lenticular dengan Klip Columbina (Lumine, Curahan Bulan)",
      "harga": 118000,
-     "dp": 59000
+     "dp": 59000,
+     "foto": "assets/foto/mer-002-v52.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-002-1.webp",
+    "assets/foto/mer-002-2.webp",
+    "assets/foto/mer-002-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -571,273 +678,328 @@
     {
      "nama": "Badge Wanderer (Kitab Abu Akasha)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-003-v01.webp"
     },
     {
      "nama": "Set Badge Magnet Tutup Botol Chibi Wanderer (Pesta Malam Gemerlap)",
      "harga": 91000,
-     "dp": 46000
+     "dp": 46000,
+     "foto": "assets/foto/mer-003-v02.webp"
     },
     {
      "nama": "Badge Wanderer (Musafir di Malam Musim Dingin, 58 mm)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-003-v03.webp"
     },
     {
      "nama": "Badge Emboss Reflektif Wanderer (Pesta Malam Gemerlap)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-003-v04.webp"
     },
     {
      "nama": "Badge Wanderer (Karnaval 2026)",
      "harga": 62000,
      "dp": 31000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v05.webp"
     },
     {
      "nama": "Badge + Pelindung Badge Wanderer (Fantasi Malam Sunyi)",
      "harga": 65000,
      "dp": 33000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v06.webp"
     },
     {
      "nama": "Badge Wanderer (Kotak Kenangan, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-003-v07.webp"
     },
     {
      "nama": "Badge Wanderer (Ulang Tahun, 75 mm)",
      "harga": 53000,
      "dp": 27000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v08.webp"
     },
     {
      "nama": "Badge Wanderer (Tema Kota Sumeru, 75 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-003-v09.webp"
     },
     {
      "nama": "Badge Wanderer (Surat Cahaya Bintang, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-003-v10.webp"
     },
     {
      "nama": "Badge Wanderer (Anekdot, 58 mm)",
      "harga": 47000,
-     "dp": 24000
+     "dp": 24000,
+     "foto": "assets/foto/mer-003-v11.webp"
     },
     {
      "nama": "Badge Wanderer (Tema, 58 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-003-v12.webp"
     },
     {
      "nama": "Badge Wanderer (Stiker Chibi, 58 mm)",
      "harga": 47000,
-     "dp": 24000
+     "dp": 24000,
+     "foto": "assets/foto/mer-003-v13.webp"
     },
     {
      "nama": "Badge Wanderer (PV Karakter, 58 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-003-v14.webp"
     },
     {
      "nama": "Set Badge Mini Wanderer (Kenangan Foto, 38 mm)",
      "harga": 58000,
      "dp": 29000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v15.webp"
     },
     {
      "nama": "Gantungan Plush Wanderer (Kucing Pengembara dalam Cerita, tinggi 14 cm)",
      "harga": 260000,
-     "dp": 130000
+     "dp": 130000,
+     "foto": "assets/foto/mer-003-v16.webp"
     },
     {
      "nama": "Boneka Plush Tidur Tengkurap Wanderer (Kucing Pengembara dalam Cerita, panjang 38 cm, tinggi 25 cm)",
      "harga": 554000,
-     "dp": 277000
+     "dp": 277000,
+     "foto": "assets/foto/mer-003-v17.webp"
     },
     {
      "nama": "Kartu Chibi Wanderer (Pesta Malam Gemerlap)",
      "harga": 74000,
      "dp": 37000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v18.webp"
     },
     {
      "nama": "Buklet Lipat (Pesta Malam Gemerlap)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-003-v19.webp"
     },
     {
      "nama": "Gantungan Plush Squishy Wanderer (Fantasi Malam Sunyi, tinggi ±11 cm)",
      "harga": 167000,
-     "dp": 84000
+     "dp": 84000,
+     "foto": "assets/foto/mer-003-v20.webp"
     },
     {
      "nama": "Photo Card (isi 3) Wanderer (PV Karakter)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-003-v21.webp"
     },
     {
      "nama": "Set Arsip Wanderer (Kotak Kenangan, pelindung, photo card, halaman arsip, polaroid)",
      "harga": 219000,
-     "dp": 110000
+     "dp": 110000,
+     "foto": "assets/foto/mer-003-v22.webp"
     },
     {
      "nama": "Set Kartu Koleksi Wanderer (Surat Cahaya Bintang)",
      "harga": 64000,
-     "dp": 32000
+     "dp": 32000,
+     "foto": "assets/foto/mer-003-v23.webp"
     },
     {
      "nama": "Kartu Transparan Wanderer (Pencerahan Enam Indra)",
      "harga": 59000,
      "dp": 30000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v24.webp"
     },
     {
      "nama": "Gantungan Akrilik Wanderer (Stiker Chibi)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-003-v25.webp"
     },
     {
      "nama": "Gantungan Akrilik Wanderer (PV Karakter)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-003-v26.webp"
     },
     {
      "nama": "Gantungan Akrilik Dua Lapis Wanderer (Tema)",
      "harga": 106000,
-     "dp": 53000
+     "dp": 53000,
+     "foto": "assets/foto/mer-003-v27.webp"
     },
     {
      "nama": "Gantungan Akrilik Tebal Wanderer (Ilustrasi)",
      "harga": 124000,
-     "dp": 62000
+     "dp": 62000,
+     "foto": "assets/foto/mer-003-v28.webp"
     },
     {
      "nama": "Gantungan Pajangan Akrilik Wanderer (Musafir di Malam Musim Dingin)",
      "harga": 123000,
-     "dp": 62000
+     "dp": 62000,
+     "foto": "assets/foto/mer-003-v29.webp"
     },
     {
      "nama": "Cermin Lipat Akrilik Wanderer (Surat Cahaya Bintang)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-003-v30.webp"
     },
     {
      "nama": "Shikishi Wanderer (Pencerahan Enam Indra)",
      "harga": 100000,
      "dp": 50000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v31.webp"
     },
     {
      "nama": "Shikishi Wanderer (Anekdot)",
      "harga": 106000,
      "dp": 53000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v32.webp"
     },
     {
      "nama": "Shikishi Jendela Lipat Wanderer (Ulang Tahun)",
      "harga": 133000,
      "dp": 67000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v33.webp"
     },
     {
      "nama": "Shikishi Akrilik Wanderer (Taman Musim Panas)",
      "harga": 160000,
-     "dp": 80000
+     "dp": 80000,
+     "foto": "assets/foto/mer-003-v34.webp"
     },
     {
      "nama": "Pajangan Akrilik Quicksand Wanderer (Anekdot)",
      "harga": 148000,
-     "dp": 74000
+     "dp": 74000,
+     "foto": "assets/foto/mer-003-v35.webp"
     },
     {
      "nama": "Pajangan Akrilik Quicksand Wanderer (Tema)",
      "harga": 163000,
      "dp": 82000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v36.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal Wanderer (Balada Malam Bulan)",
      "harga": 145000,
-     "dp": 73000
+     "dp": 73000,
+     "foto": "assets/foto/mer-003-v37.webp"
     },
     {
      "nama": "Balok Akrilik Stempel Wanderer (Pesta Malam Gemerlap)",
      "harga": 196000,
-     "dp": 98000
+     "dp": 98000,
+     "foto": "assets/foto/mer-003-v38.webp"
     },
     {
      "nama": "Set Standee & Kartu Koleksi Wanderer (Kenangan Foto)",
      "harga": 142000,
-     "dp": 71000
+     "dp": 71000,
+     "foto": "assets/foto/mer-003-v39.webp"
     },
     {
      "nama": "Standee Set Adegan Wanderer (Pesta Malam Gemerlap)",
      "harga": 238000,
-     "dp": 119000
+     "dp": 119000,
+     "foto": "assets/foto/mer-003-v40.webp"
     },
     {
      "nama": "Standee Bingkai Foto Magnet Chibi Wanderer (Pesta Malam Gemerlap)",
      "harga": 205000,
-     "dp": 103000
+     "dp": 103000,
+     "foto": "assets/foto/mer-003-v41.webp"
     },
     {
      "nama": "Standee Akrilik Wanderer (Tema Kota Sumeru)",
      "harga": 205000,
-     "dp": 103000
+     "dp": 103000,
+     "foto": "assets/foto/mer-003-v42.webp"
     },
     {
      "nama": "Standee Quicksand Wanderer (PV Karakter)",
      "harga": 205000,
-     "dp": 103000
+     "dp": 103000,
+     "foto": "assets/foto/mer-003-v43.webp"
     },
     {
      "nama": "Standee Shaker Set Wanderer (Surat Cahaya Bintang)",
      "harga": 232000,
-     "dp": 116000
+     "dp": 116000,
+     "foto": "assets/foto/mer-003-v44.webp"
     },
     {
      "nama": "Gantungan Plush Wanderer (Main di Bawah Hujan)",
      "harga": 263000,
-     "dp": 132000
+     "dp": 132000,
+     "foto": "assets/foto/mer-003-v45.webp"
     },
     {
      "nama": "Tatakan Gelas Akrilik Tebal Wanderer (Ulang Tahun 2025)",
      "harga": 172000,
-     "dp": 86000
+     "dp": 86000,
+     "foto": "assets/foto/mer-003-v46.webp"
     },
     {
      "nama": "Tatakan Gelas Akrilik Wanderer (Ulang Tahun)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-003-v47.webp"
     },
     {
      "nama": "Kain Tempel Serbaguna Wanderer (Pesta Malam Gemerlap)",
      "harga": 136000,
-     "dp": 68000
+     "dp": 68000,
+     "foto": "assets/foto/mer-003-v48.webp"
     },
     {
      "nama": "Map Dokumen Berlapis Wanderer (Pesta Malam Gemerlap)",
      "harga": 136000,
-     "dp": 68000
+     "dp": 68000,
+     "foto": "assets/foto/mer-003-v49.webp"
     },
     {
      "nama": "Map Dokumen Wanderer (Taman Musim Panas)",
      "harga": 103000,
-     "dp": 52000
+     "dp": 52000,
+     "foto": "assets/foto/mer-003-v50.webp"
     },
     {
      "nama": "Badge + Gantungan Patch Bordir Wanderer (Peliharaan Onigiri)",
      "harga": 129000,
      "dp": 65000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-003-v51.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-003-1.webp",
+    "assets/foto/mer-003-2.webp",
+    "assets/foto/mer-003-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -853,308 +1015,371 @@
     {
      "nama": "Badge Logam Xiao (Kolaborasi Guizhou)",
      "harga": 77000,
-     "dp": 39000
+     "dp": 39000,
+     "foto": "assets/foto/mer-004-v01.webp"
     },
     {
      "nama": "Set Badge Chibi Xiao (Kolaborasi Danau Barat)",
      "harga": 82000,
-     "dp": 41000
+     "dp": 41000,
+     "foto": "assets/foto/mer-004-v02.webp"
     },
     {
      "nama": "Badge Xiao (Kolaborasi Danau Barat)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v03.webp"
     },
     {
      "nama": "Gantungan Chibi Xiao (Kolaborasi Danau Barat)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-004-v04.webp"
     },
     {
      "nama": "Gantungan Doa Xiao (Kolaborasi Danau Barat)",
      "harga": 97000,
-     "dp": 49000
+     "dp": 49000,
+     "foto": "assets/foto/mer-004-v05.webp"
     },
     {
      "nama": "Gantungan Karakter Xiao (Kolaborasi Danau Barat)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-004-v06.webp"
     },
     {
      "nama": "Set Tiket Kenangan Xiao (Kolaborasi Danau Barat)",
      "harga": 67000,
-     "dp": 34000
+     "dp": 34000,
+     "foto": "assets/foto/mer-004-v07.webp"
     },
     {
      "nama": "Badge Xiao (Kolaborasi Guizhou, 75 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-004-v08.webp"
     },
     {
      "nama": "Standee Xiao (Kolaborasi Guizhou)",
      "harga": 103000,
-     "dp": 52000
+     "dp": 52000,
+     "foto": "assets/foto/mer-004-v09.webp"
     },
     {
      "nama": "Shikishi Akrilik Xiao (Kolaborasi Guizhou, 14×21 cm)",
      "harga": 82000,
-     "dp": 41000
+     "dp": 41000,
+     "foto": "assets/foto/mer-004-v10.webp"
     },
     {
      "nama": "Set Badge Chibi Xiao (Kolaborasi Guizhou, 58 mm, Lan Yan)",
      "harga": 76000,
-     "dp": 38000
+     "dp": 38000,
+     "foto": "assets/foto/mer-004-v11.webp"
     },
     {
      "nama": "Badge Xiao (Tema Pelabuhan Liyue, 75 mm, cetakan baru)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-004-v12.webp"
     },
     {
      "nama": "Badge Kertas Xiao (Bulan di Awan)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v13.webp"
     },
     {
      "nama": "Badge Xiao (Kotak Kenangan, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v14.webp"
     },
     {
      "nama": "Badge Xiao (Ulang Tahun 2025, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v15.webp"
     },
     {
      "nama": "Badge Xiao (Ulang Tahun 2023, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v16.webp"
     },
     {
      "nama": "Badge Xiao (Ulang Tahun 2022, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v17.webp"
     },
     {
      "nama": "Badge Xiao (Ulang Tahun 2021, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v18.webp"
     },
     {
      "nama": "Badge Plush Xiao (Karakter Chibi)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-004-v19.webp"
     },
     {
      "nama": "Set Badge Mini Xiao (Kenangan Foto, 38 mm)",
      "harga": 55000,
-     "dp": 28000
+     "dp": 28000,
+     "foto": "assets/foto/mer-004-v20.webp"
     },
     {
      "nama": "Badge Xiao (Genius Invokation, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v21.webp"
     },
     {
      "nama": "Badge Xiao (Simfoni Duniawi, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-004-v22.webp"
     },
     {
      "nama": "Badge Xiao (Kostum Misterius, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v23.webp"
     },
     {
      "nama": "Badge Chibi Xiao (Simfoni Duniawi, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-004-v24.webp"
     },
     {
      "nama": "Badge Xiao (Stiker Chibi, 58 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-004-v25.webp"
     },
     {
      "nama": "Badge Xiao (Pesta Lezat, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-004-v26.webp"
     },
     {
      "nama": "Badge Xiao (Ilustrasi Yaksha Pelindung, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-004-v27.webp"
     },
     {
      "nama": "Badge Xiao (Tema, 58 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-004-v28.webp"
     },
     {
      "nama": "Badge Xiao (Ilustrasi Pelabuhan Liyue, 75 mm)",
      "harga": 47000,
-     "dp": 24000
+     "dp": 24000,
+     "foto": "assets/foto/mer-004-v29.webp"
     },
     {
      "nama": "Gift Box Set Xiao (Ulang Tahun, badge, shikishi, surat)",
      "harga": 243000,
-     "dp": 122000
+     "dp": 122000,
+     "foto": "assets/foto/mer-004-v30.webp"
     },
     {
      "nama": "Set Arsip Xiao (Kotak Kenangan, photo card, halaman arsip, polaroid, pelindung kartu)",
      "harga": 222000,
-     "dp": 111000
+     "dp": 111000,
+     "foto": "assets/foto/mer-004-v31.webp"
     },
     {
      "nama": "Standee Akrilik Xiao (Tema Pelabuhan Liyue)",
      "harga": 175000,
-     "dp": 88000
+     "dp": 88000,
+     "foto": "assets/foto/mer-004-v32.webp"
     },
     {
      "nama": "Set Standee & Kartu Koleksi Xiao (Kenangan Foto)",
      "harga": 142000,
-     "dp": 71000
+     "dp": 71000,
+     "foto": "assets/foto/mer-004-v33.webp"
     },
     {
      "nama": "Standee Akrilik Xiao (Simfoni Duniawi)",
      "harga": 175000,
-     "dp": 88000
+     "dp": 88000,
+     "foto": "assets/foto/mer-004-v34.webp"
     },
     {
      "nama": "Gantungan Akrilik Xiao (Ulang Tahun 2023)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-004-v35.webp"
     },
     {
      "nama": "Gantungan Akrilik Xiao (Ulang Tahun 2022)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-004-v36.webp"
     },
     {
      "nama": "Gantungan Akrilik Xiao (Ulang Tahun 2021)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-004-v37.webp"
     },
     {
      "nama": "Gantungan Model CD Xiao (Simfoni Duniawi)",
      "harga": 144000,
-     "dp": 72000
+     "dp": 72000,
+     "foto": "assets/foto/mer-004-v38.webp"
     },
     {
      "nama": "Gantungan Akrilik Tebal Xiao (Ilustrasi)",
      "harga": 130000,
-     "dp": 65000
+     "dp": 65000,
+     "foto": "assets/foto/mer-004-v39.webp"
     },
     {
      "nama": "Mainan Pajangan Bersuara Xiao (Taman Teyvat, + 2 baterai)",
      "harga": 392000,
-     "dp": 196000
+     "dp": 196000,
+     "foto": "assets/foto/mer-004-v40.webp"
     },
     {
      "nama": "Gantungan Plush Xiao (Main di Bawah Hujan)",
      "harga": 308000,
-     "dp": 154000
+     "dp": 154000,
+     "foto": "assets/foto/mer-004-v41.webp"
     },
     {
      "nama": "Boneka Plush Xiao (Bisikan Mimpi Manis)",
      "harga": 351000,
-     "dp": 176000
+     "dp": 176000,
+     "foto": "assets/foto/mer-004-v42.webp"
     },
     {
      "nama": "Bingkai Akrilik Penyimpan Badge Xiao",
      "harga": 181000,
      "dp": 91000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-004-v43.webp"
     },
     {
      "nama": "Shikishi Jendela Lipat Xiao (Ulang Tahun 2025)",
      "harga": 133000,
      "dp": 67000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-004-v44.webp"
     },
     {
      "nama": "Gantungan Logam Resin Xiao (Yaksha Pelindung)",
      "harga": 112000,
      "dp": 56000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-004-v45.webp"
     },
     {
      "nama": "Pajangan Tempat Pena Xiao (Kostum Misterius)",
      "harga": 121000,
-     "dp": 61000
+     "dp": 61000,
+     "foto": "assets/foto/mer-004-v46.webp"
     },
     {
      "nama": "Bantal Plush Xiao (Teyvat Zoo)",
      "harga": 378000,
-     "dp": 189000
+     "dp": 189000,
+     "foto": "assets/foto/mer-004-v47.webp"
     },
     {
      "nama": "Gantungan Akrilik Xiao (Stiker Chibi)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-004-v48.webp"
     },
     {
      "nama": "Gelang Tali Anyaman Xiao (Kesan Karakter)",
      "harga": 198000,
      "dp": 99000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-004-v49.webp"
     },
     {
      "nama": "Shikishi Xiao (Genius Invokation Sumpah Yaksha)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-004-v50.webp"
     },
     {
      "nama": "Shikishi Xiao (Lantern Rite)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-004-v51.webp"
     },
     {
      "nama": "Shikishi Xiao (Ulang Tahun 2021)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-004-v52.webp"
     },
     {
      "nama": "Shikishi Xiao (Ulang Tahun 2022)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-004-v53.webp"
     },
     {
      "nama": "Shikishi Xiao (Ulang Tahun 2023)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-004-v54.webp"
     },
     {
      "nama": "Gantungan Akrilik Dua Lapis Xiao (Tema)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-004-v55.webp"
     },
     {
      "nama": "Standee Chibi Xiao (Lantern Rite)",
      "harga": 142000,
-     "dp": 71000
+     "dp": 71000,
+     "foto": "assets/foto/mer-004-v56.webp"
     },
     {
      "nama": "Tatakan Gelas Akrilik Xiao (Ulang Tahun)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-004-v57.webp"
     },
     {
      "nama": "Boneka Plush Ganti Baju Xiao (Kisah Bunga Musim Semi, + kartu identitas bonus)",
      "harga": 510000,
-     "dp": 255000
+     "dp": 255000,
+     "foto": "assets/foto/mer-004-v58.webp"
     },
     {
      "nama": "Gantungan Plush Karangan Bunga Xiao (Kisah Bunga Musim Semi)",
      "harga": 263000,
-     "dp": 132000
+     "dp": 132000,
+     "foto": "assets/foto/mer-004-v59.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-004-1.webp",
+    "assets/foto/mer-004-2.webp",
+    "assets/foto/mer-004-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -1170,349 +1395,418 @@
     {
      "nama": "Tali HP Furina (Perjalanan Mimpi Bintang)",
      "harga": 198000,
-     "dp": 99000
+     "dp": 99000,
+     "foto": "assets/foto/mer-005-v01.webp"
     },
     {
      "nama": "Polaroid Furina (Perjalanan Mimpi Bintang)",
      "harga": 62000,
-     "dp": 31000
+     "dp": 31000,
+     "foto": "assets/foto/mer-005-v02.webp"
     },
     {
      "nama": "Gantungan Pelindung Foto 4 Frame Chibi Furina (Perjalanan Mimpi Bintang)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-005-v03.webp"
     },
     {
      "nama": "Rangkaian Badge Model Tanghulu Chibi Furina (Perjalanan Mimpi Bintang)",
      "harga": 112000,
      "dp": 56000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v04.webp"
     },
     {
      "nama": "Badge Furina (Perjalanan Mimpi Bintang, 58 mm)",
      "harga": 53000,
-     "dp": 27000
+     "dp": 27000,
+     "foto": "assets/foto/mer-005-v05.webp"
     },
     {
      "nama": "Stempel Kayu Chibi dalam Kaleng Furina (Perjalanan Mimpi Bintang)",
      "harga": 196000,
-     "dp": 98000
+     "dp": 98000,
+     "foto": "assets/foto/mer-005-v06.webp"
     },
     {
      "nama": "Kipas Lipat Furina (Perjalanan Mimpi Bintang)",
      "harga": 103000,
-     "dp": 52000
+     "dp": 52000,
+     "foto": "assets/foto/mer-005-v07.webp"
     },
     {
      "nama": "Standee Multi-slot Furina (Perjalanan Mimpi Bintang)",
      "harga": 232000,
-     "dp": 116000
+     "dp": 116000,
+     "foto": "assets/foto/mer-005-v08.webp"
     },
     {
      "nama": "Phone Grip Furina (Pesta Musim Panas)",
      "harga": 133000,
-     "dp": 67000
+     "dp": 67000,
+     "foto": "assets/foto/mer-005-v09.webp"
     },
     {
      "nama": "Boneka Plush Duduk Furina (Kesan Tema)",
      "harga": 898000,
      "dp": 449000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v10.webp"
     },
     {
      "nama": "Gantungan Boneka Plush Furina (Pesta Musim Panas)",
      "harga": 290000,
-     "dp": 145000
+     "dp": 145000,
+     "foto": "assets/foto/mer-005-v11.webp"
     },
     {
      "nama": "Kipas Furina (Pesta Musim Panas)",
      "harga": 67000,
-     "dp": 34000
+     "dp": 34000,
+     "foto": "assets/foto/mer-005-v12.webp"
     },
     {
      "nama": "Badge Persegi Furina (Pesta Musim Panas)",
      "harga": 71000,
-     "dp": 36000
+     "dp": 36000,
+     "foto": "assets/foto/mer-005-v13.webp"
     },
     {
      "nama": "Kipas Angin Genggam Lipat Furina (Pesta Musim Panas)",
      "harga": 279000,
-     "dp": 140000
+     "dp": 140000,
+     "foto": "assets/foto/mer-005-v14.webp"
     },
     {
      "nama": "Shikishi Jendela Lipat Furina (Ulang Tahun 2025)",
      "harga": 133000,
-     "dp": 67000
+     "dp": 67000,
+     "foto": "assets/foto/mer-005-v15.webp"
     },
     {
      "nama": "Badge Furina (Ulang Tahun 2025, 75 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v16.webp"
     },
     {
      "nama": "Badge Cermin Furina (Ulang Tahun ke-5)",
      "harga": 70000,
      "dp": 35000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v17.webp"
     },
     {
      "nama": "Badge Furina (Jalan Pulang, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v18.webp"
     },
     {
      "nama": "Gantungan Kartu Foto Bersama Furina (Jalan Pulang)",
      "harga": 94000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-005-v19.webp"
     },
     {
      "nama": "Badge Furina (Foto Jalan Pulang, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v20.webp"
     },
     {
      "nama": "Badge Furina (Ulang Tahun ke-5, 65 mm)",
      "harga": 53000,
      "dp": 27000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v21.webp"
     },
     {
      "nama": "Badge Furina (Kotak Kenangan, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v22.webp"
     },
     {
      "nama": "Badge Furina (PV, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v23.webp"
     },
     {
      "nama": "Badge Chibi Furina (Pameran Teyvat, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v24.webp"
     },
     {
      "nama": "Badge Furina (Tema Kota Fontaine, 75 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v25.webp"
     },
     {
      "nama": "Badge Furina (Tema Kota Fontaine, 75 mm) • versi 2",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-005-v26.webp"
     },
     {
      "nama": "Badge Furina (Stiker Chibi, 58 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-005-v27.webp"
     },
     {
      "nama": "Badge Furina (Tema, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v28.webp"
     },
     {
      "nama": "Badge Furina (Anekdot, 58 mm)",
      "harga": 44000,
-     "dp": 22000
+     "dp": 22000,
+     "foto": "assets/foto/mer-005-v29.webp"
     },
     {
      "nama": "Badge Furina (Surat Cahaya Bintang, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v30.webp"
     },
     {
      "nama": "Badge Furina (Kenangan Jalan Bintang, 58 mm)",
      "harga": 56000,
      "dp": 28000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v31.webp"
     },
     {
      "nama": "Badge Persegi Furina (Bintang di Laut Dalam A)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v32.webp"
     },
     {
      "nama": "Badge Furina (Ulang Tahun ke-3, 65 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-005-v33.webp"
     },
     {
      "nama": "Badge Furina (Ulang Tahun ke-4, 65 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v34.webp"
     },
     {
      "nama": "Set Badge Tutup Botol Furina (Fantasi Harum)",
      "harga": 97000,
-     "dp": 49000
+     "dp": 49000,
+     "foto": "assets/foto/mer-005-v35.webp"
     },
     {
      "nama": "Shaker Akrilik Furina (Kesan)",
      "harga": 115000,
-     "dp": 58000
+     "dp": 58000,
+     "foto": "assets/foto/mer-005-v36.webp"
     },
     {
      "nama": "Set Arsip Furina (Kotak Kenangan)",
      "harga": 219000,
-     "dp": 110000
+     "dp": 110000,
+     "foto": "assets/foto/mer-005-v37.webp"
     },
     {
      "nama": "Photo Card (isi 3) Furina (PV Karakter)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-005-v38.webp"
     },
     {
      "nama": "Set Kartu Koleksi Furina (Surat Cahaya Bintang)",
      "harga": 64000,
-     "dp": 32000
+     "dp": 32000,
+     "foto": "assets/foto/mer-005-v39.webp"
     },
     {
      "nama": "Set Tiket & Kartu Kenangan Furina (Ulang Tahun ke-5)",
      "harga": 112000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-005-v40.webp"
     },
     {
      "nama": "Kartu Foto Bersama Akrilik Furina (Ulang Tahun Genshin)",
      "harga": 89000,
-     "dp": 45000
+     "dp": 45000,
+     "foto": "assets/foto/mer-005-v41.webp"
     },
     {
      "nama": "Gantungan Logam Quicksand Sorotan Panggung Furina",
      "harga": 235000,
-     "dp": 118000
+     "dp": 118000,
+     "foto": "assets/foto/mer-005-v42.webp"
     },
     {
      "nama": "Gantungan Akrilik Furina (Stiker Chibi)",
      "harga": 85000,
-     "dp": 43000
+     "dp": 43000,
+     "foto": "assets/foto/mer-005-v43.webp"
     },
     {
      "nama": "Gantungan Akrilik Furina (Tema)",
      "harga": 97000,
      "dp": 49000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v44.webp"
     },
     {
      "nama": "Gantungan Plush Furina (Main di Bawah Hujan)",
      "harga": 260000,
-     "dp": 130000
+     "dp": 130000,
+     "foto": "assets/foto/mer-005-v45.webp"
     },
     {
      "nama": "Gantungan Plush Wangi Furina (Pesta Petualangan)",
      "harga": 347000,
-     "dp": 174000
+     "dp": 174000,
+     "foto": "assets/foto/mer-005-v46.webp"
     },
     {
      "nama": "Standee Akrilik Chibi Furina (Pameran Teyvat)",
      "harga": 145000,
-     "dp": 73000
+     "dp": 73000,
+     "foto": "assets/foto/mer-005-v47.webp"
     },
     {
      "nama": "Standee Akrilik Furina (Ulang Tahun ke-5)",
      "harga": 214000,
-     "dp": 107000
+     "dp": 107000,
+     "foto": "assets/foto/mer-005-v48.webp"
     },
     {
      "nama": "Standee Akrilik Furina (Tema Kota Fontaine)",
      "harga": 205000,
      "dp": 103000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v49.webp"
     },
     {
      "nama": "Standee Akrilik Furina (Tema Kota Fontaine) • versi 2",
      "harga": 205000,
      "dp": 103000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v50.webp"
     },
     {
      "nama": "Standee Shaker Set Furina (Surat Cahaya Bintang)",
      "harga": 223000,
-     "dp": 112000
+     "dp": 112000,
+     "foto": "assets/foto/mer-005-v51.webp"
     },
     {
      "nama": "Standee Quicksand Furina (PV)",
      "harga": 223000,
-     "dp": 112000
+     "dp": 112000,
+     "foto": "assets/foto/mer-005-v52.webp"
     },
     {
      "nama": "Pajangan Quicksand Furina (Anekdot)",
      "harga": 145000,
-     "dp": 73000
+     "dp": 73000,
+     "foto": "assets/foto/mer-005-v53.webp"
     },
     {
      "nama": "Pajangan Quicksand Furina (Preview Tarian Pendosa)",
      "harga": 235000,
      "dp": 118000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v54.webp"
     },
     {
      "nama": "Magnet Kulkas Furina (Berburu Bayangan)",
      "harga": 130000,
-     "dp": 65000
+     "dp": 65000,
+     "foto": "assets/foto/mer-005-v55.webp"
     },
     {
      "nama": "Shikishi Akrilik Furina (Tarian Pendosa)",
      "harga": 160000,
      "dp": 80000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v56.webp"
     },
     {
      "nama": "Shikishi Furina Model A (Tarian Pendosa)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-005-v57.webp"
     },
     {
      "nama": "Shikishi Furina Model B (Tarian Pendosa)",
      "harga": 100000,
-     "dp": 50000
+     "dp": 50000,
+     "foto": "assets/foto/mer-005-v58.webp"
     },
     {
      "nama": "Shikishi Furina (Anekdot)",
      "harga": 106000,
-     "dp": 53000
+     "dp": 53000,
+     "foto": "assets/foto/mer-005-v59.webp"
     },
     {
      "nama": "Cermin Lipat Akrilik Furina (Surat Cahaya Bintang)",
      "harga": 127000,
-     "dp": 64000
+     "dp": 64000,
+     "foto": "assets/foto/mer-005-v60.webp"
     },
     {
      "nama": "Map Dokumen Furina (Wish)",
      "harga": 109000,
-     "dp": 55000
+     "dp": 55000,
+     "foto": "assets/foto/mer-005-v61.webp"
     },
     {
      "nama": "Bantal Furina (Ulang Tahun Genshin, sarung + isi)",
      "harga": 297000,
      "dp": 149000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v62.webp"
     },
     {
      "nama": "Standee Akrilik Jumbo Furina (Wish)",
      "harga": 205000,
      "dp": 103000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-005-v63.webp"
     },
     {
      "nama": "Standee Akrilik Setengah Badan Furina (Fantasi Harum)",
      "harga": 232000,
-     "dp": 116000
+     "dp": 116000,
+     "foto": "assets/foto/mer-005-v64.webp"
     },
     {
      "nama": "Tatakan Gelas Akrilik Tebal Furina (Ulang Tahun 2025)",
      "harga": 205000,
-     "dp": 103000
+     "dp": 103000,
+     "foto": "assets/foto/mer-005-v65.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-005-1.webp",
+    "assets/foto/mer-005-2.webp",
+    "assets/foto/mer-005-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -1528,219 +1822,261 @@
     {
      "nama": "Gantungan Plush Bulat Tighnari (Teyvat Zoo)",
      "harga": 200000,
-     "dp": 100000
+     "dp": 100000,
+     "foto": "assets/foto/mer-006-v01.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Jean (Teyvat Zoo)",
      "harga": 200000,
-     "dp": 100000
+     "dp": 100000,
+     "foto": "assets/foto/mer-006-v02.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Freminet (Teyvat Zoo)",
      "harga": 200000,
-     "dp": 100000
+     "dp": 100000,
+     "foto": "assets/foto/mer-006-v03.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Amber (Teyvat Zoo)",
      "harga": 200000,
-     "dp": 100000
+     "dp": 100000,
+     "foto": "assets/foto/mer-006-v04.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Yaoyao (Teyvat Zoo)",
      "harga": 161000,
-     "dp": 81000
+     "dp": 81000,
+     "foto": "assets/foto/mer-006-v05.webp"
     },
     {
      "nama": "Gantungan Plush Diluc (Burung Hantu Malam)",
      "harga": 111000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-006-v06.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Xiangling (Teyvat Zoo)",
      "harga": 218000,
      "dp": 109000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v07.webp"
     },
     {
      "nama": "Gantungan Plush Tartaglia (Paus Pelahap Langit)",
      "harga": 111000,
-     "dp": 56000
+     "dp": 56000,
+     "foto": "assets/foto/mer-006-v08.webp"
     },
     {
      "nama": "Gantungan Boneka Plush Cryo Abyss Mage (12×14 cm)",
      "harga": 200000,
-     "dp": 100000
+     "dp": 100000,
+     "foto": "assets/foto/mer-006-v09.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Zhongli (Teyvat Zoo)",
      "harga": 230000,
      "dp": 115000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v10.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Kachina (Teyvat Zoo)",
      "harga": 203000,
      "dp": 102000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v11.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Neuvillette (Teyvat Zoo)",
      "harga": 227000,
-     "dp": 114000
+     "dp": 114000,
+     "foto": "assets/foto/mer-006-v12.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Ororon (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v13.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Lynette (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v14.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Cyno (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v15.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Diluc (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v16.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Tartaglia (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v17.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Yae Miko (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v18.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Wriothesley (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v19.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Keqing (Teyvat Zoo)",
      "harga": 218000,
-     "dp": 109000
+     "dp": 109000,
+     "foto": "assets/foto/mer-006-v20.webp"
     },
     {
      "nama": "Gantungan Plush Yae Miko (Rubah Suci)",
      "harga": 257000,
      "dp": 129000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v21.webp"
     },
     {
      "nama": "Gantungan Plush Hu Tao (Boneka Rotan)",
      "harga": 287000,
      "dp": 144000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v22.webp"
     },
     {
      "nama": "Boneka Plush Venti (Taman Teyvat)",
      "harga": 339000,
      "dp": 170000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v23.webp"
     },
     {
      "nama": "Gantungan Plush Hilichurl",
      "harga": 108000,
-     "dp": 54000
+     "dp": 54000,
+     "foto": "assets/foto/mer-006-v24.webp"
     },
     {
      "nama": "Gantungan Plush Bersuara Kakuku",
      "harga": 320000,
-     "dp": 160000
+     "dp": 160000,
+     "foto": "assets/foto/mer-006-v25.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Arataki Itto (Teyvat Zoo)",
      "harga": 230000,
      "dp": 115000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v26.webp"
     },
     {
      "nama": "Boneka Plush Klee (Taman Teyvat)",
      "harga": 258000,
-     "dp": 129000
+     "dp": 129000,
+     "foto": "assets/foto/mer-006-v27.webp"
     },
     {
      "nama": "Gantungan Plush Klee (Dodoco, baru, plastik luar sudah dibuka)",
      "harga": 230000,
      "dp": 115000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v28.webp"
     },
     {
      "nama": "Boneka Sigewinne (Rumah Ceria Teyvat)",
      "harga": 384000,
      "dp": 192000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v29.webp"
     },
     {
      "nama": "Boneka Plush Kinich (Bisikan Mimpi Manis)",
      "harga": 351000,
-     "dp": 176000
+     "dp": 176000,
+     "foto": "assets/foto/mer-006-v30.webp"
     },
     {
      "nama": "Boneka Plush Neuvillette (Bisikan Mimpi Manis)",
      "harga": 351000,
      "dp": 176000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v31.webp"
     },
     {
      "nama": "Boneka Plush Tighnari (Bisikan Mimpi Manis)",
      "harga": 501000,
-     "dp": 251000
+     "dp": 251000,
+     "foto": "assets/foto/mer-006-v32.webp"
     },
     {
      "nama": "Gantungan Plush Xiao (Bisikan Mimpi Manis)",
      "harga": 263000,
      "dp": 132000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v33.webp"
     },
     {
      "nama": "Gantungan Plush Kinich (Bisikan Mimpi Manis)",
      "harga": 263000,
      "dp": 132000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v34.webp"
     },
     {
      "nama": "Gantungan Plush Neuvillette (Bisikan Mimpi Manis)",
      "harga": 263000,
-     "dp": 132000
+     "dp": 132000,
+     "foto": "assets/foto/mer-006-v35.webp"
     },
     {
      "nama": "Gantungan Plush Tighnari (Bisikan Mimpi Manis)",
      "harga": 263000,
      "dp": 132000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v36.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Xiao (Teyvat Zoo)",
      "harga": 227000,
      "dp": 114000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v37.webp"
     },
     {
      "nama": "Gantungan Plush Bulat Wanderer (Teyvat Zoo)",
      "harga": 287000,
      "dp": 144000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-006-v38.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-006-1.webp",
+    "assets/foto/mer-006-2.webp",
+    "assets/foto/mer-006-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -1756,108 +2092,130 @@
     {
      "nama": "Badge Flins (Perjalanan Mimpi Bintang, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-007-v01.webp"
     },
     {
      "nama": "Standee Multi-slot Flins (Perjalanan Mimpi Bintang)",
      "harga": 202000,
-     "dp": 101000
+     "dp": 101000,
+     "foto": "assets/foto/mer-007-v02.webp"
     },
     {
      "nama": "Badge Flins (Nod-Krai, Tema, 75 mm)",
      "harga": 47000,
      "dp": 24000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v03.webp"
     },
     {
      "nama": "Badge Flins Model A (Tema, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-007-v04.webp"
     },
     {
      "nama": "Badge Flins Model B (Tema, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v05.webp"
     },
     {
      "nama": "Badge Flins (Stiker Chibi, Nod-Krai, 58 mm)",
      "harga": 41000,
      "dp": 21000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v06.webp"
     },
     {
      "nama": "Badge Karakter Flins (Karnaval 2026)",
      "harga": 59000,
      "dp": 30000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v07.webp"
     },
     {
      "nama": "Badge Flins (Kotak Kenangan, 58 mm)",
      "harga": 50000,
      "dp": 25000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v08.webp"
     },
     {
      "nama": "Badge Flins (Lagu Bulan Hampa, Tema, 58 mm)",
      "harga": 50000,
-     "dp": 25000
+     "dp": 25000,
+     "foto": "assets/foto/mer-007-v09.webp"
     },
     {
      "nama": "Badge Flins (Nod-Krai Jalan Pulang Bulan, 58 mm)",
      "harga": 59000,
      "dp": 30000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v10.webp"
     },
     {
      "nama": "Set Arsip Flins (Kotak Kenangan, pelindung, photo card, halaman arsip, polaroid)",
      "harga": 225000,
-     "dp": 113000
+     "dp": 113000,
+     "foto": "assets/foto/mer-007-v11.webp"
     },
     {
      "nama": "Pajangan Akrilik Tebal Flins (Balada Malam Bulan)",
      "harga": 163000,
      "dp": 82000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v12.webp"
     },
     {
      "nama": "Standee Flins (Nod-Krai, Tema)",
      "harga": 205000,
      "dp": 103000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v13.webp"
     },
     {
      "nama": "Boneka Plush Ganti Baju Flins (Kisah Bunga Musim Semi)",
      "harga": 531000,
-     "dp": 266000
+     "dp": 266000,
+     "foto": "assets/foto/mer-007-v14.webp"
     },
     {
      "nama": "Gantungan Pajangan Akrilik (Lagu Bulan Hampa, Tema)",
      "harga": 112000,
      "dp": 56000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v15.webp"
     },
     {
      "nama": "Gantungan Plush Karangan Bunga Flins (Kisah Bunga Musim Semi)",
      "harga": 263000,
-     "dp": 132000
+     "dp": 132000,
+     "foto": "assets/foto/mer-007-v16.webp"
     },
     {
      "nama": "Gantungan Pajangan Akrilik Model A (Tema)",
      "harga": 112000,
      "dp": 56000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v17.webp"
     },
     {
      "nama": "Gantungan Pajangan Akrilik Model B (Tema)",
      "harga": 183000,
      "dp": 92000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-007-v18.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-007-1.webp",
+    "assets/foto/mer-007-2.webp",
+    "assets/foto/mer-007-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -1873,32 +2231,41 @@
     {
      "nama": "Badge Karakter Varka (75 mm)",
      "harga": 41000,
-     "dp": 21000
+     "dp": 21000,
+     "foto": "assets/foto/mer-008-v01.webp"
     },
     {
      "nama": "Badge Varka Model A (Penangkap Angin)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-008-v02.webp"
     },
     {
      "nama": "Badge Varka Model C (Prolog Lain)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-008-v03.webp"
     },
     {
      "nama": "Badge Varka Model D (Prolog Lain)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-008-v04.webp"
     },
     {
      "nama": "Badge Varka Model E (Prolog Lain)",
      "harga": 59000,
-     "dp": 30000
+     "dp": 30000,
+     "foto": "assets/foto/mer-008-v05.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-008-1.webp",
+    "assets/foto/mer-008-2.webp",
+    "assets/foto/mer-008-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   },
@@ -1914,113 +2281,138 @@
     {
      "nama": "Boneka Plush Chibi Mydei",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v01.webp"
     },
     {
      "nama": "Boneka Plush Chibi Phainon",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v02.webp"
     },
     {
      "nama": "Boneka Plush Chibi Anaxa",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v03.webp"
     },
     {
      "nama": "Boneka Plush Chibi Kafka",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v04.webp"
     },
     {
      "nama": "Boneka Plush Chibi Acheron",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v05.webp"
     },
     {
      "nama": "Boneka Plush Chibi March 7th",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v06.webp"
     },
     {
      "nama": "Boneka Plush Chibi The Herta",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v07.webp"
     },
     {
      "nama": "Boneka Plush Chibi Aventurine",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v08.webp"
     },
     {
      "nama": "Boneka Plush Chibi Dr. Ratio",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v09.webp"
     },
     {
      "nama": "Boneka Plush Chibi Blade",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v10.webp"
     },
     {
      "nama": "Boneka Plush Chibi Castorice",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v11.webp"
     },
     {
      "nama": "Boneka Plush Chibi Dan Heng",
      "harga": 411000,
      "dp": 206000,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-009-v12.webp"
     },
     {
      "nama": "Boneka Plush Chibi Dan Heng • Imbibitor Lunae",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v13.webp"
     },
     {
      "nama": "Boneka Plush Chibi Jing Yuan",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v14.webp"
     },
     {
      "nama": "Boneka Plush Chibi Jingliu",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v15.webp"
     },
     {
      "nama": "Boneka Plush Chibi Fu Xuan",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v16.webp"
     },
     {
      "nama": "Boneka Plush Chibi Khaslana",
      "harga": 381000,
-     "dp": 191000
+     "dp": 191000,
+     "foto": "assets/foto/mer-009-v17.webp"
     },
     {
      "nama": "Boneka Plush Chibi Evernight",
      "harga": 351000,
-     "dp": 176000
+     "dp": 176000,
+     "foto": "assets/foto/mer-009-v18.webp"
     },
     {
      "nama": "Boneka Plush Chibi Cyrene",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v19.webp"
     },
     {
      "nama": "Boneka Plush Chibi Busitu",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v20.webp"
     },
     {
      "nama": "Boneka Plush Chibi Feiying",
      "harga": 411000,
-     "dp": 206000
+     "dp": 206000,
+     "foto": "assets/foto/mer-009-v21.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-009-1.webp",
+    "assets/foto/mer-009-2.webp",
+    "assets/foto/mer-009-3.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   }
