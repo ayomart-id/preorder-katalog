@@ -1,228 +1,2078 @@
 {
-  "diperbarui": "2026-11-25T11:45:00+07:00",
-  "toko": {
-    "nama": "Ayomart",
-    "wa": "6285285390206",
-    "formOrder": "https://docs.google.com/forms/d/e/1FAIpQLSc3_zLckJCZIR0JSdH8hTdf_3udFo-OBzHCJG5E-qjg2oSXoA/viewform",
-    "entryBarang": "entry.1986027729",
-    "entryVarian": "entry.891217806",
-    "entryJumlah": "entry.95133750"
+ "diperbarui": "2026-12-01T12:00:00+07:00",
+ "toko": {
+  "nama": "Ayomart",
+  "wa": "6285285390206",
+  "formOrder": "https://docs.google.com/forms/d/e/1FAIpQLSc3_zLckJCZIR0JSdH8hTdf_3udFo-OBzHCJG5E-qjg2oSXoA/viewform",
+  "entryBarang": "entry.1986027729",
+  "entryVarian": "entry.891217806",
+  "entryJumlah": "entry.95133750"
+ },
+ "barang": [
+  {
+   "kode": "MER-001",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Merchandise Kinich Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Kinich: badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 41000,
+   "dp": 21000,
+   "varian": [
+    {
+     "nama": "Phone Holder Kinich",
+     "harga": 133000,
+     "dp": 67000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Persegi Kinich (Pesta Musim Panas)",
+     "harga": 83000,
+     "dp": 42000
+    },
+    {
+     "nama": "Badge Reflektif Kinich (Kesan Tema, 58 mm)",
+     "harga": 65000,
+     "dp": 33000,
+     "habis": true
+    },
+    {
+     "nama": "Tali HP Karakter Kinich (Kesan Tema)",
+     "harga": 85000,
+     "dp": 43000
+    },
+    {
+     "nama": "Badge Kinich (Ulang Tahun 2025, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Kinich (Jejak Lukisan Indah, 75 mm)",
+     "harga": 65000,
+     "dp": 33000,
+     "habis": true
+    },
+    {
+     "nama": "Badge + Pelindung Badge Kinich (Fantasi Malam Sunyi)",
+     "harga": 65000,
+     "dp": 33000
+    },
+    {
+     "nama": "Badge Kinich (Kotak Kenangan, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Kinich (Natlan, Tema, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Kinich (PV Karakter, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Kinich (Tema, 58 mm)",
+     "harga": 47000,
+     "dp": 24000
+    },
+    {
+     "nama": "Badge Kinich Model B (Tema, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Kinich (Stiker Chibi, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Kinich (Anekdot, 58 mm)",
+     "harga": 41000,
+     "dp": 21000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Kinich (Bukti Keberanian, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Kinich (Kenangan Jalan Bintang, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Kinich (Preview Versi, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Kartu Transparan Kinich (Preview Versi)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Tiket Laser Kinich (Jejak Lukisan Indah)",
+     "harga": 62000,
+     "dp": 31000,
+     "habis": true
+    },
+    {
+     "nama": "Photo Card (isi 3) Kinich (PV Karakter)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Buku Spiral Kinich (Stiker Chibi)",
+     "harga": 70000,
+     "dp": 35000
+    },
+    {
+     "nama": "Gantungan Akrilik Kinich (Stiker Chibi)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Shikishi Kinich (Anekdot)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Kartu Lenticular dengan Klip Kinich (Bukti Keberanian)",
+     "harga": 89000,
+     "dp": 45000
+    },
+    {
+     "nama": "Pajangan Akrilik Quicksand Kinich (Anekdot)",
+     "harga": 148000,
+     "dp": 74000
+    },
+    {
+     "nama": "Tiket Tarik Kinich (Berangkat ke Negeri Api)",
+     "harga": 149000,
+     "dp": 75000
+    },
+    {
+     "nama": "Standee Kinich (Natlan, Tema)",
+     "harga": 178000,
+     "dp": 89000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Kinich (Natlan Membara)",
+     "harga": 235000,
+     "dp": 118000
+    },
+    {
+     "nama": "Gantungan Chibi Kinich (Natlan Membara)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Gantungan Akrilik Tema Kinich",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Cermin Gantung Kinich (Berangkat ke Negeri Api)",
+     "harga": 133000,
+     "dp": 67000
+    },
+    {
+     "nama": "Tas Serbaguna Awan Kinich (Bisikan Mimpi Manis)",
+     "harga": 243000,
+     "dp": 122000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Kinich (Berangkat ke Negeri Api)",
+     "harga": 59000,
+     "dp": 30000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Akrilik Kecil Kinich (Kenangan Jalan Bintang)",
+     "harga": 112000,
+     "dp": 56000,
+     "habis": true
+    },
+    {
+     "nama": "Lukisan Akrilik Tebal Kinich (PV Karakter)",
+     "harga": 232000,
+     "dp": 116000
+    },
+    {
+     "nama": "Gantungan Plush Kinich (Bisikan Mimpi Manis)",
+     "harga": 287000,
+     "dp": 144000
+    },
+    {
+     "nama": "Boneka Plush Kinich (Bisikan Mimpi Manis)",
+     "harga": 351000,
+     "dp": 176000
+    },
+    {
+     "nama": "Notepad Chibi Kinich (Natlan Membara)",
+     "harga": 70000,
+     "dp": 35000
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Chibi Kinich (Natlan Membara)",
+     "harga": 148000,
+     "dp": 74000
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Kinich (Natlan Membara, Ilustrasi)",
+     "harga": 268000,
+     "dp": 134000
+    },
+    {
+     "nama": "Bingkai Akrilik Penyimpan Badge Kinich",
+     "harga": 166000,
+     "dp": 83000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Akrilik Kinich (PV Karakter)",
+     "harga": 123000,
+     "dp": 62000,
+     "habis": true
+    },
+    {
+     "nama": "Gift Box Set Kinich (Ulang Tahun, badge, shikishi, surat)",
+     "harga": 216000,
+     "dp": 108000
+    },
+    {
+     "nama": "Set Arsip Kinich (Kotak Kenangan, pelindung, photo card, halaman arsip, polaroid)",
+     "harga": 234000,
+     "dp": 117000
+    },
+    {
+     "nama": "Tatakan Gelas Akrilik Tebal Kinich (Ulang Tahun 2025)",
+     "harga": 172000,
+     "dp": 86000
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
   },
-  "barang": [
+  {
+   "kode": "MER-002",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Merchandise Columbina Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Columbina: badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 41000,
+   "dp": 21000,
+   "varian": [
     {
-      "kode": "FIG-002",
-      "contoh": true,
-      "status": "Tayang",
-      "kategori": "Figure",
-      "nama": "Figure Genshin Impact Seri Academy's Light and Shadow Poetry (Pop Mart)",
-      "deskripsi": "Figure blind box resmi Pop Mart x Genshin Impact dengan tema seragam akademi. Detail cat rapi, ukuran pas untuk dipajang di meja. Pilih karakter yang kamu mau, tidak perlu untung-untungan blind box.",
-      "harga": 200000,
-      "dp": 100000,
-      "varian": [
-        {
-          "nama": "Furina Eyes on Me",
-          "habis": true
-        },
-        {
-          "nama": "Xiao",
-          "habis": true
-        },
-        {
-          "nama": "Kokomi",
-          "harga": 225000,
-          "dp": 113000,
-          "foto": "assets/foto/fig-002-v-kokomi.webp"
-        },
-        {
-          "nama": "Kaedehara Kazuha",
-          "habis": true
-        },
-        {
-          "nama": "Freminet",
-          "harga": 200000,
-          "dp": 100000,
-          "foto": "assets/foto/fig-002-v-freminet.webp"
-        },
-        {
-          "nama": "Mualani",
-          "habis": true
-        },
-        {
-          "nama": "Bennett",
-          "harga": 200000,
-          "dp": 100000,
-          "foto": "assets/foto/fig-002-v-bennett.webp"
-        },
-        {
-          "nama": "SECRET Furina Waltz",
-          "habis": true
-        },
-        {
-          "nama": "Nilou",
-          "habis": true
-        },
-        {
-          "nama": "Citlali",
-          "harga": 265000,
-          "dp": 133000,
-          "foto": "assets/foto/fig-002-v-citlali.webp"
-        },
-        {
-          "nama": "Kinich",
-          "harga": 300000,
-          "dp": 150000,
-          "foto": "assets/foto/fig-002-v-kinich.webp"
-        },
-        {
-          "nama": "Charlotte",
-          "harga": 200000,
-          "dp": 100000,
-          "foto": "assets/foto/fig-002-v-charlotte.webp"
-        },
-        {
-          "nama": "Bundle Kazuha +1",
-          "harga": 500000,
-          "dp": 250000,
-          "foto": "assets/foto/fig-002-v-bundle-kazuha.webp"
-        },
-        {
-          "nama": "Bundle Kokomi +1",
-          "harga": 400000,
-          "dp": 200000,
-          "foto": "assets/foto/fig-002-v-bundle-kokomi.webp"
-        }
-      ],
-      "kuota": 8,
-      "terisi": 0,
-      "foto": [
-        "assets/foto/fig-002-1.webp",
-        "assets/foto/fig-002-2.webp",
-        "assets/foto/fig-002-3.webp",
-        "assets/foto/fig-002-4.webp"
-      ],
-      "catatan": "Varian bundle berisi 2 figure. Stok tiap karakter terbatas."
+     "nama": "Kartu Pos (Tempat Kembali Bulan)",
+     "harga": 62000,
+     "dp": 31000
     },
     {
-      "kode": "MER-002",
-      "contoh": true,
-      "status": "Tayang",
-      "kategori": "Merchandise",
-      "nama": "Gantungan Plush Genshin Impact Seri Winter Cozy",
-      "deskripsi": "Gantungan boneka plush mini karakter Genshin Impact dengan kostum musim dingin yang hangat dan menggemaskan. Produk resmi berlisensi HoYoverse. Cocok digantung di tas atau dipajang di meja.",
-      "harga": 428000,
-      "dp": 214000,
-      "varian": [
-        {
-          "nama": "Klee",
-          "foto": "assets/foto/mer-002-v-klee.webp"
-        },
-        {
-          "nama": "Zhongli",
-          "foto": "assets/foto/mer-002-v-zhongli.webp"
-        },
-        {
-          "nama": "Tartaglia (Childe)",
-          "foto": "assets/foto/mer-002-v-tartaglia.webp"
-        },
-        {
-          "nama": "Neuvillette",
-          "foto": "assets/foto/mer-002-v-neuvillette.webp"
-        },
-        {
-          "nama": "Citlali",
-          "foto": "assets/foto/mer-002-v-citlali.webp"
-        }
-      ],
-      "kuota": 20,
-      "terisi": 0,
-      "foto": [
-        "assets/foto/mer-002-1.webp",
-        "assets/foto/mer-002-2.webp",
-        "assets/foto/mer-002-3.webp",
-        "assets/foto/mer-002-4.webp",
-        "assets/foto/mer-002-5.webp"
-      ],
-      "catatan": "Barang pre-order resmi, baru rilis sekitar Juni 2027, jadi ikut kloter setelah tanggal rilis.",
-      "siapKirim": "2027-06-10"
+     "nama": "Tali HP dengan Cermin Akrilik Mini Columbina (Perjalanan Mimpi Bintang)",
+     "harga": 204000,
+     "dp": 102000
     },
     {
-      "kode": "MER-001",
-      "contoh": true,
-      "status": "Tayang",
-      "kategori": "Merchandise",
-      "nama": "Boneka Plush Chibi Honkai: Star Rail",
-      "deskripsi": "Boneka plush versi chibi, produk resmi berlisensi miHoYo. Bahan lembut, jahitan rapi, cocok dipajang atau dibawa jalan. Pilih karakter favoritmu di bagian varian.",
-      "harga": 375000,
-      "dp": 188000,
-      "varian": [
-        "Dan Heng",
-        "March 7th",
-        "Jing Yuan",
-        "Blade",
-        "Kafka",
-        "Acheron",
-        "Firefly"
-      ],
-      "kuota": 10,
-      "terisi": 3,
-      "foto": [
-        "assets/foto/mer-001-1.webp",
-        "assets/foto/mer-001-2.webp",
-        "assets/foto/mer-001-3.webp",
-        "assets/foto/mer-001-4.webp",
-        "assets/foto/mer-001-5.webp"
-      ],
-      "catatan": "Beberapa karakter masih menunggu jadwal rilis, jadi waktu tiba bisa berbeda per karakter."
+     "nama": "Rangkaian Badge Model Tanghulu Chibi Columbina (Perjalanan Mimpi Bintang)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Kipas Lipat Columbina (Perjalanan Mimpi Bintang)",
+     "harga": 103000,
+     "dp": 52000
+    },
+    {
+     "nama": "Badge Columbina (Perjalanan Mimpi Bintang, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Stempel Kayu dalam Kaleng Columbina (Perjalanan Mimpi Bintang)",
+     "harga": 163000,
+     "dp": 82000
+    },
+    {
+     "nama": "Standee Multi-slot Columbina (Perjalanan Mimpi Bintang)",
+     "harga": 202000,
+     "dp": 101000
+    },
+    {
+     "nama": "Shikishi Akrilik Columbina (Cahaya Bulan yang Sirna)",
+     "harga": 166000,
+     "dp": 83000,
+     "habis": true
+    },
+    {
+     "nama": "Tiket Laser (isi 3) Columbina",
+     "harga": 113000,
+     "dp": 57000
+    },
+    {
+     "nama": "Buku Stiker (Malam Doa Bulan)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Badge Columbina (Stiker Chibi, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Columbina (Nod-Krai, 75 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Badge Columbina (Musafir di Malam Musim Dingin, 58 mm)",
+     "harga": 62000,
+     "dp": 31000
+    },
+    {
+     "nama": "Badge Columbina (Tema, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Columbina (Lagu Bulan Hampa, Tema)",
+     "harga": 53000,
+     "dp": 27000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Columbina (Puisi Malam Utara, 58 mm)",
+     "harga": 56000,
+     "dp": 28000
+    },
+    {
+     "nama": "Badge Columbina (Berkah Bulan Baru, 75 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Tin Columbina (Teater Meja)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Standee Akrilik Columbina (Teater Meja)",
+     "harga": 214000,
+     "dp": 107000
+    },
+    {
+     "nama": "Badge Jumbo (Ulang Tahun ke-5, 150 mm)",
+     "harga": 138000,
+     "dp": 69000
+    },
+    {
+     "nama": "Badge Columbina (Karnaval 2026)",
+     "harga": 65000,
+     "dp": 33000
+    },
+    {
+     "nama": "Badge Columbina (Ulang Tahun ke-5, 65 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Cermin Columbina (Ulang Tahun Genshin)",
+     "harga": 70000,
+     "dp": 35000
+    },
+    {
+     "nama": "Standee Columbina (Nod-Krai, Tema)",
+     "harga": 205000,
+     "dp": 103000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Columbina (Ulang Tahun ke-5)",
+     "harga": 232000,
+     "dp": 116000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Lipat Columbina (Berkah Bulan Baru)",
+     "harga": 151000,
+     "dp": 76000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Akrilik Columbina (Musafir di Malam Musim Dingin)",
+     "harga": 195000,
+     "dp": 98000,
+     "habis": true
+    },
+    {
+     "nama": "Set Tiket & Kartu Kenangan Columbina (Ulang Tahun Genshin)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Boneka Plush Duduk Columbina",
+     "harga": 869000,
+     "dp": 435000,
+     "habis": true
+    },
+    {
+     "nama": "Bantal Columbina (Ulang Tahun Genshin, sarung + isi)",
+     "harga": 300000,
+     "dp": 150000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Putar Columbina (Karnaval 2026)",
+     "harga": 156000,
+     "dp": 78000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Akrilik Columbina (Tema)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Columbina (Balada Malam Bulan)",
+     "harga": 145000,
+     "dp": 73000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Pajangan Akrilik Columbina (Lagu Bulan Hampa)",
+     "harga": 112000,
+     "dp": 56000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Magnet Columbina Model B (Berkah Bulan Baru)",
+     "harga": 118000,
+     "dp": 59000,
+     "habis": true
+    },
+    {
+     "nama": "Set Standee Columbina (Karnaval 2026)",
+     "harga": 268000,
+     "dp": 134000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Columbina (Berkah Bulan Baru)",
+     "harga": 208000,
+     "dp": 104000,
+     "habis": true
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal (Lagu Bulan Hampa, Tema)",
+     "harga": 232000,
+     "dp": 116000,
+     "habis": true
+    },
+    {
+     "nama": "Pajangan Quicksand Columbina (Berkah Bulan Baru)",
+     "harga": 208000,
+     "dp": 104000,
+     "habis": true
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Columbina (Puisi Malam Utara)",
+     "harga": 265000,
+     "dp": 133000,
+     "habis": true
+    },
+    {
+     "nama": "Gift Box Segel Lilin Columbina (Karnaval 2026)",
+     "harga": 362000,
+     "dp": 181000,
+     "habis": true
+    },
+    {
+     "nama": "Tongkat Foto (Karnaval 2026)",
+     "harga": 97000,
+     "dp": 49000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Columbina Model A (Kisah Bersama Bulan)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Badge Columbina Model B (Kisah Bersama Bulan)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Badge Columbina Model C (Kisah Bersama Bulan)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Set Kartu Kenangan Columbina Model A (Kisah Bersama Bulan)",
+     "harga": 126000,
+     "dp": 63000
+    },
+    {
+     "nama": "Set Kartu Kenangan Columbina Model B (Kisah Bersama Bulan)",
+     "harga": 126000,
+     "dp": 63000
+    },
+    {
+     "nama": "Set Kartu Kenangan Columbina Model C (Kisah Bersama Bulan)",
+     "harga": 126000,
+     "dp": 63000
+    },
+    {
+     "nama": "Sticky Note Berdiri Columbina (Stiker Chibi, Nod-Krai)",
+     "harga": 103000,
+     "dp": 52000
+    },
+    {
+     "nama": "Badge Columbina (Fatui Curahan Bulan)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Set Card Holder Koleksi Columbina (Curahan Bulan)",
+     "harga": 123000,
+     "dp": 62000
+    },
+    {
+     "nama": "Pajangan Lenticular dengan Klip Columbina (Lumine, Curahan Bulan)",
+     "harga": 118000,
+     "dp": 59000
     }
-  ],
-  "kloter": [
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-003",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Merchandise Wanderer Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Wanderer (Scaramouche): badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 41000,
+   "dp": 21000,
+   "varian": [
     {
-      "nama": "Kloter 1 2027",
-      "buka": "2026-12-14",
-      "tutup": "2027-01-20",
-      "kirim": "2027-01-30",
-      "tibaAwal": "2027-03-30",
-      "tibaAkhir": "2027-04-30"
+     "nama": "Badge Wanderer (Kitab Abu Akasha)",
+     "harga": 59000,
+     "dp": 30000
     },
     {
-      "nama": "Kloter 2 2027",
-      "buka": "2027-02-14",
-      "tutup": "2027-03-20",
-      "kirim": "2027-03-30",
-      "tibaAwal": "2027-05-30",
-      "tibaAkhir": "2027-06-30"
+     "nama": "Set Badge Magnet Tutup Botol Chibi Wanderer (Pesta Malam Gemerlap)",
+     "harga": 91000,
+     "dp": 46000
     },
     {
-      "nama": "Kloter 3 2027",
-      "buka": "2027-04-14",
-      "tutup": "2027-05-20",
-      "kirim": "2027-05-30",
-      "tibaAwal": "2027-07-30",
-      "tibaAkhir": "2027-08-30"
+     "nama": "Badge Wanderer (Musafir di Malam Musim Dingin, 58 mm)",
+     "harga": 59000,
+     "dp": 30000
     },
     {
-      "nama": "Kloter 4 2027",
-      "buka": "2027-06-14",
-      "tutup": "2027-07-20",
-      "kirim": "2027-07-30",
-      "tibaAwal": "2027-09-30",
-      "tibaAkhir": "2027-10-30"
+     "nama": "Badge Emboss Reflektif Wanderer (Pesta Malam Gemerlap)",
+     "harga": 59000,
+     "dp": 30000
     },
     {
-      "nama": "Kloter 5 2027",
-      "buka": "2027-08-14",
-      "tutup": "2027-09-20",
-      "kirim": "2027-09-30",
-      "tibaAwal": "2027-11-30",
-      "tibaAkhir": "2027-12-30"
+     "nama": "Badge Wanderer (Karnaval 2026)",
+     "harga": 62000,
+     "dp": 31000,
+     "habis": true
     },
     {
-      "nama": "Kloter 6 2027",
-      "buka": "2027-10-14",
-      "tutup": "2027-11-20",
-      "kirim": "2027-11-30",
-      "tibaAwal": "2028-01-30",
-      "tibaAkhir": "2028-02-29"
+     "nama": "Badge + Pelindung Badge Wanderer (Fantasi Malam Sunyi)",
+     "harga": 65000,
+     "dp": 33000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Wanderer (Kotak Kenangan, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Wanderer (Ulang Tahun, 75 mm)",
+     "harga": 53000,
+     "dp": 27000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Wanderer (Tema Kota Sumeru, 75 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Badge Wanderer (Surat Cahaya Bintang, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Wanderer (Anekdot, 58 mm)",
+     "harga": 47000,
+     "dp": 24000
+    },
+    {
+     "nama": "Badge Wanderer (Tema, 58 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Badge Wanderer (Stiker Chibi, 58 mm)",
+     "harga": 47000,
+     "dp": 24000
+    },
+    {
+     "nama": "Badge Wanderer (PV Karakter, 58 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Set Badge Mini Wanderer (Kenangan Foto, 38 mm)",
+     "harga": 58000,
+     "dp": 29000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Wanderer (Kucing Pengembara dalam Cerita, tinggi 14 cm)",
+     "harga": 260000,
+     "dp": 130000
+    },
+    {
+     "nama": "Boneka Plush Tidur Tengkurap Wanderer (Kucing Pengembara dalam Cerita, panjang 38 cm, tinggi 25 cm)",
+     "harga": 554000,
+     "dp": 277000
+    },
+    {
+     "nama": "Kartu Chibi Wanderer (Pesta Malam Gemerlap)",
+     "harga": 74000,
+     "dp": 37000,
+     "habis": true
+    },
+    {
+     "nama": "Buklet Lipat (Pesta Malam Gemerlap)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gantungan Plush Squishy Wanderer (Fantasi Malam Sunyi, tinggi ±11 cm)",
+     "harga": 167000,
+     "dp": 84000
+    },
+    {
+     "nama": "Photo Card (isi 3) Wanderer (PV Karakter)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Set Arsip Wanderer (Kotak Kenangan, pelindung, photo card, halaman arsip, polaroid)",
+     "harga": 219000,
+     "dp": 110000
+    },
+    {
+     "nama": "Set Kartu Koleksi Wanderer (Surat Cahaya Bintang)",
+     "harga": 64000,
+     "dp": 32000
+    },
+    {
+     "nama": "Kartu Transparan Wanderer (Pencerahan Enam Indra)",
+     "harga": 59000,
+     "dp": 30000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Akrilik Wanderer (Stiker Chibi)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gantungan Akrilik Wanderer (PV Karakter)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gantungan Akrilik Dua Lapis Wanderer (Tema)",
+     "harga": 106000,
+     "dp": 53000
+    },
+    {
+     "nama": "Gantungan Akrilik Tebal Wanderer (Ilustrasi)",
+     "harga": 124000,
+     "dp": 62000
+    },
+    {
+     "nama": "Gantungan Pajangan Akrilik Wanderer (Musafir di Malam Musim Dingin)",
+     "harga": 123000,
+     "dp": 62000
+    },
+    {
+     "nama": "Cermin Lipat Akrilik Wanderer (Surat Cahaya Bintang)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Shikishi Wanderer (Pencerahan Enam Indra)",
+     "harga": 100000,
+     "dp": 50000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Wanderer (Anekdot)",
+     "harga": 106000,
+     "dp": 53000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Jendela Lipat Wanderer (Ulang Tahun)",
+     "harga": 133000,
+     "dp": 67000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Akrilik Wanderer (Taman Musim Panas)",
+     "harga": 160000,
+     "dp": 80000
+    },
+    {
+     "nama": "Pajangan Akrilik Quicksand Wanderer (Anekdot)",
+     "harga": 148000,
+     "dp": 74000
+    },
+    {
+     "nama": "Pajangan Akrilik Quicksand Wanderer (Tema)",
+     "harga": 163000,
+     "dp": 82000,
+     "habis": true
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Wanderer (Balada Malam Bulan)",
+     "harga": 145000,
+     "dp": 73000
+    },
+    {
+     "nama": "Balok Akrilik Stempel Wanderer (Pesta Malam Gemerlap)",
+     "harga": 196000,
+     "dp": 98000
+    },
+    {
+     "nama": "Set Standee & Kartu Koleksi Wanderer (Kenangan Foto)",
+     "harga": 142000,
+     "dp": 71000
+    },
+    {
+     "nama": "Standee Set Adegan Wanderer (Pesta Malam Gemerlap)",
+     "harga": 238000,
+     "dp": 119000
+    },
+    {
+     "nama": "Standee Bingkai Foto Magnet Chibi Wanderer (Pesta Malam Gemerlap)",
+     "harga": 205000,
+     "dp": 103000
+    },
+    {
+     "nama": "Standee Akrilik Wanderer (Tema Kota Sumeru)",
+     "harga": 205000,
+     "dp": 103000
+    },
+    {
+     "nama": "Standee Quicksand Wanderer (PV Karakter)",
+     "harga": 205000,
+     "dp": 103000
+    },
+    {
+     "nama": "Standee Shaker Set Wanderer (Surat Cahaya Bintang)",
+     "harga": 232000,
+     "dp": 116000
+    },
+    {
+     "nama": "Gantungan Plush Wanderer (Main di Bawah Hujan)",
+     "harga": 263000,
+     "dp": 132000
+    },
+    {
+     "nama": "Tatakan Gelas Akrilik Tebal Wanderer (Ulang Tahun 2025)",
+     "harga": 172000,
+     "dp": 86000
+    },
+    {
+     "nama": "Tatakan Gelas Akrilik Wanderer (Ulang Tahun)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Kain Tempel Serbaguna Wanderer (Pesta Malam Gemerlap)",
+     "harga": 136000,
+     "dp": 68000
+    },
+    {
+     "nama": "Map Dokumen Berlapis Wanderer (Pesta Malam Gemerlap)",
+     "harga": 136000,
+     "dp": 68000
+    },
+    {
+     "nama": "Map Dokumen Wanderer (Taman Musim Panas)",
+     "harga": 103000,
+     "dp": 52000
+    },
+    {
+     "nama": "Badge + Gantungan Patch Bordir Wanderer (Peliharaan Onigiri)",
+     "harga": 129000,
+     "dp": 65000,
+     "habis": true
     }
-  ]
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-004",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Merchandise Xiao Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Xiao: badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 41000,
+   "dp": 21000,
+   "varian": [
+    {
+     "nama": "Badge Logam Xiao (Kolaborasi Guizhou)",
+     "harga": 77000,
+     "dp": 39000
+    },
+    {
+     "nama": "Set Badge Chibi Xiao (Kolaborasi Danau Barat)",
+     "harga": 82000,
+     "dp": 41000
+    },
+    {
+     "nama": "Badge Xiao (Kolaborasi Danau Barat)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Gantungan Chibi Xiao (Kolaborasi Danau Barat)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Gantungan Doa Xiao (Kolaborasi Danau Barat)",
+     "harga": 97000,
+     "dp": 49000
+    },
+    {
+     "nama": "Gantungan Karakter Xiao (Kolaborasi Danau Barat)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Set Tiket Kenangan Xiao (Kolaborasi Danau Barat)",
+     "harga": 67000,
+     "dp": 34000
+    },
+    {
+     "nama": "Badge Xiao (Kolaborasi Guizhou, 75 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Standee Xiao (Kolaborasi Guizhou)",
+     "harga": 103000,
+     "dp": 52000
+    },
+    {
+     "nama": "Shikishi Akrilik Xiao (Kolaborasi Guizhou, 14×21 cm)",
+     "harga": 82000,
+     "dp": 41000
+    },
+    {
+     "nama": "Set Badge Chibi Xiao (Kolaborasi Guizhou, 58 mm, Lan Yan)",
+     "harga": 76000,
+     "dp": 38000
+    },
+    {
+     "nama": "Badge Xiao (Tema Pelabuhan Liyue, 75 mm, cetakan baru)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Kertas Xiao (Bulan di Awan)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Kotak Kenangan, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Ulang Tahun 2025, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Ulang Tahun 2023, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Ulang Tahun 2022, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Ulang Tahun 2021, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Plush Xiao (Karakter Chibi)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Set Badge Mini Xiao (Kenangan Foto, 38 mm)",
+     "harga": 55000,
+     "dp": 28000
+    },
+    {
+     "nama": "Badge Xiao (Genius Invokation, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Simfoni Duniawi, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Xiao (Kostum Misterius, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Chibi Xiao (Simfoni Duniawi, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Xiao (Stiker Chibi, 58 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Badge Xiao (Pesta Lezat, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Xiao (Ilustrasi Yaksha Pelindung, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Xiao (Tema, 58 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Xiao (Ilustrasi Pelabuhan Liyue, 75 mm)",
+     "harga": 47000,
+     "dp": 24000
+    },
+    {
+     "nama": "Gift Box Set Xiao (Ulang Tahun, badge, shikishi, surat)",
+     "harga": 243000,
+     "dp": 122000
+    },
+    {
+     "nama": "Set Arsip Xiao (Kotak Kenangan, photo card, halaman arsip, polaroid, pelindung kartu)",
+     "harga": 222000,
+     "dp": 111000
+    },
+    {
+     "nama": "Standee Akrilik Xiao (Tema Pelabuhan Liyue)",
+     "harga": 175000,
+     "dp": 88000
+    },
+    {
+     "nama": "Set Standee & Kartu Koleksi Xiao (Kenangan Foto)",
+     "harga": 142000,
+     "dp": 71000
+    },
+    {
+     "nama": "Standee Akrilik Xiao (Simfoni Duniawi)",
+     "harga": 175000,
+     "dp": 88000
+    },
+    {
+     "nama": "Gantungan Akrilik Xiao (Ulang Tahun 2023)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gantungan Akrilik Xiao (Ulang Tahun 2022)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gantungan Akrilik Xiao (Ulang Tahun 2021)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gantungan Model CD Xiao (Simfoni Duniawi)",
+     "harga": 144000,
+     "dp": 72000
+    },
+    {
+     "nama": "Gantungan Akrilik Tebal Xiao (Ilustrasi)",
+     "harga": 130000,
+     "dp": 65000
+    },
+    {
+     "nama": "Mainan Pajangan Bersuara Xiao (Taman Teyvat, + 2 baterai)",
+     "harga": 392000,
+     "dp": 196000
+    },
+    {
+     "nama": "Gantungan Plush Xiao (Main di Bawah Hujan)",
+     "harga": 308000,
+     "dp": 154000
+    },
+    {
+     "nama": "Boneka Plush Xiao (Bisikan Mimpi Manis)",
+     "harga": 351000,
+     "dp": 176000
+    },
+    {
+     "nama": "Bingkai Akrilik Penyimpan Badge Xiao",
+     "harga": 181000,
+     "dp": 91000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Jendela Lipat Xiao (Ulang Tahun 2025)",
+     "harga": 133000,
+     "dp": 67000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Logam Resin Xiao (Yaksha Pelindung)",
+     "harga": 112000,
+     "dp": 56000,
+     "habis": true
+    },
+    {
+     "nama": "Pajangan Tempat Pena Xiao (Kostum Misterius)",
+     "harga": 121000,
+     "dp": 61000
+    },
+    {
+     "nama": "Bantal Plush Xiao (Teyvat Zoo)",
+     "harga": 378000,
+     "dp": 189000
+    },
+    {
+     "nama": "Gantungan Akrilik Xiao (Stiker Chibi)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Gelang Tali Anyaman Xiao (Kesan Karakter)",
+     "harga": 198000,
+     "dp": 99000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Xiao (Genius Invokation Sumpah Yaksha)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Shikishi Xiao (Lantern Rite)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Shikishi Xiao (Ulang Tahun 2021)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Shikishi Xiao (Ulang Tahun 2022)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Shikishi Xiao (Ulang Tahun 2023)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Gantungan Akrilik Dua Lapis Xiao (Tema)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Standee Chibi Xiao (Lantern Rite)",
+     "harga": 142000,
+     "dp": 71000
+    },
+    {
+     "nama": "Tatakan Gelas Akrilik Xiao (Ulang Tahun)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Boneka Plush Ganti Baju Xiao (Kisah Bunga Musim Semi, + kartu identitas bonus)",
+     "harga": 510000,
+     "dp": 255000
+    },
+    {
+     "nama": "Gantungan Plush Karangan Bunga Xiao (Kisah Bunga Musim Semi)",
+     "harga": 263000,
+     "dp": 132000
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-005",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Merchandise Furina Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Furina: badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 41000,
+   "dp": 21000,
+   "varian": [
+    {
+     "nama": "Tali HP Furina (Perjalanan Mimpi Bintang)",
+     "harga": 198000,
+     "dp": 99000
+    },
+    {
+     "nama": "Polaroid Furina (Perjalanan Mimpi Bintang)",
+     "harga": 62000,
+     "dp": 31000
+    },
+    {
+     "nama": "Gantungan Pelindung Foto 4 Frame Chibi Furina (Perjalanan Mimpi Bintang)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Rangkaian Badge Model Tanghulu Chibi Furina (Perjalanan Mimpi Bintang)",
+     "harga": 112000,
+     "dp": 56000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Furina (Perjalanan Mimpi Bintang, 58 mm)",
+     "harga": 53000,
+     "dp": 27000
+    },
+    {
+     "nama": "Stempel Kayu Chibi dalam Kaleng Furina (Perjalanan Mimpi Bintang)",
+     "harga": 196000,
+     "dp": 98000
+    },
+    {
+     "nama": "Kipas Lipat Furina (Perjalanan Mimpi Bintang)",
+     "harga": 103000,
+     "dp": 52000
+    },
+    {
+     "nama": "Standee Multi-slot Furina (Perjalanan Mimpi Bintang)",
+     "harga": 232000,
+     "dp": 116000
+    },
+    {
+     "nama": "Phone Grip Furina (Pesta Musim Panas)",
+     "harga": 133000,
+     "dp": 67000
+    },
+    {
+     "nama": "Boneka Plush Duduk Furina (Kesan Tema)",
+     "harga": 898000,
+     "dp": 449000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Boneka Plush Furina (Pesta Musim Panas)",
+     "harga": 290000,
+     "dp": 145000
+    },
+    {
+     "nama": "Kipas Furina (Pesta Musim Panas)",
+     "harga": 67000,
+     "dp": 34000
+    },
+    {
+     "nama": "Badge Persegi Furina (Pesta Musim Panas)",
+     "harga": 71000,
+     "dp": 36000
+    },
+    {
+     "nama": "Kipas Angin Genggam Lipat Furina (Pesta Musim Panas)",
+     "harga": 279000,
+     "dp": 140000
+    },
+    {
+     "nama": "Shikishi Jendela Lipat Furina (Ulang Tahun 2025)",
+     "harga": 133000,
+     "dp": 67000
+    },
+    {
+     "nama": "Badge Furina (Ulang Tahun 2025, 75 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Cermin Furina (Ulang Tahun ke-5)",
+     "harga": 70000,
+     "dp": 35000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Furina (Jalan Pulang, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Gantungan Kartu Foto Bersama Furina (Jalan Pulang)",
+     "harga": 94000,
+     "dp": 47000
+    },
+    {
+     "nama": "Badge Furina (Foto Jalan Pulang, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Furina (Ulang Tahun ke-5, 65 mm)",
+     "harga": 53000,
+     "dp": 27000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Furina (Kotak Kenangan, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Furina (PV, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Chibi Furina (Pameran Teyvat, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Furina (Tema Kota Fontaine, 75 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Furina (Tema Kota Fontaine, 75 mm) • versi 2",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Furina (Stiker Chibi, 58 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Badge Furina (Tema, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Furina (Anekdot, 58 mm)",
+     "harga": 44000,
+     "dp": 22000
+    },
+    {
+     "nama": "Badge Furina (Surat Cahaya Bintang, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Furina (Kenangan Jalan Bintang, 58 mm)",
+     "harga": 56000,
+     "dp": 28000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Persegi Furina (Bintang di Laut Dalam A)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Furina (Ulang Tahun ke-3, 65 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Furina (Ulang Tahun ke-4, 65 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Set Badge Tutup Botol Furina (Fantasi Harum)",
+     "harga": 97000,
+     "dp": 49000
+    },
+    {
+     "nama": "Shaker Akrilik Furina (Kesan)",
+     "harga": 115000,
+     "dp": 58000
+    },
+    {
+     "nama": "Set Arsip Furina (Kotak Kenangan)",
+     "harga": 219000,
+     "dp": 110000
+    },
+    {
+     "nama": "Photo Card (isi 3) Furina (PV Karakter)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Set Kartu Koleksi Furina (Surat Cahaya Bintang)",
+     "harga": 64000,
+     "dp": 32000
+    },
+    {
+     "nama": "Set Tiket & Kartu Kenangan Furina (Ulang Tahun ke-5)",
+     "harga": 112000,
+     "dp": 56000
+    },
+    {
+     "nama": "Kartu Foto Bersama Akrilik Furina (Ulang Tahun Genshin)",
+     "harga": 89000,
+     "dp": 45000
+    },
+    {
+     "nama": "Gantungan Logam Quicksand Sorotan Panggung Furina",
+     "harga": 235000,
+     "dp": 118000
+    },
+    {
+     "nama": "Gantungan Akrilik Furina (Stiker Chibi)",
+     "harga": 85000,
+     "dp": 43000
+    },
+    {
+     "nama": "Gantungan Akrilik Furina (Tema)",
+     "harga": 97000,
+     "dp": 49000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Furina (Main di Bawah Hujan)",
+     "harga": 260000,
+     "dp": 130000
+    },
+    {
+     "nama": "Gantungan Plush Wangi Furina (Pesta Petualangan)",
+     "harga": 347000,
+     "dp": 174000
+    },
+    {
+     "nama": "Standee Akrilik Chibi Furina (Pameran Teyvat)",
+     "harga": 145000,
+     "dp": 73000
+    },
+    {
+     "nama": "Standee Akrilik Furina (Ulang Tahun ke-5)",
+     "harga": 214000,
+     "dp": 107000
+    },
+    {
+     "nama": "Standee Akrilik Furina (Tema Kota Fontaine)",
+     "harga": 205000,
+     "dp": 103000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Akrilik Furina (Tema Kota Fontaine) • versi 2",
+     "harga": 205000,
+     "dp": 103000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Shaker Set Furina (Surat Cahaya Bintang)",
+     "harga": 223000,
+     "dp": 112000
+    },
+    {
+     "nama": "Standee Quicksand Furina (PV)",
+     "harga": 223000,
+     "dp": 112000
+    },
+    {
+     "nama": "Pajangan Quicksand Furina (Anekdot)",
+     "harga": 145000,
+     "dp": 73000
+    },
+    {
+     "nama": "Pajangan Quicksand Furina (Preview Tarian Pendosa)",
+     "harga": 235000,
+     "dp": 118000,
+     "habis": true
+    },
+    {
+     "nama": "Magnet Kulkas Furina (Berburu Bayangan)",
+     "harga": 130000,
+     "dp": 65000
+    },
+    {
+     "nama": "Shikishi Akrilik Furina (Tarian Pendosa)",
+     "harga": 160000,
+     "dp": 80000,
+     "habis": true
+    },
+    {
+     "nama": "Shikishi Furina Model A (Tarian Pendosa)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Shikishi Furina Model B (Tarian Pendosa)",
+     "harga": 100000,
+     "dp": 50000
+    },
+    {
+     "nama": "Shikishi Furina (Anekdot)",
+     "harga": 106000,
+     "dp": 53000
+    },
+    {
+     "nama": "Cermin Lipat Akrilik Furina (Surat Cahaya Bintang)",
+     "harga": 127000,
+     "dp": 64000
+    },
+    {
+     "nama": "Map Dokumen Furina (Wish)",
+     "harga": 109000,
+     "dp": 55000
+    },
+    {
+     "nama": "Bantal Furina (Ulang Tahun Genshin, sarung + isi)",
+     "harga": 297000,
+     "dp": 149000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Akrilik Jumbo Furina (Wish)",
+     "harga": 205000,
+     "dp": 103000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Akrilik Setengah Badan Furina (Fantasi Harum)",
+     "harga": 232000,
+     "dp": 116000
+    },
+    {
+     "nama": "Tatakan Gelas Akrilik Tebal Furina (Ulang Tahun 2025)",
+     "harga": 205000,
+     "dp": 103000
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-006",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Gantungan & Boneka Plush Genshin Impact",
+   "deskripsi": "Pilihan gantungan plush dan boneka plush karakter Genshin Impact dari berbagai seri, termasuk Teyvat Zoo dan Bisikan Mimpi Manis. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih karakter favoritmu di daftar varian; tiap varian punya harga sendiri.",
+   "harga": 108000,
+   "dp": 54000,
+   "varian": [
+    {
+     "nama": "Gantungan Plush Bulat Tighnari (Teyvat Zoo)",
+     "harga": 200000,
+     "dp": 100000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Jean (Teyvat Zoo)",
+     "harga": 200000,
+     "dp": 100000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Freminet (Teyvat Zoo)",
+     "harga": 200000,
+     "dp": 100000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Amber (Teyvat Zoo)",
+     "harga": 200000,
+     "dp": 100000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Yaoyao (Teyvat Zoo)",
+     "harga": 161000,
+     "dp": 81000
+    },
+    {
+     "nama": "Gantungan Plush Diluc (Burung Hantu Malam)",
+     "harga": 111000,
+     "dp": 56000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Xiangling (Teyvat Zoo)",
+     "harga": 218000,
+     "dp": 109000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Tartaglia (Paus Pelahap Langit)",
+     "harga": 111000,
+     "dp": 56000
+    },
+    {
+     "nama": "Gantungan Boneka Plush Cryo Abyss Mage (12×14 cm)",
+     "harga": 200000,
+     "dp": 100000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Zhongli (Teyvat Zoo)",
+     "harga": 230000,
+     "dp": 115000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Kachina (Teyvat Zoo)",
+     "harga": 203000,
+     "dp": 102000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Neuvillette (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Ororon (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Lynette (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Cyno (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Diluc (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Tartaglia (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Yae Miko (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Wriothesley (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Keqing (Teyvat Zoo)",
+     "harga": 218000,
+     "dp": 109000
+    },
+    {
+     "nama": "Gantungan Plush Yae Miko (Rubah Suci)",
+     "harga": 257000,
+     "dp": 129000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Hu Tao (Boneka Rotan)",
+     "harga": 287000,
+     "dp": 144000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Plush Venti (Taman Teyvat)",
+     "harga": 339000,
+     "dp": 170000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Hilichurl",
+     "harga": 108000,
+     "dp": 54000
+    },
+    {
+     "nama": "Gantungan Plush Bersuara Kakuku",
+     "harga": 320000,
+     "dp": 160000
+    },
+    {
+     "nama": "Gantungan Plush Bulat Arataki Itto (Teyvat Zoo)",
+     "harga": 230000,
+     "dp": 115000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Plush Klee (Taman Teyvat)",
+     "harga": 258000,
+     "dp": 129000
+    },
+    {
+     "nama": "Gantungan Plush Klee (Dodoco, baru, plastik luar sudah dibuka)",
+     "harga": 230000,
+     "dp": 115000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Sigewinne (Rumah Ceria Teyvat)",
+     "harga": 384000,
+     "dp": 192000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Plush Kinich (Bisikan Mimpi Manis)",
+     "harga": 351000,
+     "dp": 176000
+    },
+    {
+     "nama": "Boneka Plush Neuvillette (Bisikan Mimpi Manis)",
+     "harga": 351000,
+     "dp": 176000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Plush Tighnari (Bisikan Mimpi Manis)",
+     "harga": 501000,
+     "dp": 251000
+    },
+    {
+     "nama": "Gantungan Plush Xiao (Bisikan Mimpi Manis)",
+     "harga": 263000,
+     "dp": 132000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Kinich (Bisikan Mimpi Manis)",
+     "harga": 263000,
+     "dp": 132000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Neuvillette (Bisikan Mimpi Manis)",
+     "harga": 263000,
+     "dp": 132000
+    },
+    {
+     "nama": "Gantungan Plush Tighnari (Bisikan Mimpi Manis)",
+     "harga": 263000,
+     "dp": 132000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Xiao (Teyvat Zoo)",
+     "harga": 227000,
+     "dp": 114000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Bulat Wanderer (Teyvat Zoo)",
+     "harga": 287000,
+     "dp": 144000,
+     "habis": true
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-007",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Merchandise Flins Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Flins: badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 50000,
+   "dp": 25000,
+   "varian": [
+    {
+     "nama": "Badge Flins (Perjalanan Mimpi Bintang, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Standee Multi-slot Flins (Perjalanan Mimpi Bintang)",
+     "harga": 202000,
+     "dp": 101000
+    },
+    {
+     "nama": "Badge Flins (Nod-Krai, Tema, 75 mm)",
+     "harga": 47000,
+     "dp": 24000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Flins Model A (Tema, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Flins Model B (Tema, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Flins (Stiker Chibi, Nod-Krai, 58 mm)",
+     "harga": 41000,
+     "dp": 21000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Karakter Flins (Karnaval 2026)",
+     "harga": 59000,
+     "dp": 30000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Flins (Kotak Kenangan, 58 mm)",
+     "harga": 50000,
+     "dp": 25000,
+     "habis": true
+    },
+    {
+     "nama": "Badge Flins (Lagu Bulan Hampa, Tema, 58 mm)",
+     "harga": 50000,
+     "dp": 25000
+    },
+    {
+     "nama": "Badge Flins (Nod-Krai Jalan Pulang Bulan, 58 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "habis": true
+    },
+    {
+     "nama": "Set Arsip Flins (Kotak Kenangan, pelindung, photo card, halaman arsip, polaroid)",
+     "harga": 225000,
+     "dp": 113000
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Flins (Balada Malam Bulan)",
+     "harga": 163000,
+     "dp": 82000,
+     "habis": true
+    },
+    {
+     "nama": "Standee Flins (Nod-Krai, Tema)",
+     "harga": 205000,
+     "dp": 103000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Plush Ganti Baju Flins (Kisah Bunga Musim Semi)",
+     "harga": 531000,
+     "dp": 266000
+    },
+    {
+     "nama": "Gantungan Pajangan Akrilik (Lagu Bulan Hampa, Tema)",
+     "harga": 112000,
+     "dp": 56000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Karangan Bunga Flins (Kisah Bunga Musim Semi)",
+     "harga": 263000,
+     "dp": 132000
+    },
+    {
+     "nama": "Gantungan Pajangan Akrilik Model A (Tema)",
+     "harga": 112000,
+     "dp": 56000,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Pajangan Akrilik Model B (Tema)",
+     "harga": 183000,
+     "dp": 92000,
+     "habis": true
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-008",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Koleksi Badge Varka Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Varka: badge, standee, gantungan akrilik, shikishi, plush, dan lainnya dari berbagai seri. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih produk yang kamu mau di daftar varian; tiap produk punya harga sendiri.",
+   "harga": 41000,
+   "dp": 21000,
+   "varian": [
+    {
+     "nama": "Badge Karakter Varka (75 mm)",
+     "harga": 41000,
+     "dp": 21000
+    },
+    {
+     "nama": "Badge Varka Model A (Penangkap Angin)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Badge Varka Model C (Prolog Lain)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Badge Varka Model D (Prolog Lain)",
+     "harga": 59000,
+     "dp": 30000
+    },
+    {
+     "nama": "Badge Varka Model E (Prolog Lain)",
+     "harga": 59000,
+     "dp": 30000
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-009",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "nama": "Boneka Plush Chibi Honkai: Star Rail",
+   "deskripsi": "Boneka plush chibi karakter Honkai: Star Rail, mulai dari Kafka, Acheron, Aventurine, sampai Phainon dan Castorice. Produk resmi berlisensi HoYoverse, baru dan masih bersegel dengan stiker anti-palsu. Pilih karakternya di daftar varian.",
+   "harga": 351000,
+   "dp": 176000,
+   "varian": [
+    {
+     "nama": "Boneka Plush Chibi Mydei",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Phainon",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Anaxa",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Kafka",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Acheron",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi March 7th",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi The Herta",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Aventurine",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Dr. Ratio",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Blade",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Castorice",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Dan Heng",
+     "harga": 411000,
+     "dp": 206000,
+     "habis": true
+    },
+    {
+     "nama": "Boneka Plush Chibi Dan Heng • Imbibitor Lunae",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Jing Yuan",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Jingliu",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Fu Xuan",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Khaslana",
+     "harga": 381000,
+     "dp": 191000
+    },
+    {
+     "nama": "Boneka Plush Chibi Evernight",
+     "harga": 351000,
+     "dp": 176000
+    },
+    {
+     "nama": "Boneka Plush Chibi Cyrene",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Busitu",
+     "harga": 411000,
+     "dp": 206000
+    },
+    {
+     "nama": "Boneka Plush Chibi Feiying",
+     "harga": 411000,
+     "dp": 206000
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
+   "catatan": "",
+   "siapKirim": ""
+  }
+ ],
+ "kloter": [
+  {
+   "nama": "Kloter 1 2027",
+   "buka": "2026-12-14",
+   "tutup": "2027-01-20",
+   "kirim": "2027-01-30",
+   "tibaAwal": "2027-03-30",
+   "tibaAkhir": "2027-04-30"
+  },
+  {
+   "nama": "Kloter 2 2027",
+   "buka": "2027-02-14",
+   "tutup": "2027-03-20",
+   "kirim": "2027-03-30",
+   "tibaAwal": "2027-05-30",
+   "tibaAkhir": "2027-06-30"
+  },
+  {
+   "nama": "Kloter 3 2027",
+   "buka": "2027-04-14",
+   "tutup": "2027-05-20",
+   "kirim": "2027-05-30",
+   "tibaAwal": "2027-07-30",
+   "tibaAkhir": "2027-08-30"
+  },
+  {
+   "nama": "Kloter 4 2027",
+   "buka": "2027-06-14",
+   "tutup": "2027-07-20",
+   "kirim": "2027-07-30",
+   "tibaAwal": "2027-09-30",
+   "tibaAkhir": "2027-10-30"
+  },
+  {
+   "nama": "Kloter 5 2027",
+   "buka": "2027-08-14",
+   "tutup": "2027-09-20",
+   "kirim": "2027-09-30",
+   "tibaAwal": "2027-11-30",
+   "tibaAkhir": "2027-12-30"
+  },
+  {
+   "nama": "Kloter 6 2027",
+   "buka": "2027-10-14",
+   "tutup": "2027-11-20",
+   "kirim": "2027-11-30",
+   "tibaAwal": "2028-01-30",
+   "tibaAkhir": "2028-02-29"
+  }
+ ]
 }
