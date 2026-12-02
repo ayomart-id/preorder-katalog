@@ -2928,92 +2928,110 @@
     {
      "nama": "Gantungan Plush Robin (Seasonal Doll)",
      "harga": 311000,
-     "dp": 156000
+     "dp": 156000,
+     "foto": "assets/foto/mer-011-v01.webp"
     },
     {
      "nama": "Badge Kaleng Robin (Girls' Dormitory)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v02.webp"
     },
     {
      "nama": "Badge Persegi Chibi Robin (Girls' Dormitory)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v03.webp"
     },
     {
      "nama": "Badge Robin (Star Sea Celebration, 75 mm)",
      "harga": 68000,
-     "dp": 34000
+     "dp": 34000,
+     "foto": "assets/foto/mer-011-v04.webp"
     },
     {
      "nama": "Badge Robin Behind the Curtain (Memories of Traveling with You)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v05.webp"
     },
     {
      "nama": "Badge Robin (Little Kitty, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v06.webp"
     },
     {
      "nama": "Badge Robin (Memories of Traveling with You)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v07.webp"
     },
     {
      "nama": "Badge Robin (Nameless Medal, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v08.webp"
     },
     {
      "nama": "Badge Robin (Light Cone Flowing Nightglow)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v09.webp"
     },
     {
      "nama": "Badge Robin (Autumn Celebration, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v10.webp"
     },
     {
      "nama": "Badge Chibi Robin (Autumn Celebration, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v11.webp"
     },
     {
      "nama": "Badge Robin (Invitation of the Stars, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v12.webp"
     },
     {
      "nama": "Badge Robin (Interstellar Journey, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v13.webp"
     },
     {
      "nama": "Badge Robin (Star Rail LIVE, 58 mm)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v14.webp"
     },
     {
      "nama": "Badge Persegi Robin (Pom-Pom Exhibition Hall)",
      "harga": 58000,
-     "dp": 29000
+     "dp": 29000,
+     "foto": "assets/foto/mer-011-v15.webp"
     },
     {
      "nama": "Badge Robin (Echoes of the Stars, 75 mm)",
      "harga": 68000,
-     "dp": 34000
+     "dp": 34000,
+     "foto": "assets/foto/mer-011-v16.webp"
     },
     {
      "nama": "Badge Robin (Illustration, 75 mm)",
      "harga": 68000,
-     "dp": 34000
+     "dp": 34000,
+     "foto": "assets/foto/mer-011-v17.webp"
     },
     {
      "nama": "Set Badge Robin (Jimi's Reception Room)",
      "harga": 114000,
-     "dp": 57000
+     "dp": 57000,
+     "foto": "assets/foto/mer-011-v18.webp"
     },
     {
      "nama": "Badge Logam Robin (Jimi's Reception Room)",
@@ -3023,7 +3041,8 @@
     {
      "nama": "Kartu Model Film Robin (Invitation of the Stars)",
      "harga": 39000,
-     "dp": 20000
+     "dp": 20000,
+     "foto": "assets/foto/mer-011-v20.webp"
     },
     {
      "nama": "Tiket Laser Robin (Autumn Celebration)",
@@ -3033,7 +3052,8 @@
     {
      "nama": "Tiket Laser Robin (Star Rail LIVE)",
      "harga": 39000,
-     "dp": 20000
+     "dp": 20000,
+     "foto": "assets/foto/mer-011-v22.webp"
     },
     {
      "nama": "Set Kartu Koleksi Laser Chibi (Autumn Celebration)",
@@ -3043,37 +3063,44 @@
     {
      "nama": "Gantungan Akrilik Robin (Little Kitty)",
      "harga": 105000,
-     "dp": 53000
+     "dp": 53000,
+     "foto": "assets/foto/mer-011-v24.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Star Rail LIVE)",
      "harga": 105000,
-     "dp": 53000
+     "dp": 53000,
+     "foto": "assets/foto/mer-011-v25.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Echoes of the Stars)",
      "harga": 119000,
-     "dp": 60000
+     "dp": 60000,
+     "foto": "assets/foto/mer-011-v26.webp"
     },
     {
      "nama": "Gantungan Shaker Chibi Robin (Autumn Celebration)",
      "harga": 212000,
-     "dp": 106000
+     "dp": 106000,
+     "foto": "assets/foto/mer-011-v27.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Pom-Pom Exhibition Hall)",
      "harga": 105000,
-     "dp": 53000
+     "dp": 53000,
+     "foto": "assets/foto/mer-011-v28.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Illustration)",
      "harga": 119000,
-     "dp": 60000
+     "dp": 60000,
+     "foto": "assets/foto/mer-011-v29.webp"
     },
     {
      "nama": "Gantungan Akrilik Quicksand Robin (Invitation of the Stars)",
      "harga": 149000,
-     "dp": 75000
+     "dp": 75000,
+     "foto": "assets/foto/mer-011-v30.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Autumn Celebration)",
@@ -3093,27 +3120,32 @@
     {
      "nama": "Pajangan Akrilik Robin (Interstellar Journey)",
      "harga": 136000,
-     "dp": 68000
+     "dp": 68000,
+     "foto": "assets/foto/mer-011-v34.webp"
     },
     {
      "nama": "Pajangan Stempel Robin (Nameless Medal)",
      "harga": 136000,
-     "dp": 68000
+     "dp": 68000,
+     "foto": "assets/foto/mer-011-v35.webp"
     },
     {
      "nama": "Pajangan Quicksand Robin (Star Rail LIVE)",
      "harga": 156000,
-     "dp": 78000
+     "dp": 78000,
+     "foto": "assets/foto/mer-011-v36.webp"
     },
     {
      "nama": "Standee Akrilik Robin (Star Rail LIVE)",
      "harga": 185000,
-     "dp": 93000
+     "dp": 93000,
+     "foto": "assets/foto/mer-011-v37.webp"
     },
     {
      "nama": "Standee Akrilik Robin (Little Kitty)",
      "harga": 185000,
-     "dp": 93000
+     "dp": 93000,
+     "foto": "assets/foto/mer-011-v38.webp"
     },
     {
      "nama": "Standee Akrilik Robin (Autumn Celebration)",
@@ -3143,22 +3175,26 @@
     {
      "nama": "Tas Serbaguna Robin (Jimi's Reception Room)",
      "harga": 226000,
-     "dp": 113000
+     "dp": 113000,
+     "foto": "assets/foto/mer-011-v44.webp"
     },
     {
      "nama": "Set Pembatas Buku Magnet Robin (Pom-Pom Exhibition Hall)",
      "harga": 93000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-011-v45.webp"
     },
     {
      "nama": "Set Undangan Charmony Festival (isi 8)",
      "harga": 255000,
-     "dp": 128000
+     "dp": 128000,
+     "foto": "assets/foto/mer-011-v46.webp"
     },
     {
      "nama": "Kartu Koleksi Robin (Little Kitty)",
      "harga": 39000,
-     "dp": 20000
+     "dp": 20000,
+     "foto": "assets/foto/mer-011-v47.webp"
     },
     {
      "nama": "Gantungan PU Robin (Big Head)",
@@ -3170,52 +3206,64 @@
      "nama": "Bantal Persegi Robin (Little Kitty)",
      "harga": 0,
      "dp": 0,
-     "habis": true
+     "habis": true,
+     "foto": "assets/foto/mer-011-v49.webp"
     },
     {
      "nama": "Gantungan Plush Robin (Big Head)",
      "harga": 185000,
-     "dp": 93000
+     "dp": 93000,
+     "foto": "assets/foto/mer-011-v50.webp"
     },
     {
      "nama": "Pajangan Stempel Akrilik (Nameless Medal)",
      "harga": 136000,
-     "dp": 68000
+     "dp": 68000,
+     "foto": "assets/foto/mer-011-v51.webp"
     },
     {
      "nama": "Standee Akrilik Robin (Girls' Dormitory)",
      "harga": 185000,
-     "dp": 93000
+     "dp": 93000,
+     "foto": "assets/foto/mer-011-v52.webp"
     },
     {
      "nama": "Kartu Koleksi Robin (Girls' Dormitory)",
      "harga": 46000,
-     "dp": 23000
+     "dp": 23000,
+     "foto": "assets/foto/mer-011-v53.webp"
     },
     {
      "nama": "Standee Mini Chibi Robin (Girls' Dormitory)",
      "harga": 96000,
-     "dp": 48000
+     "dp": 48000,
+     "foto": "assets/foto/mer-011-v54.webp"
     },
     {
      "nama": "Gantungan Akrilik Chibi Robin (Girls' Dormitory)",
      "harga": 140000,
-     "dp": 70000
+     "dp": 70000,
+     "foto": "assets/foto/mer-011-v55.webp"
     },
     {
      "nama": "Bantal Robin (Girls' Dormitory, isi + sarung)",
      "harga": 326000,
-     "dp": 163000
+     "dp": 163000,
+     "foto": "assets/foto/mer-011-v56.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Girls' Dormitory)",
      "harga": 140000,
-     "dp": 70000
+     "dp": 70000,
+     "foto": "assets/foto/mer-011-v57.webp"
     }
    ],
    "kuota": null,
    "terisi": 0,
-   "foto": [],
+   "foto": [
+    "assets/foto/mer-011-1.webp",
+    "assets/foto/mer-011-2.webp"
+   ],
    "catatan": "",
    "siapKirim": ""
   }
