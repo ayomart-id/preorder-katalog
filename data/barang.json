@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T16:30:00+07:00",
+ "diperbarui": "2026-12-02T18:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -2912,6 +2912,310 @@
     "assets/foto/mer-010-2.webp",
     "assets/foto/mer-010-3.webp"
    ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-011",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Honkai: Star Rail",
+   "nama": "Koleksi Merchandise Robin Honkai: Star Rail",
+   "deskripsi": "Kumpulan merchandise resmi Robin dari Honkai: Star Rail: badge, tiket laser, kartu koleksi, gantungan akrilik, standee, plush, bantal, dan lainnya dari berbagai seri (Girls' Dormitory, Autumn Celebration, Star Rail LIVE, Pom-Pom Exhibition Hall, dan lainnya). Produk resmi berlisensi HoYoverse, baru dan bersegel dengan stiker anti-palsu. Pilih produk di daftar varian; tiap produk punya harga sendiri dan stoknya terbatas.",
+   "harga": 39000,
+   "dp": 20000,
+   "varian": [
+    {
+     "nama": "Gantungan Plush Robin (Seasonal Doll)",
+     "harga": 311000,
+     "dp": 156000
+    },
+    {
+     "nama": "Badge Kaleng Robin (Girls' Dormitory)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Persegi Chibi Robin (Girls' Dormitory)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Star Sea Celebration, 75 mm)",
+     "harga": 68000,
+     "dp": 34000
+    },
+    {
+     "nama": "Badge Robin Behind the Curtain (Memories of Traveling with You)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Little Kitty, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Memories of Traveling with You)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Nameless Medal, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Light Cone Flowing Nightglow)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Autumn Celebration, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Chibi Robin (Autumn Celebration, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Invitation of the Stars, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Interstellar Journey, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Star Rail LIVE, 58 mm)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Persegi Robin (Pom-Pom Exhibition Hall)",
+     "harga": 58000,
+     "dp": 29000
+    },
+    {
+     "nama": "Badge Robin (Echoes of the Stars, 75 mm)",
+     "harga": 68000,
+     "dp": 34000
+    },
+    {
+     "nama": "Badge Robin (Illustration, 75 mm)",
+     "harga": 68000,
+     "dp": 34000
+    },
+    {
+     "nama": "Set Badge Robin (Jimi's Reception Room)",
+     "harga": 114000,
+     "dp": 57000
+    },
+    {
+     "nama": "Badge Logam Robin (Jimi's Reception Room)",
+     "harga": 139000,
+     "dp": 70000
+    },
+    {
+     "nama": "Kartu Model Film Robin (Invitation of the Stars)",
+     "harga": 39000,
+     "dp": 20000
+    },
+    {
+     "nama": "Tiket Laser Robin (Autumn Celebration)",
+     "harga": 56000,
+     "dp": 28000
+    },
+    {
+     "nama": "Tiket Laser Robin (Star Rail LIVE)",
+     "harga": 39000,
+     "dp": 20000
+    },
+    {
+     "nama": "Set Kartu Koleksi Laser Chibi (Autumn Celebration)",
+     "harga": 75000,
+     "dp": 38000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Little Kitty)",
+     "harga": 105000,
+     "dp": 53000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Star Rail LIVE)",
+     "harga": 105000,
+     "dp": 53000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Echoes of the Stars)",
+     "harga": 119000,
+     "dp": 60000
+    },
+    {
+     "nama": "Gantungan Shaker Chibi Robin (Autumn Celebration)",
+     "harga": 212000,
+     "dp": 106000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Pom-Pom Exhibition Hall)",
+     "harga": 105000,
+     "dp": 53000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Illustration)",
+     "harga": 119000,
+     "dp": 60000
+    },
+    {
+     "nama": "Gantungan Akrilik Quicksand Robin (Invitation of the Stars)",
+     "harga": 149000,
+     "dp": 75000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Autumn Celebration)",
+     "harga": 105000,
+     "dp": 53000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Light Cone Flowing Nightglow)",
+     "harga": 119000,
+     "dp": 60000
+    },
+    {
+     "nama": "Boneka Jari Plush Robin (Sparkle's Finger Puppet)",
+     "harga": 250000,
+     "dp": 125000
+    },
+    {
+     "nama": "Pajangan Akrilik Robin (Interstellar Journey)",
+     "harga": 136000,
+     "dp": 68000
+    },
+    {
+     "nama": "Pajangan Stempel Robin (Nameless Medal)",
+     "harga": 136000,
+     "dp": 68000
+    },
+    {
+     "nama": "Pajangan Quicksand Robin (Star Rail LIVE)",
+     "harga": 156000,
+     "dp": 78000
+    },
+    {
+     "nama": "Standee Akrilik Robin (Star Rail LIVE)",
+     "harga": 185000,
+     "dp": 93000
+    },
+    {
+     "nama": "Standee Akrilik Robin (Little Kitty)",
+     "harga": 185000,
+     "dp": 93000
+    },
+    {
+     "nama": "Standee Akrilik Robin (Autumn Celebration)",
+     "harga": 227000,
+     "dp": 114000
+    },
+    {
+     "nama": "Standee Akrilik Robin (Illustration, Path of Harmony)",
+     "harga": 227000,
+     "dp": 114000
+    },
+    {
+     "nama": "Shikishi Akrilik Robin (Light Cone Flowing Nightglow)",
+     "harga": 185000,
+     "dp": 93000
+    },
+    {
+     "nama": "Magnet Kulkas Robin (Pom-Pom Exhibition Hall)",
+     "harga": 119000,
+     "dp": 60000
+    },
+    {
+     "nama": "Pembatas Buku Logam Robin (Origami Bird Match)",
+     "harga": 93000,
+     "dp": 47000
+    },
+    {
+     "nama": "Tas Serbaguna Robin (Jimi's Reception Room)",
+     "harga": 226000,
+     "dp": 113000
+    },
+    {
+     "nama": "Set Pembatas Buku Magnet Robin (Pom-Pom Exhibition Hall)",
+     "harga": 93000,
+     "dp": 47000
+    },
+    {
+     "nama": "Set Undangan Charmony Festival (isi 8)",
+     "harga": 255000,
+     "dp": 128000
+    },
+    {
+     "nama": "Kartu Koleksi Robin (Little Kitty)",
+     "harga": 39000,
+     "dp": 20000
+    },
+    {
+     "nama": "Gantungan PU Robin (Big Head)",
+     "harga": 0,
+     "dp": 0,
+     "habis": true
+    },
+    {
+     "nama": "Bantal Persegi Robin (Little Kitty)",
+     "harga": 0,
+     "dp": 0,
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Robin (Big Head)",
+     "harga": 185000,
+     "dp": 93000
+    },
+    {
+     "nama": "Pajangan Stempel Akrilik (Nameless Medal)",
+     "harga": 136000,
+     "dp": 68000
+    },
+    {
+     "nama": "Standee Akrilik Robin (Girls' Dormitory)",
+     "harga": 185000,
+     "dp": 93000
+    },
+    {
+     "nama": "Kartu Koleksi Robin (Girls' Dormitory)",
+     "harga": 46000,
+     "dp": 23000
+    },
+    {
+     "nama": "Standee Mini Chibi Robin (Girls' Dormitory)",
+     "harga": 96000,
+     "dp": 48000
+    },
+    {
+     "nama": "Gantungan Akrilik Chibi Robin (Girls' Dormitory)",
+     "harga": 140000,
+     "dp": 70000
+    },
+    {
+     "nama": "Bantal Robin (Girls' Dormitory, isi + sarung)",
+     "harga": 326000,
+     "dp": 163000
+    },
+    {
+     "nama": "Gantungan Akrilik Robin (Girls' Dormitory)",
+     "harga": 140000,
+     "dp": 70000
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [],
    "catatan": "",
    "siapKirim": ""
   }
