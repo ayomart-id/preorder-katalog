@@ -2613,25 +2613,25 @@
    "ip": "Genshin Impact",
    "nama": "Blind Box Gantungan Plush Chibi Genshin Impact Seri Pesta Malam Gemerlap",
    "deskripsi": "Gantungan plush chibi resmi Genshin Impact seri Pesta Malam Gemerlap, karakter memakai busana pesta. Pilih blind box acak (satuan, paket 2 atau 3), atau langsung pilih karakternya. Produk resmi berlisensi HoYoverse, baru dan bersegel dengan stiker anti-palsu.",
-   "harga": 166000,
-   "dp": 83000,
+   "harga": 172000,
+   "dp": 86000,
    "varian": [
     {
      "nama": "Blind Box Acak (1 box)",
-     "harga": 166000,
-     "dp": 83000,
+     "harga": 200000,
+     "dp": 100000,
      "foto": "assets/foto/box-003-v01.webp"
     },
     {
      "nama": "Paket 2 Blind Box Acak",
-     "harga": 304000,
-     "dp": 152000,
+     "harga": 350000,
+     "dp": 175000,
      "foto": "assets/foto/box-003-v02.webp"
     },
     {
      "nama": "Paket 3 Blind Box Acak",
-     "harga": 553000,
-     "dp": 277000,
+     "harga": 500000,
+     "dp": 250000,
      "foto": "assets/foto/box-003-v03.webp"
     },
     {
