@@ -3036,7 +3036,8 @@
     {
      "nama": "Badge Logam Robin (Jimi's Reception Room)",
      "harga": 139000,
-     "dp": 70000
+     "dp": 70000,
+     "foto": "assets/foto/mer-011-v19.webp"
     },
     {
      "nama": "Kartu Model Film Robin (Invitation of the Stars)",
@@ -3047,7 +3048,8 @@
     {
      "nama": "Tiket Laser Robin (Autumn Celebration)",
      "harga": 56000,
-     "dp": 28000
+     "dp": 28000,
+     "foto": "assets/foto/mer-011-v21.webp"
     },
     {
      "nama": "Tiket Laser Robin (Star Rail LIVE)",
@@ -3058,7 +3060,8 @@
     {
      "nama": "Set Kartu Koleksi Laser Chibi (Autumn Celebration)",
      "harga": 75000,
-     "dp": 38000
+     "dp": 38000,
+     "foto": "assets/foto/mer-011-v23.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Little Kitty)",
@@ -3105,17 +3108,20 @@
     {
      "nama": "Gantungan Akrilik Robin (Autumn Celebration)",
      "harga": 105000,
-     "dp": 53000
+     "dp": 53000,
+     "foto": "assets/foto/mer-011-v31.webp"
     },
     {
      "nama": "Gantungan Akrilik Robin (Light Cone Flowing Nightglow)",
      "harga": 119000,
-     "dp": 60000
+     "dp": 60000,
+     "foto": "assets/foto/mer-011-v32.webp"
     },
     {
      "nama": "Boneka Jari Plush Robin (Sparkle's Finger Puppet)",
      "harga": 250000,
-     "dp": 125000
+     "dp": 125000,
+     "foto": "assets/foto/mer-011-v33.webp"
     },
     {
      "nama": "Pajangan Akrilik Robin (Interstellar Journey)",
@@ -3150,27 +3156,32 @@
     {
      "nama": "Standee Akrilik Robin (Autumn Celebration)",
      "harga": 227000,
-     "dp": 114000
+     "dp": 114000,
+     "foto": "assets/foto/mer-011-v39.webp"
     },
     {
      "nama": "Standee Akrilik Robin (Illustration, Path of Harmony)",
      "harga": 227000,
-     "dp": 114000
+     "dp": 114000,
+     "foto": "assets/foto/mer-011-v40.webp"
     },
     {
      "nama": "Shikishi Akrilik Robin (Light Cone Flowing Nightglow)",
      "harga": 185000,
-     "dp": 93000
+     "dp": 93000,
+     "foto": "assets/foto/mer-011-v41.webp"
     },
     {
      "nama": "Magnet Kulkas Robin (Pom-Pom Exhibition Hall)",
      "harga": 119000,
-     "dp": 60000
+     "dp": 60000,
+     "foto": "assets/foto/mer-011-v42.webp"
     },
     {
      "nama": "Pembatas Buku Logam Robin (Origami Bird Match)",
      "harga": 93000,
-     "dp": 47000
+     "dp": 47000,
+     "foto": "assets/foto/mer-011-v43.webp"
     },
     {
      "nama": "Tas Serbaguna Robin (Jimi's Reception Room)",
@@ -3262,7 +3273,8 @@
    "terisi": 0,
    "foto": [
     "assets/foto/mer-011-1.webp",
-    "assets/foto/mer-011-2.webp"
+    "assets/foto/mer-011-2.webp",
+    "assets/foto/mer-011-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
