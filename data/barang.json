@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T19:00:00+07:00",
+ "diperbarui": "2026-12-02T14:00:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -2520,6 +2520,195 @@
     "assets/foto/box-001-1.webp",
     "assets/foto/box-001-2.webp",
     "assets/foto/box-001-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "BOX-002",
+   "status": "Tayang",
+   "kategori": "Blind Box",
+   "ip": "One Piece",
+   "nama": "Blind Box Figure One Piece Wano Kuni (Seri Kocak) TOPTOY",
+   "deskripsi": "Figure blind box resmi TOPTOY dari One Piece arc Wano Kuni dengan pose kocak. Pilih blind box acak (satuan atau paket 2 isi tidak dobel), satu set box isi 6 dengan peluang dapat Secret, atau karakter pasti. Untuk karakter pasti, kemasan luar sudah dibuka untuk memastikan karakternya; figurenya tetap baru. Produk resmi berlisensi, baru dan bersegel.",
+   "harga": 190000,
+   "dp": 95000,
+   "varian": [
+    {
+     "nama": "Blind Box Acak (1 box)",
+     "harga": 205000,
+     "dp": 103000,
+     "foto": "assets/foto/box-002-v01.webp"
+    },
+    {
+     "nama": "Paket 2 Blind Box Acak (tidak dobel)",
+     "harga": 379000,
+     "dp": 190000,
+     "foto": "assets/foto/box-002-v02.webp"
+    },
+    {
+     "nama": "1 Set Box Isi 6 (tidak dobel, peluang Secret)",
+     "harga": 1248000,
+     "dp": 624000,
+     "foto": "assets/foto/box-002-v03.webp"
+    },
+    {
+     "nama": "Luffy (karakter pasti)",
+     "harga": 255000,
+     "dp": 128000,
+     "foto": "assets/foto/box-002-v04.webp"
+    },
+    {
+     "nama": "Zoro (karakter pasti)",
+     "harga": 243000,
+     "dp": 122000,
+     "foto": "assets/foto/box-002-v05.webp"
+    },
+    {
+     "nama": "Nami (karakter pasti)",
+     "harga": 202000,
+     "dp": 101000,
+     "foto": "assets/foto/box-002-v06.webp"
+    },
+    {
+     "nama": "Usopp (karakter pasti)",
+     "harga": 190000,
+     "dp": 95000,
+     "foto": "assets/foto/box-002-v07.webp"
+    },
+    {
+     "nama": "Chopper (karakter pasti)",
+     "harga": 193000,
+     "dp": 97000,
+     "foto": "assets/foto/box-002-v08.webp"
+    },
+    {
+     "nama": "Robin (karakter pasti)",
+     "harga": 226000,
+     "dp": 113000,
+     "foto": "assets/foto/box-002-v09.webp"
+    },
+    {
+     "nama": "Secret Sanji (karakter pasti)",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/box-002-v10.webp",
+     "habis": true
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/box-002-1.webp",
+    "assets/foto/box-002-2.webp",
+    "assets/foto/box-002-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "BOX-003",
+   "status": "Tayang",
+   "kategori": "Blind Box",
+   "ip": "Genshin Impact",
+   "nama": "Blind Box Gantungan Plush Chibi Genshin Impact Seri Pesta Malam Gemerlap",
+   "deskripsi": "Gantungan plush chibi resmi Genshin Impact seri Pesta Malam Gemerlap, karakter memakai busana pesta. Pilih blind box acak (satuan, paket 2 atau 3), atau langsung pilih karakternya. Produk resmi berlisensi HoYoverse, baru dan bersegel dengan stiker anti-palsu.",
+   "harga": 166000,
+   "dp": 83000,
+   "varian": [
+    {
+     "nama": "Blind Box Acak (1 box)",
+     "harga": 166000,
+     "dp": 83000,
+     "foto": "assets/foto/box-003-v01.webp"
+    },
+    {
+     "nama": "Paket 2 Blind Box Acak",
+     "harga": 304000,
+     "dp": 152000,
+     "foto": "assets/foto/box-003-v02.webp"
+    },
+    {
+     "nama": "Paket 3 Blind Box Acak",
+     "harga": 553000,
+     "dp": 277000,
+     "foto": "assets/foto/box-003-v03.webp"
+    },
+    {
+     "nama": "1 Set Box Isi 10 (semua karakter)",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/box-003-v04.webp",
+     "habis": true
+    },
+    {
+     "nama": "Keqing (karakter pasti)",
+     "harga": 181000,
+     "dp": 91000,
+     "foto": "assets/foto/box-003-v05.webp"
+    },
+    {
+     "nama": "Diluc (karakter pasti)",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/box-003-v06.webp",
+     "habis": true
+    },
+    {
+     "nama": "Tartaglia (karakter pasti)",
+     "harga": 240000,
+     "dp": 120000,
+     "foto": "assets/foto/box-003-v07.webp"
+    },
+    {
+     "nama": "Eula (karakter pasti)",
+     "harga": 172000,
+     "dp": 86000,
+     "foto": "assets/foto/box-003-v08.webp"
+    },
+    {
+     "nama": "Yoimiya (karakter pasti)",
+     "harga": 198000,
+     "dp": 99000,
+     "foto": "assets/foto/box-003-v09.webp"
+    },
+    {
+     "nama": "Yae Miko (karakter pasti)",
+     "harga": 190000,
+     "dp": 95000,
+     "foto": "assets/foto/box-003-v10.webp"
+    },
+    {
+     "nama": "Kamisato Ayato (karakter pasti)",
+     "harga": 193000,
+     "dp": 97000,
+     "foto": "assets/foto/box-003-v11.webp"
+    },
+    {
+     "nama": "Cyno (karakter pasti)",
+     "harga": 172000,
+     "dp": 86000,
+     "foto": "assets/foto/box-003-v12.webp"
+    },
+    {
+     "nama": "Alhaitham (karakter pasti)",
+     "harga": 282000,
+     "dp": 141000,
+     "foto": "assets/foto/box-003-v13.webp"
+    },
+    {
+     "nama": "Wanderer (karakter pasti)",
+     "harga": 330000,
+     "dp": 165000,
+     "foto": "assets/foto/box-003-v14.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/box-003-1.webp",
+    "assets/foto/box-003-2.webp",
+    "assets/foto/box-003-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
