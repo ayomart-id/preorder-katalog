@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T14:00:00+07:00",
+ "diperbarui": "2026-12-02T16:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -2709,6 +2709,208 @@
     "assets/foto/box-003-1.webp",
     "assets/foto/box-003-2.webp",
     "assets/foto/box-003-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-010",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Honkai: Star Rail",
+   "nama": "Koleksi Gantungan Plush Honkai: Star Rail",
+   "deskripsi": "Kumpulan gantungan plush resmi Honkai: Star Rail dari beberapa seri: Seasonal Doll (Phainon, Castorice, Cyrene, Robin, Firefly, dan lainnya), Big Head, boneka jari Sparkle's Finger Puppet, dan gantungan burung kecil. Produk resmi berlisensi HoYoverse, baru dan bersegel dengan stiker anti-palsu. Pilih karakternya di daftar varian; tiap varian punya harga sendiri dan stoknya terbatas.",
+   "harga": 123000,
+   "dp": 62000,
+   "varian": [
+    {
+     "nama": "Gantungan Plush Phainon (Seasonal Doll)",
+     "harga": 276000,
+     "dp": 138000,
+     "foto": "assets/foto/mer-010-v01.webp"
+    },
+    {
+     "nama": "Gantungan Plush Castorice (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v02.webp"
+    },
+    {
+     "nama": "Gantungan Plush Cyrene (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v03.webp"
+    },
+    {
+     "nama": "Gantungan Plush Mydei (Seasonal Doll)",
+     "harga": 276000,
+     "dp": 138000,
+     "foto": "assets/foto/mer-010-v04.webp"
+    },
+    {
+     "nama": "Gantungan Plush Hyacine (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v05.webp"
+    },
+    {
+     "nama": "Gantungan Plush Anaxa (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v06.webp"
+    },
+    {
+     "nama": "Gantungan Plush Little Ika",
+     "harga": 279000,
+     "dp": 140000
+    },
+    {
+     "nama": "Gantungan Plush Sunday (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v08.webp"
+    },
+    {
+     "nama": "Gantungan Plush Firefly (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v09.webp"
+    },
+    {
+     "nama": "Gantungan Plush Robin (Seasonal Doll)",
+     "harga": 267000,
+     "dp": 134000,
+     "foto": "assets/foto/mer-010-v10.webp"
+    },
+    {
+     "nama": "Gantungan Plush Argenti (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v11.webp"
+    },
+    {
+     "nama": "Gantungan Plush Topaz (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v12.webp"
+    },
+    {
+     "nama": "Gantungan Plush Boothill (Seasonal Doll)",
+     "harga": 249000,
+     "dp": 125000,
+     "foto": "assets/foto/mer-010-v13.webp"
+    },
+    {
+     "nama": "Gantungan Plush Robin (Big Head)",
+     "harga": 165000,
+     "dp": 83000,
+     "foto": "assets/foto/mer-010-v14.webp"
+    },
+    {
+     "nama": "Gantungan Plush Sunday (Big Head)",
+     "harga": 165000,
+     "dp": 83000,
+     "foto": "assets/foto/mer-010-v15.webp"
+    },
+    {
+     "nama": "Gantungan Plush Firefly (Big Head)",
+     "harga": 165000,
+     "dp": 83000,
+     "foto": "assets/foto/mer-010-v16.webp"
+    },
+    {
+     "nama": "Gantungan Plush Dan Heng • Imbibitor Lunae (Big Head)",
+     "harga": 153000,
+     "dp": 77000,
+     "foto": "assets/foto/mer-010-v17.webp"
+    },
+    {
+     "nama": "Gantungan Plush Aventurine (Big Head)",
+     "harga": 153000,
+     "dp": 77000,
+     "foto": "assets/foto/mer-010-v18.webp"
+    },
+    {
+     "nama": "Gantungan Plush March 7th (Big Head)",
+     "harga": 153000,
+     "dp": 77000,
+     "foto": "assets/foto/mer-010-v19.webp"
+    },
+    {
+     "nama": "Gantungan Plush Kafka (Big Head)",
+     "harga": 153000,
+     "dp": 77000,
+     "foto": "assets/foto/mer-010-v20.webp"
+    },
+    {
+     "nama": "Gantungan Plush Jing Yuan (Big Head)",
+     "harga": 153000,
+     "dp": 77000,
+     "foto": "assets/foto/mer-010-v21.webp"
+    },
+    {
+     "nama": "Boneka Jari Plush Robin (Sparkle's Finger Puppet)",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/mer-010-v22.webp",
+     "habis": true
+    },
+    {
+     "nama": "Boneka Jari Plush Sparkle (Sparkle's Finger Puppet)",
+     "harga": 188000,
+     "dp": 94000,
+     "foto": "assets/foto/mer-010-v23.webp"
+    },
+    {
+     "nama": "Boneka Jari Plush Acheron (Sparkle's Finger Puppet)",
+     "harga": 203000,
+     "dp": 102000,
+     "foto": "assets/foto/mer-010-v24.webp"
+    },
+    {
+     "nama": "Boneka Jari Plush Boothill (Sparkle's Finger Puppet)",
+     "harga": 188000,
+     "dp": 94000,
+     "foto": "assets/foto/mer-010-v25.webp"
+    },
+    {
+     "nama": "Boneka Jari Plush Dr. Ratio (Sparkle's Finger Puppet)",
+     "harga": 188000,
+     "dp": 94000,
+     "foto": "assets/foto/mer-010-v26.webp"
+    },
+    {
+     "nama": "Gantungan Plush Burung Aventurine",
+     "harga": 123000,
+     "dp": 62000,
+     "foto": "assets/foto/mer-010-v27.webp"
+    },
+    {
+     "nama": "Gantungan Plush Burung Firefly",
+     "harga": 123000,
+     "dp": 62000,
+     "foto": "assets/foto/mer-010-v28.webp"
+    },
+    {
+     "nama": "Gantungan Plush Burung Robin",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/mer-010-v29.webp",
+     "habis": true
+    },
+    {
+     "nama": "Gantungan Plush Burung Boothill",
+     "harga": 0,
+     "dp": 0,
+     "habis": true
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-010-1.webp",
+    "assets/foto/mer-010-2.webp",
+    "assets/foto/mer-010-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
