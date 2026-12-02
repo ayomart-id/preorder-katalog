@@ -91,8 +91,11 @@
   @media (min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}}
   @media (min-width:980px){.grid{grid-template-columns:repeat(4,1fr)}}
   .kartu{position:relative;background:#fff;border-radius:20px;border:0;display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;color:inherit;transition:transform .15s,box-shadow .15s;box-shadow:0 3px 8px rgba(20,20,40,.28)}
-  .k-foto{position:relative;flex:none;width:100%;aspect-ratio:1;overflow:hidden;background:#111}
-  .k-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#fff}
+  .k-foto{position:relative;flex:none;width:100%;aspect-ratio:1;overflow:hidden;background:#E6EBF7;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:2px}
+  .k-foto img{width:100%;height:100%;min-height:0;object-fit:cover;display:block;background:#fff}
+  .k-foto img:first-child{grid-row:1/3}
+  .k-foto.satu{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr)}
+  .k-foto.satu img:first-child{grid-row:auto}
   .k-foto .lencana.contoh{left:8px;top:8px}
   .k-badan{display:flex;flex-direction:column;padding:12px 14px 14px;flex:1}
   .k-kode{font-weight:600;font-size:13px;color:var(--sekunder);letter-spacing:.3px}
@@ -394,11 +397,11 @@
   }
 
   function kartu(b){
-    var k=keadaan(b), r=rentang(b), f=(b.foto||[])[0]||"assets/maskot.webp";
+    var k=keadaan(b), r=rentang(b), fs=(b.foto||[]).slice(0,3); if(!fs.length) fs=["assets/maskot.webp"]; var tiga=fs.length>=3;
     var nv=daftarVarian(b).length, kuota=+b.kuota||0, isi=+b.terisi||0;
     var slot=kuota?(isi+"/"+kuota+" slot"):"Slot bebas";
     return '<button class="kartu" type="button" data-kode="'+esc(b.kode)+'" aria-label="'+esc(b.nama)+', '+(r.beda?'mulai ':'')+esc(rp(r.min))+'">'+
-      '<div class="k-foto"><img loading="lazy" src="'+esc(f)+'" alt="" referrerpolicy="no-referrer">'+(b.contoh?'<span class="lencana contoh">CONTOH</span>':'')+'</div>'+
+      '<div class="k-foto'+(tiga?'':' satu')+'">'+(tiga?fs:[fs[0]]).map(function(x){return '<img loading="lazy" src="'+esc(x)+'" alt="" referrerpolicy="no-referrer">'}).join("")+''+(b.contoh?'<span class="lencana contoh">CONTOH</span>':'')+'</div>'+
       '<div class="k-badan">'+
         '<span class="k-kode">'+esc(b.kode)+'</span>'+
         '<span class="k-nama">'+esc(b.nama)+'</span>'+
