@@ -2714,6 +2714,81 @@
    "siapKirim": ""
   },
   {
+   "kode": "BOX-004",
+   "status": "Tayang",
+   "kategori": "Blind Box",
+   "ip": "Zenless Zone Zero",
+   "nama": "Blind Box Cool Bangboo Seri 2 Zenless Zone Zero",
+   "deskripsi": "Blind box figure Bangboo resmi dari Zenless Zone Zero, seri Cool Bangboo kedua. Bisa pilih random 1 desain, random 2 desain yang dijamin tidak dobel, satu set 6 desain berbeda, atau langsung desain pasti (box sudah dibuka untuk dicek isinya), termasuk Eous. Produk resmi berlisensi HoYoverse. Pilih di daftar varian; tiap pilihan punya harga sendiri dan stoknya terbatas.",
+   "harga": 110000,
+   "dp": 55000,
+   "varian": [
+    {
+     "nama": "Random 1 Desain",
+     "harga": 110000,
+     "dp": 55000,
+     "foto": "assets/foto/box-004-v01.webp"
+    },
+    {
+     "nama": "Random 2 Desain (Tidak Dobel)",
+     "harga": 291000,
+     "dp": 146000,
+     "foto": "assets/foto/box-004-v02.webp"
+    },
+    {
+     "nama": "1 Set 6 Desain Berbeda",
+     "harga": 885000,
+     "dp": 443000,
+     "foto": "assets/foto/box-004-v03.webp"
+    },
+    {
+     "nama": "Figure Sharkboo (Desain Pasti)",
+     "harga": 272000,
+     "dp": 136000,
+     "foto": "assets/foto/box-004-v04.webp"
+    },
+    {
+     "nama": "Figure Luckyboo (Desain Pasti)",
+     "harga": 167000,
+     "dp": 84000,
+     "foto": "assets/foto/box-004-v05.webp"
+    },
+    {
+     "nama": "Figure Devilboo (Desain Pasti)",
+     "harga": 132000,
+     "dp": 66000,
+     "foto": "assets/foto/box-004-v06.webp"
+    },
+    {
+     "nama": "Figure Gold Bangboo (Desain Pasti)",
+     "harga": 146000,
+     "dp": 73000,
+     "foto": "assets/foto/box-004-v07.webp"
+    },
+    {
+     "nama": "Figure Platinum Bangboo (Desain Pasti)",
+     "harga": 135000,
+     "dp": 68000,
+     "foto": "assets/foto/box-004-v08.webp"
+    },
+    {
+     "nama": "Figure Eous (Desain Pasti)",
+     "harga": 391000,
+     "dp": 196000,
+     "foto": "assets/foto/box-004-v09.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/box-004-1.webp",
+    "assets/foto/box-004-2.webp",
+    "assets/foto/box-004-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
    "kode": "MER-010",
    "status": "Tayang",
    "kategori": "Merchandise",
@@ -4085,6 +4160,39 @@
     "assets/foto/mer-015-1.webp",
     "assets/foto/mer-015-2.webp",
     "assets/foto/mer-015-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-016",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Zenless Zone Zero",
+   "nama": "Gantungan Plush Bangboo Ehn-ne Series Zenless Zone Zero",
+   "deskripsi": "Gantungan boneka plush Bangboo resmi dari Zenless Zone Zero, seri Ehn-ne. Tersedia dua karakter: Sharkboo dan Luckyboo. Lembut, cocok digantung di tas atau kunci. Produk resmi berlisensi HoYoverse, baru dan bersegel. Pilih karakter di daftar varian; stok terbatas.",
+   "harga": 290000,
+   "dp": 145000,
+   "varian": [
+    {
+     "nama": "Gantungan Plush Sharkboo (Ehn-ne Series)",
+     "harga": 290000,
+     "dp": 145000,
+     "foto": "assets/foto/mer-016-v01.webp"
+    },
+    {
+     "nama": "Gantungan Plush Luckyboo (Ehn-ne Series)",
+     "harga": 290000,
+     "dp": 145000,
+     "foto": "assets/foto/mer-016-v02.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-016-1.webp",
+    "assets/foto/mer-016-2.webp",
+    "assets/foto/mer-016-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
