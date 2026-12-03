@@ -3909,6 +3909,185 @@
    ],
    "catatan": "",
    "siapKirim": ""
+  },
+  {
+   "kode": "MER-015",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Honkai: Star Rail",
+   "nama": "Koleksi Merchandise Jing Yuan Honkai: Star Rail",
+   "deskripsi": "Kumpulan merchandise resmi Jing Yuan dari Honkai: Star Rail: badge, set badge, gantungan akrilik, kartu film, kartu laser, pin metal, pajangan akrilik, dan magnet kulkas dari berbagai seri (Train Travelogue, Pom-Pom Exhibition Hall, Departure Countdown, Cosmic Candy House, dan lainnya). Produk resmi berlisensi HoYoverse, baru dan bersegel dengan stiker anti-palsu. Pilih produk di daftar varian; tiap produk punya harga sendiri dan stoknya terbatas.",
+   "harga": 37000,
+   "dp": 19000,
+   "varian": [
+    {
+     "nama": "Badge Jing Yuan (Victory in a Blink)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v01.webp"
+    },
+    {
+     "nama": "Set Badge Jing Yuan Model A (Jimmy's Reception Room)",
+     "harga": 112000,
+     "dp": 56000,
+     "foto": "assets/foto/mer-015-v02.webp"
+    },
+    {
+     "nama": "Kartu Film Jing Yuan (Stellar Invitation)",
+     "harga": 37000,
+     "dp": 19000,
+     "foto": "assets/foto/mer-015-v03.webp"
+    },
+    {
+     "nama": "Kartu Laser Jing Yuan (Train Travelogue)",
+     "harga": 37000,
+     "dp": 19000,
+     "foto": "assets/foto/mer-015-v04.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Light Cone Before Dawn)",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/mer-015-v05.webp",
+     "habis": true
+    },
+    {
+     "nama": "Badge Chibi Jing Yuan (Train Travelogue)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v06.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Interstellar Travel)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v07.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Illustration, Path of Erudition)",
+     "harga": 68000,
+     "dp": 34000,
+     "foto": "assets/foto/mer-015-v08.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Fables of the Stars)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v09.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Cosmic Candy House)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v10.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Train Travelogue)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v11.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Stellar Invitation)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v12.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Pom-Pom Exhibition Hall)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v13.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Departure Countdown)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v14.webp"
+    },
+    {
+     "nama": "Badge Jing Yuan (Nameless Medal)",
+     "harga": 0,
+     "dp": 0,
+     "foto": "assets/foto/mer-015-v15.webp",
+     "habis": true
+    },
+    {
+     "nama": "Badge Jing Yuan (Little Cat)",
+     "harga": 56000,
+     "dp": 28000,
+     "foto": "assets/foto/mer-015-v16.webp"
+    },
+    {
+     "nama": "Set Badge Jing Yuan Model B (Jimmy's Reception Room)",
+     "harga": 112000,
+     "dp": 56000,
+     "foto": "assets/foto/mer-015-v17.webp"
+    },
+    {
+     "nama": "Pin Metal Jing Yuan (Chibi Doll)",
+     "harga": 174000,
+     "dp": 87000,
+     "foto": "assets/foto/mer-015-v18.webp"
+    },
+    {
+     "nama": "Gantungan Akrilik Jing Yuan (Illustration, Path of Erudition)",
+     "harga": 119000,
+     "dp": 60000,
+     "foto": "assets/foto/mer-015-v19.webp"
+    },
+    {
+     "nama": "Gantungan Akrilik Jing Yuan (Interstellar Travel)",
+     "harga": 105000,
+     "dp": 53000,
+     "foto": "assets/foto/mer-015-v20.webp"
+    },
+    {
+     "nama": "Gantungan Chibi Jing Yuan (Train Travelogue)",
+     "harga": 105000,
+     "dp": 53000,
+     "foto": "assets/foto/mer-015-v21.webp"
+    },
+    {
+     "nama": "Gantungan Akrilik Jing Yuan (Little Cat)",
+     "harga": 105000,
+     "dp": 53000,
+     "foto": "assets/foto/mer-015-v22.webp"
+    },
+    {
+     "nama": "Gantungan Akrilik Jing Yuan (Departure Countdown)",
+     "harga": 142000,
+     "dp": 71000,
+     "foto": "assets/foto/mer-015-v23.webp"
+    },
+    {
+     "nama": "Gantungan Akrilik Jing Yuan (Pom-Pom Exhibition Hall)",
+     "harga": 105000,
+     "dp": 53000,
+     "foto": "assets/foto/mer-015-v24.webp"
+    },
+    {
+     "nama": "Pajangan Akrilik Jing Yuan (Cosmic Candy House)",
+     "harga": 181000,
+     "dp": 91000,
+     "foto": "assets/foto/mer-015-v25.webp"
+    },
+    {
+     "nama": "Magnet Kulkas Jing Yuan (Pom-Pom Exhibition Hall)",
+     "harga": 121000,
+     "dp": 61000,
+     "foto": "assets/foto/mer-015-v26.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-015-1.webp",
+    "assets/foto/mer-015-2.webp",
+    "assets/foto/mer-015-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
   }
  ],
  "kloter": [
