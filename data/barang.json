@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T13:00:00+07:00",
+ "diperbarui": "2026-12-04T15:00:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4560,6 +4560,168 @@
     "assets/foto/fig-011-2.webp",
     "assets/foto/fig-011-3.webp",
     "assets/foto/fig-011-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-012",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Wuthering Waves",
+   "nama": "Figure Verina 1/7 Wuthering Waves (Edisi Bonus)",
+   "deskripsi": "Scale figure resmi Verina dari Wuthering Waves, skala 1/7 (tinggi sekitar 27 cm), produksi Hobby Sakura dengan lisensi Kuro Games. Edisi bonus (特典版). Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3035000,
+   "dp": 1518000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-012-1.webp",
+    "assets/foto/fig-012-2.webp",
+    "assets/foto/fig-012-3.webp",
+    "assets/foto/fig-012-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-013",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Logos Arknights",
+   "deskripsi": "Figure resmi Logos dari Arknights (versi 音律之旅), produksi Myethos dengan lisensi Hypergryph. Tinggi sekitar 24 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 1343000,
+   "dp": 672000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-013-1.webp",
+    "assets/foto/fig-013-2.webp",
+    "assets/foto/fig-013-3.webp",
+    "assets/foto/fig-013-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-014",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Amiya & Skadi GIFT+ Arknights",
+   "deskripsi": "Figure resmi lini GIFT+ dari Arknights produksi Myethos dengan lisensi Hypergryph, seri 野趣拾光. Tersedia dua karakter: Amiya dan Skadi (skala 1/8, tinggi sekitar 22 cm). Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 1031000,
+   "dp": 516000,
+   "varian": [
+    {
+     "nama": "Figure Amiya GIFT+",
+     "harga": 1031000,
+     "dp": 516000,
+     "foto": "assets/foto/fig-014-v01.webp",
+     "stok": 18
+    },
+    {
+     "nama": "Figure Skadi GIFT+",
+     "harga": 1031000,
+     "dp": 516000,
+     "foto": "assets/foto/fig-014-v02.webp",
+     "stok": 18
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-014-1.webp",
+    "assets/foto/fig-014-2.webp",
+    "assets/foto/fig-014-3.webp",
+    "assets/foto/fig-014-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-015",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Exusiai the New Covenant Elite 2 1/7 Arknights (Edisi Bonus)",
+   "deskripsi": "Scale figure resmi Exusiai the New Covenant versi Elite 2 dari Arknights, skala 1/7 (tinggi sekitar 36 cm), produksi Myethos dengan lisensi Hypergryph. Edisi bonus (特典版). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 4868000,
+   "dp": 2434000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-015-1.webp",
+    "assets/foto/fig-015-2.webp",
+    "assets/foto/fig-015-3.webp",
+    "assets/foto/fig-015-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-016",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Lappland the Decadenza Deluxe Ver. Arknights",
+   "deskripsi": "Figure resmi Lappland the Decadenza dari Arknights, versi deluxe (重装版), produksi ALTER dengan lisensi Hypergryph. Tinggi sekitar 25 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 6896000,
+   "dp": 3448000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-016-1.webp",
+    "assets/foto/fig-016-2.webp",
+    "assets/foto/fig-016-3.webp",
+    "assets/foto/fig-016-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-017",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Skadi Elite 2 1/7 Arknights",
+   "deskripsi": "Scale figure resmi Skadi versi Elite 2 dari Arknights, skala 1/7 (tinggi sekitar 22 cm), produksi Kotobukiya dengan lisensi Hypergryph. Versi biasa. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3035000,
+   "dp": 1518000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-017-1.webp",
+    "assets/foto/fig-017-2.webp",
+    "assets/foto/fig-017-3.webp",
+    "assets/foto/fig-017-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-018",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Dusk 1/7 Arknights",
+   "deskripsi": "Scale figure resmi Dusk dari Arknights, skala 1/7 (tinggi sekitar 23 cm), produksi ALTER dengan lisensi Hypergryph. Versi biasa. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 4790000,
+   "dp": 2395000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-018-1.webp",
+    "assets/foto/fig-018-2.webp",
+    "assets/foto/fig-018-3.webp",
+    "assets/foto/fig-018-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
