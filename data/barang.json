@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T18:30:00+07:00",
+ "diperbarui": "2026-12-04T11:10:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4170,7 +4170,7 @@
    "kategori": "Merchandise",
    "ip": "Zenless Zone Zero",
    "nama": "Gantungan Plush Bangboo Ehn-ne Series Zenless Zone Zero",
-   "deskripsi": "Gantungan boneka plush Bangboo resmi dari Zenless Zone Zero, seri Ehn-ne. Tersedia dua karakter: Sharkboo dan Luckyboo. Lembut, cocok digantung di tas atau kunci. Produk resmi berlisensi HoYoverse, baru dan bersegel. Pilih karakter di daftar varian; stok terbatas.",
+   "deskripsi": "Gantungan boneka plush Bangboo resmi dari Zenless Zone Zero, seri Ehn-ne. Tersedia 8 karakter: Sharkboo, Luckyboo, Paperboo, Avocaboo, Amillion, serta edisi SP Eous, Gulliver, dan Ah-Cui. Lembut, cocok digantung di tas atau kunci. Produk resmi berlisensi HoYoverse, baru dan bersegel. Pilih karakter di daftar varian; stok terbatas.",
    "harga": 290000,
    "dp": 145000,
    "varian": [
@@ -4185,6 +4185,42 @@
      "harga": 290000,
      "dp": 145000,
      "foto": "assets/foto/mer-016-v02.webp"
+    },
+    {
+     "nama": "Gantungan Plush Paperboo (Ehn-ne Series)",
+     "harga": 290000,
+     "dp": 145000,
+     "foto": "assets/foto/mer-016-v03.webp"
+    },
+    {
+     "nama": "Gantungan Plush Avocaboo (Ehn-ne Series)",
+     "harga": 290000,
+     "dp": 145000,
+     "foto": "assets/foto/mer-016-v04.webp"
+    },
+    {
+     "nama": "Gantungan Plush Amillion (Ehn-ne Series)",
+     "harga": 290000,
+     "dp": 145000,
+     "foto": "assets/foto/mer-016-v05.webp"
+    },
+    {
+     "nama": "Gantungan Plush Eous (Ehn-ne Series SP)",
+     "harga": 360000,
+     "dp": 180000,
+     "foto": "assets/foto/mer-016-v06.webp"
+    },
+    {
+     "nama": "Gantungan Plush Gulliver (Ehn-ne Series SP)",
+     "harga": 325000,
+     "dp": 163000,
+     "foto": "assets/foto/mer-016-v07.webp"
+    },
+    {
+     "nama": "Gantungan Plush Ah-Cui (Ehn-ne Series SP)",
+     "harga": 325000,
+     "dp": 163000,
+     "foto": "assets/foto/mer-016-v08.webp"
     }
    ],
    "kuota": null,
@@ -4193,6 +4229,28 @@
     "assets/foto/mer-016-1.webp",
     "assets/foto/mer-016-2.webp",
     "assets/foto/mer-016-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-001",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Genshin Impact",
+   "nama": "Figure Keqing Driving Thunder Ver. 1/7 Genshin Impact",
+   "deskripsi": "Scale figure resmi Keqing versi Driving Thunder dari Genshin Impact, skala 1/7 (tinggi sekitar 32 cm), produksi APEX dengan lisensi resmi HoYoverse. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3355000,
+   "dp": 1678000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-001-1.webp",
+    "assets/foto/fig-001-2.webp",
+    "assets/foto/fig-001-3.webp",
+    "assets/foto/fig-001-4.webp",
+    "assets/foto/fig-001-5.webp"
    ],
    "catatan": "",
    "siapKirim": ""
