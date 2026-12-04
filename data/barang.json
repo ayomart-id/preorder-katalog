@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T11:10:00+07:00",
+ "diperbarui": "2026-12-04T13:00:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4350,6 +4350,216 @@
     "assets/foto/fig-001-3.webp",
     "assets/foto/fig-001-4.webp",
     "assets/foto/fig-001-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-002",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Honkai: Star Rail",
+   "nama": "Figure Firefly Spring Souvenir Ver. GIFT+ Honkai: Star Rail",
+   "deskripsi": "Figure resmi Firefly dari Honkai: Star Rail, lini GIFT+ produksi Myethos (versi Spring Souvenir). Bahan PVC dan ABS, sudah dicat dan siap dipajang. Produk resmi berlisensi HoYoverse, baru dan masih dalam box asli.",
+   "harga": 1241000,
+   "dp": 621000,
+   "varian": [],
+   "kuota": 20,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-002-1.webp",
+    "assets/foto/fig-002-2.webp",
+    "assets/foto/fig-002-3.webp",
+    "assets/foto/fig-002-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-003",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Honkai: Star Rail",
+   "nama": "Figure The Herta Star Rail LIVE Ver. GIFT+ Honkai: Star Rail",
+   "deskripsi": "Figure resmi The Herta dari Honkai: Star Rail, lini GIFT+ produksi Myethos versi Star Rail LIVE. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Produk resmi berlisensi HoYoverse, baru dan masih dalam box asli.",
+   "harga": 1241000,
+   "dp": 621000,
+   "varian": [],
+   "kuota": 12,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-003-1.webp",
+    "assets/foto/fig-003-2.webp",
+    "assets/foto/fig-003-3.webp",
+    "assets/foto/fig-003-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-004",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Blue Archive",
+   "nama": "Figure Misono Mika Call of the Stars Ver. Blue Archive",
+   "deskripsi": "Scale figure resmi Misono Mika dari Blue Archive, versi Call of the Stars, produksi Good Smile Company. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 4439000,
+   "dp": 2220000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-004-1.webp",
+    "assets/foto/fig-004-2.webp",
+    "assets/foto/fig-004-3.webp",
+    "assets/foto/fig-004-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-005",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Blue Archive",
+   "nama": "Figure Kasumizawa Miyu Blue Archive",
+   "deskripsi": "Scale figure resmi Kasumizawa Miyu dari Blue Archive. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3737000,
+   "dp": 1869000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-005-1.webp",
+    "assets/foto/fig-005-2.webp",
+    "assets/foto/fig-005-3.webp",
+    "assets/foto/fig-005-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-006",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Blue Archive",
+   "nama": "figma Sunaookami Shiroko DX Edition Blue Archive",
+   "deskripsi": "Action figure figma No. 644 Sunaookami Shiroko DX Edition (versi biasa) dari Blue Archive, produksi Max Factory. Bisa digerakkan dan dilengkapi aksesori. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 1526000,
+   "dp": 763000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-006-1.webp",
+    "assets/foto/fig-006-2.webp",
+    "assets/foto/fig-006-3.webp",
+    "assets/foto/fig-006-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-007",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Blue Archive",
+   "nama": "figma Kyouyama Kazusa Blue Archive",
+   "deskripsi": "Action figure figma No. 620 Kyouyama Kazusa (versi biasa) dari Blue Archive, produksi Max Factory. Bisa digerakkan dan dilengkapi aksesori. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 1947000,
+   "dp": 974000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-007-1.webp",
+    "assets/foto/fig-007-2.webp",
+    "assets/foto/fig-007-3.webp",
+    "assets/foto/fig-007-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-008",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Blue Archive",
+   "nama": "Figure Nakamasa Ichika Blue Archive",
+   "deskripsi": "Scale figure resmi Nakamasa Ichika dari Blue Archive, produksi Good Smile Company. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 1936000,
+   "dp": 968000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-008-1.webp",
+    "assets/foto/fig-008-2.webp",
+    "assets/foto/fig-008-3.webp",
+    "assets/foto/fig-008-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-009",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Blue Archive",
+   "nama": "Figure Hayase Yuuka Track Ver. Blue Archive",
+   "deskripsi": "Scale figure resmi Hayase Yuuka versi baju olahraga (Track) dari Blue Archive, produksi Max Factory. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 2497000,
+   "dp": 1249000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-009-1.webp",
+    "assets/foto/fig-009-2.webp",
+    "assets/foto/fig-009-3.webp",
+    "assets/foto/fig-009-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-010",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Wuthering Waves",
+   "nama": "Figure Yinlin Wuthering Waves",
+   "deskripsi": "Scale figure resmi kelas koleksi Yinlin dari Wuthering Waves, produksi HanaBee dengan lisensi Kuro Games. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3632000,
+   "dp": 1816000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-010-1.webp",
+    "assets/foto/fig-010-2.webp",
+    "assets/foto/fig-010-3.webp",
+    "assets/foto/fig-010-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-011",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Wuthering Waves",
+   "nama": "Figure Changli Wuthering Waves (Edisi Bonus)",
+   "deskripsi": "Scale figure resmi Changli dari Wuthering Waves, produksi PPDF dengan lisensi Kuro Games. Edisi bonus (特典版). Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3035000,
+   "dp": 1518000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-011-1.webp",
+    "assets/foto/fig-011-2.webp",
+    "assets/foto/fig-011-3.webp",
+    "assets/foto/fig-011-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
