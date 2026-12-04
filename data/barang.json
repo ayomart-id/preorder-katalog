@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T15:00:00+07:00",
+ "diperbarui": "2026-12-04T17:00:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4722,6 +4722,42 @@
     "assets/foto/fig-018-2.webp",
     "assets/foto/fig-018-3.webp",
     "assets/foto/fig-018-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-019",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Lappland the Decadenza 1/7 Arknights",
+   "deskripsi": "Scale figure resmi Lappland the Decadenza dari Arknights, skala 1/7 (tinggi sekitar 26 cm), produksi Myethos dengan lisensi Hypergryph. Tersedia edisi bonus (dengan gantungan akrilik bonus) dan edisi biasa, harga sama. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3035000,
+   "dp": 1518000,
+   "varian": [
+    {
+     "nama": "Edisi Bonus (dengan gantungan akrilik)",
+     "harga": 3035000,
+     "dp": 1518000,
+     "foto": "assets/foto/fig-019-v01.webp",
+     "stok": 1
+    },
+    {
+     "nama": "Edisi Biasa",
+     "harga": 3035000,
+     "dp": 1518000,
+     "foto": "assets/foto/fig-019-v02.webp",
+     "stok": 2
+    }
+   ],
+   "kuota": 3,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-019-1.webp",
+    "assets/foto/fig-019-2.webp",
+    "assets/foto/fig-019-3.webp",
+    "assets/foto/fig-019-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
