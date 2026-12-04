@@ -2727,55 +2727,64 @@
      "nama": "Random 1 Desain",
      "harga": 110000,
      "dp": 55000,
-     "foto": "assets/foto/box-004-v01.webp"
+     "foto": "assets/foto/box-004-v01.webp",
+     "stok": 4
     },
     {
      "nama": "Random 2 Desain (Tidak Dobel)",
      "harga": 291000,
      "dp": 146000,
-     "foto": "assets/foto/box-004-v02.webp"
+     "foto": "assets/foto/box-004-v02.webp",
+     "stok": 3
     },
     {
      "nama": "1 Set 6 Desain Berbeda",
      "harga": 885000,
      "dp": 443000,
-     "foto": "assets/foto/box-004-v03.webp"
+     "foto": "assets/foto/box-004-v03.webp",
+     "stok": 3
     },
     {
      "nama": "Figure Sharkboo (Desain Pasti)",
      "harga": 272000,
      "dp": 136000,
-     "foto": "assets/foto/box-004-v04.webp"
+     "foto": "assets/foto/box-004-v04.webp",
+     "stok": 2
     },
     {
      "nama": "Figure Luckyboo (Desain Pasti)",
      "harga": 167000,
      "dp": 84000,
-     "foto": "assets/foto/box-004-v05.webp"
+     "foto": "assets/foto/box-004-v05.webp",
+     "stok": 2
     },
     {
      "nama": "Figure Devilboo (Desain Pasti)",
      "harga": 132000,
      "dp": 66000,
-     "foto": "assets/foto/box-004-v06.webp"
+     "foto": "assets/foto/box-004-v06.webp",
+     "stok": 3
     },
     {
      "nama": "Figure Gold Bangboo (Desain Pasti)",
      "harga": 146000,
      "dp": 73000,
-     "foto": "assets/foto/box-004-v07.webp"
+     "foto": "assets/foto/box-004-v07.webp",
+     "stok": 1
     },
     {
      "nama": "Figure Platinum Bangboo (Desain Pasti)",
      "harga": 135000,
      "dp": 68000,
-     "foto": "assets/foto/box-004-v08.webp"
+     "foto": "assets/foto/box-004-v08.webp",
+     "stok": 3
     },
     {
      "nama": "Figure Eous (Desain Pasti)",
      "harga": 391000,
      "dp": 196000,
-     "foto": "assets/foto/box-004-v09.webp"
+     "foto": "assets/foto/box-004-v09.webp",
+     "stok": 3
     }
    ],
    "kuota": null,
@@ -3616,208 +3625,242 @@
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-013-v01.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Pajangan Akrilik Tebal Mydei (Cosmic Candy House)",
      "harga": 181000,
      "dp": 91000,
-     "foto": "assets/foto/mer-013-v02.webp"
+     "foto": "assets/foto/mer-013-v02.webp",
+     "stok": 1
     },
     {
      "nama": "Kartu Koleksi Mydei (Little Cat)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-013-v03.webp"
+     "foto": "assets/foto/mer-013-v03.webp",
+     "stok": 3
     },
     {
      "nama": "Badge Mydei (Stellar Invitation)",
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-013-v04.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Badge Mydei (Little Cat)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v05.webp"
+     "foto": "assets/foto/mer-013-v05.webp",
+     "stok": 1
     },
     {
      "nama": "Badge Mydei (Cosmic Candy House)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v06.webp"
+     "foto": "assets/foto/mer-013-v06.webp",
+     "stok": 3
     },
     {
      "nama": "Badge Mydei (Light Cone: A Line of Past Blood)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v07.webp"
+     "foto": "assets/foto/mer-013-v07.webp",
+     "stok": 24
     },
     {
      "nama": "Badge Mydei (Fruitful Summer)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v08.webp"
+     "foto": "assets/foto/mer-013-v08.webp",
+     "stok": 5
     },
     {
      "nama": "Badge Chibi Mydei (Fruitful Summer)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v09.webp"
+     "foto": "assets/foto/mer-013-v09.webp",
+     "stok": 5
     },
     {
      "nama": "Badge Mydei (Interstellar Travel)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v10.webp"
+     "foto": "assets/foto/mer-013-v10.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Mydei (Light Cone Flame of Blood, Blaze My Path)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v11.webp"
+     "foto": "assets/foto/mer-013-v11.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Mydei (Amphoreus Heroic Chronicles)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v12.webp"
+     "foto": "assets/foto/mer-013-v12.webp",
+     "stok": 4
     },
     {
      "nama": "Badge Mydei 58mm (Nameless Medal)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v13.webp"
+     "foto": "assets/foto/mer-013-v13.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Kotak Mydei (Pom-Pom Exhibition Hall)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v14.webp"
+     "foto": "assets/foto/mer-013-v14.webp",
+     "stok": 4
     },
     {
      "nama": "Badge Mydei 75mm (Illustration, Path of Destruction)",
      "harga": 68000,
      "dp": 34000,
-     "foto": "assets/foto/mer-013-v15.webp"
+     "foto": "assets/foto/mer-013-v15.webp",
+     "stok": 2
     },
     {
      "nama": "Set Badge Mydei (Jimmy's Reception Room)",
      "harga": 112000,
      "dp": 56000,
-     "foto": "assets/foto/mer-013-v16.webp"
+     "foto": "assets/foto/mer-013-v16.webp",
+     "stok": 5
     },
     {
      "nama": "Pin Metal Mydei (Chibi Doll)",
      "harga": 174000,
      "dp": 87000,
-     "foto": "assets/foto/mer-013-v17.webp"
+     "foto": "assets/foto/mer-013-v17.webp",
+     "stok": 3
     },
     {
      "nama": "Kartu Film Mydei (Stellar Invitation)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-013-v18.webp"
+     "foto": "assets/foto/mer-013-v18.webp",
+     "stok": 4
     },
     {
      "nama": "Kartu Laser Mydei (Amphoreus Heroic Chronicles)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-013-v19.webp"
+     "foto": "assets/foto/mer-013-v19.webp",
+     "stok": 2
     },
     {
      "nama": "Gantungan Akrilik Mydei (Illustration, Path of Destruction)",
      "harga": 119000,
      "dp": 60000,
-     "foto": "assets/foto/mer-013-v20.webp"
+     "foto": "assets/foto/mer-013-v20.webp",
+     "stok": 3
     },
     {
      "nama": "Gantungan Akrilik Mydei (Light Cone)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-013-v21.webp"
+     "foto": "assets/foto/mer-013-v21.webp",
+     "stok": 3
     },
     {
      "nama": "Gantungan Akrilik Mydei (Pom-Pom Exhibition Hall)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-013-v22.webp"
+     "foto": "assets/foto/mer-013-v22.webp",
+     "stok": 3
     },
     {
      "nama": "Gantungan Akrilik Quicksand Mydei (Stellar Invitation)",
      "harga": 149000,
      "dp": 75000,
-     "foto": "assets/foto/mer-013-v23.webp"
+     "foto": "assets/foto/mer-013-v23.webp",
+     "stok": 3
     },
     {
      "nama": "Standee Akrilik Mydei (Illustration, Path of Destruction)",
      "harga": 220000,
      "dp": 110000,
-     "foto": "assets/foto/mer-013-v24.webp"
+     "foto": "assets/foto/mer-013-v24.webp",
+     "stok": 2
     },
     {
      "nama": "Standee Quicksand Mydei (Light Cone)",
      "harga": 265000,
      "dp": 133000,
-     "foto": "assets/foto/mer-013-v25.webp"
+     "foto": "assets/foto/mer-013-v25.webp",
+     "stok": 5
     },
     {
      "nama": "Pajangan Akrilik Mydei (Amphoreus Heroic Chronicles)",
      "harga": 181000,
      "dp": 91000,
-     "foto": "assets/foto/mer-013-v26.webp"
+     "foto": "assets/foto/mer-013-v26.webp",
+     "stok": 3
     },
     {
      "nama": "Pajangan Stempel Akrilik Mydei (Nameless Medal)",
      "harga": 136000,
      "dp": 68000,
-     "foto": "assets/foto/mer-013-v27.webp"
+     "foto": "assets/foto/mer-013-v27.webp",
+     "stok": 3
     },
     {
      "nama": "Gantungan Akrilik Mydei (Interstellar Travel)",
      "harga": 130000,
      "dp": 65000,
-     "foto": "assets/foto/mer-013-v28.webp"
+     "foto": "assets/foto/mer-013-v28.webp",
+     "stok": 6
     },
     {
      "nama": "Shikishi Akrilik Mydei (Light Cone)",
      "harga": 185000,
      "dp": 93000,
-     "foto": "assets/foto/mer-013-v29.webp"
+     "foto": "assets/foto/mer-013-v29.webp",
+     "stok": 3
     },
     {
      "nama": "Shikishi PET Mydei (Memories of Traveling With You)",
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-013-v30.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Set Pembatas Buku Magnet Mydei (Pom-Pom Exhibition Hall)",
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-013-v31.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Magnet Kulkas Quicksand Mydei (Pom-Pom Exhibition Hall)",
      "harga": 121000,
      "dp": 61000,
-     "foto": "assets/foto/mer-013-v32.webp"
+     "foto": "assets/foto/mer-013-v32.webp",
+     "stok": 5
     },
     {
      "nama": "Klip Akrilik Mydei (Nameless Medal)",
      "harga": 93000,
      "dp": 47000,
-     "foto": "assets/foto/mer-013-v33.webp"
+     "foto": "assets/foto/mer-013-v33.webp",
+     "stok": 3
     },
     {
      "nama": "Badge Mydei (As I Have Written)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-013-v34.webp"
+     "foto": "assets/foto/mer-013-v34.webp",
+     "stok": 9
     }
    ],
    "kuota": null,
@@ -3845,134 +3888,156 @@
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-014-v01.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Badge Blade Model A (Pom-Pom Exhibition Hall)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-014-v02.webp"
+     "foto": "assets/foto/mer-014-v02.webp",
+     "stok": 4
     },
     {
      "nama": "Badge Blade (Character Illustration)",
      "harga": 68000,
      "dp": 34000,
-     "foto": "assets/foto/mer-014-v03.webp"
+     "foto": "assets/foto/mer-014-v03.webp",
+     "stok": 4
     },
     {
      "nama": "Badge Blade (Interstellar Travel)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-014-v04.webp"
+     "foto": "assets/foto/mer-014-v04.webp",
+     "stok": 5
     },
     {
      "nama": "Badge Blade (Stellar Invitation)",
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-014-v05.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Badge Blade (Light Cone The Unreachable Side)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-014-v06.webp"
+     "foto": "assets/foto/mer-014-v06.webp",
+     "stok": 4
     },
     {
      "nama": "Badge Blade Model B (Pom-Pom Exhibition Hall)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-014-v07.webp"
+     "foto": "assets/foto/mer-014-v07.webp",
+     "stok": 8
     },
     {
      "nama": "Badge Blade (Little Cat)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-014-v08.webp"
+     "foto": "assets/foto/mer-014-v08.webp",
+     "stok": 3
     },
     {
      "nama": "Badge Blade (Illustration, Path of Destruction)",
      "harga": 68000,
      "dp": 34000,
-     "foto": "assets/foto/mer-014-v09.webp"
+     "foto": "assets/foto/mer-014-v09.webp",
+     "stok": 5
     },
     {
      "nama": "Set Badge Blade (Jimmy's Reception Room)",
      "harga": 112000,
      "dp": 56000,
-     "foto": "assets/foto/mer-014-v10.webp"
+     "foto": "assets/foto/mer-014-v10.webp",
+     "stok": 4
     },
     {
      "nama": "Gantungan Akrilik Blade (Interstellar Travel)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-014-v11.webp"
+     "foto": "assets/foto/mer-014-v11.webp",
+     "stok": 1
     },
     {
      "nama": "Gantungan Akrilik Blade (Pom-Pom Exhibition Hall)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-014-v12.webp"
+     "foto": "assets/foto/mer-014-v12.webp",
+     "stok": 3
     },
     {
      "nama": "Gantungan Akrilik Blade (Little Cat)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-014-v13.webp"
+     "foto": "assets/foto/mer-014-v13.webp",
+     "stok": 1
     },
     {
      "nama": "Gantungan Akrilik Blade (Illustration, Path of Destruction)",
      "harga": 119000,
      "dp": 60000,
-     "foto": "assets/foto/mer-014-v14.webp"
+     "foto": "assets/foto/mer-014-v14.webp",
+     "stok": 5
     },
     {
      "nama": "Gantungan Akrilik Quicksand Blade (Stellar Invitation)",
      "harga": 149000,
      "dp": 75000,
-     "foto": "assets/foto/mer-014-v15.webp"
+     "foto": "assets/foto/mer-014-v15.webp",
+     "stok": 3
     },
     {
      "nama": "Kartu Film Blade (Stellar Invitation)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-014-v16.webp"
+     "foto": "assets/foto/mer-014-v16.webp",
+     "stok": 1
     },
     {
      "nama": "Tiket Laser Blade (Little Cat)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-014-v17.webp"
+     "foto": "assets/foto/mer-014-v17.webp",
+     "stok": 2
     },
     {
      "nama": "Shikishi Akrilik Blade (Light Cone The Unreachable Side)",
      "harga": 185000,
      "dp": 93000,
-     "foto": "assets/foto/mer-014-v18.webp"
+     "foto": "assets/foto/mer-014-v18.webp",
+     "stok": 3
     },
     {
      "nama": "Standee Akrilik Blade (Little Cat)",
      "harga": 185000,
      "dp": 93000,
-     "foto": "assets/foto/mer-014-v19.webp"
+     "foto": "assets/foto/mer-014-v19.webp",
+     "stok": 3
     },
     {
      "nama": "Standee Akrilik Blade (Illustration, Path of Destruction)",
      "harga": 223000,
      "dp": 112000,
-     "foto": "assets/foto/mer-014-v20.webp"
+     "foto": "assets/foto/mer-014-v20.webp",
+     "stok": 1
     },
     {
      "nama": "Standee Quicksand Blade (Light Cone The Unreachable Side)",
      "harga": 258000,
      "dp": 129000,
-     "foto": "assets/foto/mer-014-v21.webp"
+     "foto": "assets/foto/mer-014-v21.webp",
+     "stok": 2
     },
     {
      "nama": "Pin Metal Goyang Blade (Chibi Doll)",
      "harga": 174000,
      "dp": 87000,
-     "foto": "assets/foto/mer-014-v22.webp"
+     "foto": "assets/foto/mer-014-v22.webp",
+     "stok": 4
     }
    ],
    "kuota": null,
@@ -3999,159 +4064,185 @@
      "nama": "Badge Jing Yuan (Victory in a Blink)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v01.webp"
+     "foto": "assets/foto/mer-015-v01.webp",
+     "stok": 4
     },
     {
      "nama": "Set Badge Jing Yuan Model A (Jimmy's Reception Room)",
      "harga": 112000,
      "dp": 56000,
-     "foto": "assets/foto/mer-015-v02.webp"
+     "foto": "assets/foto/mer-015-v02.webp",
+     "stok": 1
     },
     {
      "nama": "Kartu Film Jing Yuan (Stellar Invitation)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-015-v03.webp"
+     "foto": "assets/foto/mer-015-v03.webp",
+     "stok": 2
     },
     {
      "nama": "Kartu Laser Jing Yuan (Train Travelogue)",
      "harga": 37000,
      "dp": 19000,
-     "foto": "assets/foto/mer-015-v04.webp"
+     "foto": "assets/foto/mer-015-v04.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Jing Yuan (Light Cone Before Dawn)",
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-015-v05.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Badge Chibi Jing Yuan (Train Travelogue)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v06.webp"
+     "foto": "assets/foto/mer-015-v06.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Jing Yuan (Interstellar Travel)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v07.webp"
+     "foto": "assets/foto/mer-015-v07.webp",
+     "stok": 4
     },
     {
      "nama": "Badge Jing Yuan (Illustration, Path of Erudition)",
      "harga": 68000,
      "dp": 34000,
-     "foto": "assets/foto/mer-015-v08.webp"
+     "foto": "assets/foto/mer-015-v08.webp",
+     "stok": 7
     },
     {
      "nama": "Badge Jing Yuan (Fables of the Stars)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v09.webp"
+     "foto": "assets/foto/mer-015-v09.webp",
+     "stok": 8
     },
     {
      "nama": "Badge Jing Yuan (Cosmic Candy House)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v10.webp"
+     "foto": "assets/foto/mer-015-v10.webp",
+     "stok": 5
     },
     {
      "nama": "Badge Jing Yuan (Train Travelogue)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v11.webp"
+     "foto": "assets/foto/mer-015-v11.webp",
+     "stok": 5
     },
     {
      "nama": "Badge Jing Yuan (Stellar Invitation)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v12.webp"
+     "foto": "assets/foto/mer-015-v12.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Jing Yuan (Pom-Pom Exhibition Hall)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v13.webp"
+     "foto": "assets/foto/mer-015-v13.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Jing Yuan (Departure Countdown)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v14.webp"
+     "foto": "assets/foto/mer-015-v14.webp",
+     "stok": 2
     },
     {
      "nama": "Badge Jing Yuan (Nameless Medal)",
      "harga": 0,
      "dp": 0,
      "foto": "assets/foto/mer-015-v15.webp",
-     "habis": true
+     "habis": true,
+     "stok": 0
     },
     {
      "nama": "Badge Jing Yuan (Little Cat)",
      "harga": 56000,
      "dp": 28000,
-     "foto": "assets/foto/mer-015-v16.webp"
+     "foto": "assets/foto/mer-015-v16.webp",
+     "stok": 4
     },
     {
      "nama": "Set Badge Jing Yuan Model B (Jimmy's Reception Room)",
      "harga": 112000,
      "dp": 56000,
-     "foto": "assets/foto/mer-015-v17.webp"
+     "foto": "assets/foto/mer-015-v17.webp",
+     "stok": 4
     },
     {
      "nama": "Pin Metal Jing Yuan (Chibi Doll)",
      "harga": 174000,
      "dp": 87000,
-     "foto": "assets/foto/mer-015-v18.webp"
+     "foto": "assets/foto/mer-015-v18.webp",
+     "stok": 4
     },
     {
      "nama": "Gantungan Akrilik Jing Yuan (Illustration, Path of Erudition)",
      "harga": 119000,
      "dp": 60000,
-     "foto": "assets/foto/mer-015-v19.webp"
+     "foto": "assets/foto/mer-015-v19.webp",
+     "stok": 2
     },
     {
      "nama": "Gantungan Akrilik Jing Yuan (Interstellar Travel)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-015-v20.webp"
+     "foto": "assets/foto/mer-015-v20.webp",
+     "stok": 13
     },
     {
      "nama": "Gantungan Chibi Jing Yuan (Train Travelogue)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-015-v21.webp"
+     "foto": "assets/foto/mer-015-v21.webp",
+     "stok": 3
     },
     {
      "nama": "Gantungan Akrilik Jing Yuan (Little Cat)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-015-v22.webp"
+     "foto": "assets/foto/mer-015-v22.webp",
+     "stok": 4
     },
     {
      "nama": "Gantungan Akrilik Jing Yuan (Departure Countdown)",
      "harga": 142000,
      "dp": 71000,
-     "foto": "assets/foto/mer-015-v23.webp"
+     "foto": "assets/foto/mer-015-v23.webp",
+     "stok": 11
     },
     {
      "nama": "Gantungan Akrilik Jing Yuan (Pom-Pom Exhibition Hall)",
      "harga": 105000,
      "dp": 53000,
-     "foto": "assets/foto/mer-015-v24.webp"
+     "foto": "assets/foto/mer-015-v24.webp",
+     "stok": 4
     },
     {
      "nama": "Pajangan Akrilik Jing Yuan (Cosmic Candy House)",
      "harga": 181000,
      "dp": 91000,
-     "foto": "assets/foto/mer-015-v25.webp"
+     "foto": "assets/foto/mer-015-v25.webp",
+     "stok": 6
     },
     {
      "nama": "Magnet Kulkas Jing Yuan (Pom-Pom Exhibition Hall)",
      "harga": 121000,
      "dp": 61000,
-     "foto": "assets/foto/mer-015-v26.webp"
+     "foto": "assets/foto/mer-015-v26.webp",
+     "stok": 5
     }
    ],
    "kuota": null,
@@ -4178,49 +4269,57 @@
      "nama": "Gantungan Plush Sharkboo (Ehn-ne Series)",
      "harga": 290000,
      "dp": 145000,
-     "foto": "assets/foto/mer-016-v01.webp"
+     "foto": "assets/foto/mer-016-v01.webp",
+     "stok": 6
     },
     {
      "nama": "Gantungan Plush Luckyboo (Ehn-ne Series)",
      "harga": 290000,
      "dp": 145000,
-     "foto": "assets/foto/mer-016-v02.webp"
+     "foto": "assets/foto/mer-016-v02.webp",
+     "stok": 1
     },
     {
      "nama": "Gantungan Plush Paperboo (Ehn-ne Series)",
      "harga": 290000,
      "dp": 145000,
-     "foto": "assets/foto/mer-016-v03.webp"
+     "foto": "assets/foto/mer-016-v03.webp",
+     "stok": 2
     },
     {
      "nama": "Gantungan Plush Avocaboo (Ehn-ne Series)",
      "harga": 290000,
      "dp": 145000,
-     "foto": "assets/foto/mer-016-v04.webp"
+     "foto": "assets/foto/mer-016-v04.webp",
+     "stok": 13
     },
     {
      "nama": "Gantungan Plush Amillion (Ehn-ne Series)",
      "harga": 290000,
      "dp": 145000,
-     "foto": "assets/foto/mer-016-v05.webp"
+     "foto": "assets/foto/mer-016-v05.webp",
+     "stok": 1
     },
     {
      "nama": "Gantungan Plush Eous (Ehn-ne Series SP)",
      "harga": 360000,
      "dp": 180000,
-     "foto": "assets/foto/mer-016-v06.webp"
+     "foto": "assets/foto/mer-016-v06.webp",
+     "stok": 5
     },
     {
      "nama": "Gantungan Plush Gulliver (Ehn-ne Series SP)",
      "harga": 325000,
      "dp": 163000,
-     "foto": "assets/foto/mer-016-v07.webp"
+     "foto": "assets/foto/mer-016-v07.webp",
+     "stok": 1
     },
     {
      "nama": "Gantungan Plush Ah-Cui (Ehn-ne Series SP)",
      "harga": 325000,
      "dp": 163000,
-     "foto": "assets/foto/mer-016-v08.webp"
+     "foto": "assets/foto/mer-016-v08.webp",
+     "stok": 5
     }
    ],
    "kuota": null,

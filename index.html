@@ -195,6 +195,9 @@
   .tanda-habis{flex:none;font-size:11px;font-weight:700;color:#b42318;background:#fde8e6;border-radius:999px;padding:3px 8px}
   .vr.dipilih .vr-nama{color:var(--biru);font-weight:700}
   .vr-pilih .hv{font-family:var(--angka);font-weight:400;color:var(--biru);font-size:14px;margin-top:2px}
+  .vr-bawah{display:flex;align-items:center;gap:8px;margin-top:2px}
+  .vr-bawah .hv{margin-top:0}
+  .sisa{font-size:11px;font-weight:600;color:#b54708;background:#fff1e0;border-radius:999px;padding:2px 8px;white-space:nowrap}
   .jml{display:none;align-items:center;gap:2px;flex:none}
   .vr.dipilih .jml,.jml.tetap{display:flex}
   .jml button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--biru);background:#fff;color:var(--biru);font-weight:700;line-height:1;padding:0}
@@ -380,7 +383,7 @@
   }
   function daftarVarian(b){
     return (b.varian||[]).map(function(v){return typeof v==="string"?{nama:v}:v})
-      .map(function(v,i){var tanpa=v.habis&&!v.harga;return {nama:v.nama,foto:v.foto,harga:tanpa?0:(v.harga||b.harga),dp:tanpa?0:(v.dp||b.dp),habis:!!v.habis,_u:i}})
+      .map(function(v,i){var tanpa=v.habis&&!v.harga;return {nama:v.nama,foto:v.foto,harga:tanpa?0:(v.harga||b.harga),dp:tanpa?0:(v.dp||b.dp),habis:!!v.habis,stok:(typeof v.stok==="number"?v.stok:null),_u:i}})
       .sort(function(a,c){return (a.habis-c.habis)||(a._u-c._u)});
   }
   function varianAda(b){
@@ -483,7 +486,7 @@
         (varian.length?
           '<div class="label">Pilih varian <span style="font-weight:400;color:var(--sekunder)">(boleh lebih dari satu)</span></div>'+
           '<div class="varian" id="varian">'+varian.map(function(v,i){return '<div class="vr'+(v.habis?' habis':'')+'" data-i="'+i+'">'+
-            '<button type="button" class="vr-pilih" aria-pressed="false"'+(v.habis?' disabled aria-disabled="true"':'')+'>'+(v.foto?'<img src="'+esc(v.foto)+'" alt="" referrerpolicy="no-referrer" loading="lazy">':'')+'<span class="vr-teks"><span class="vr-nama" title="'+esc(v.nama)+'">'+esc(v.nama)+'</span>'+(v.harga?'<small class="hv">'+esc(rp(v.harga))+'</small>':'')+'</span></button>'+
+            '<button type="button" class="vr-pilih" aria-pressed="false"'+(v.habis?' disabled aria-disabled="true"':'')+'>'+(v.foto?'<img src="'+esc(v.foto)+'" alt="" referrerpolicy="no-referrer" loading="lazy">':'')+'<span class="vr-teks"><span class="vr-nama" title="'+esc(v.nama)+'">'+esc(v.nama)+'</span>'+((v.harga||(!v.habis&&v.stok>0&&v.stok<5))?'<span class="vr-bawah">'+(v.harga?'<small class="hv">'+esc(rp(v.harga))+'</small>':'')+(!v.habis&&v.stok>0&&v.stok<5?'<span class="sisa">Sisa sedikit</span>':'')+'</span>':'')+'</span></button>'+
             (v.habis?'<span class="tanda-habis">Habis</span>':'<div class="jml"><button type="button" data-d="-1" aria-label="Kurangi '+esc(v.nama)+'">&minus;</button><b>0</b><button type="button" data-d="1" aria-label="Tambah '+esc(v.nama)+'">+</button></div>')+
           '</div>'}).join("")+'</div>'
           :
