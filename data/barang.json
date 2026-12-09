@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T17:00:00+07:00",
+ "diperbarui": "2026-12-09T15:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4743,6 +4743,103 @@
     "assets/foto/fig-019-2.webp",
     "assets/foto/fig-019-3.webp",
     "assets/foto/fig-019-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-020",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Texas the Omertosa 1/7 Arknights (Edisi Bonus)",
+   "deskripsi": "Scale figure resmi Texas the Omertosa dari Arknights (versi 遗君), skala 1/7 (tinggi sekitar 27,5 cm), produksi Myethos dengan lisensi Hypergryph. Edisi bonus (特典版). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3597000,
+   "dp": 1799000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-020-1.webp",
+    "assets/foto/fig-020-2.webp",
+    "assets/foto/fig-020-3.webp",
+    "assets/foto/fig-020-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-021",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Amiya 1/7 Arknights (Edisi Bonus)",
+   "deskripsi": "Scale figure resmi Amiya dari Arknights (versi 时序花圃), skala 1/7 (tinggi sekitar 28 cm), produksi Myethos dengan lisensi Hypergryph. Edisi bonus (特典版). Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3843000,
+   "dp": 1922000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-021-1.webp",
+    "assets/foto/fig-021-2.webp",
+    "assets/foto/fig-021-3.webp",
+    "assets/foto/fig-021-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-022",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Skadi the Corrupting Heart 1/7 Arknights",
+   "deskripsi": "Scale figure resmi Skadi the Corrupting Heart dari Arknights (versi 行者), skala 1/7 (tinggi sekitar 37 cm), produksi APEX dengan lisensi Hypergryph. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3570000,
+   "dp": 1785000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-022-1.webp",
+    "assets/foto/fig-022-2.webp",
+    "assets/foto/fig-022-3.webp",
+    "assets/foto/fig-022-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-023",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "InuYasha",
+   "nama": "Figure Trio-Try-iT InuYasha & Sesshomaru Vol. 2",
+   "deskripsi": "Prize figure resmi Trio-Try-iT vol. 2 dari InuYasha, produksi FuRyu. Tinggi sekitar 18 cm. Tersedia dua karakter: InuYasha dan Sesshomaru. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 407000,
+   "dp": 204000,
+   "varian": [
+    {
+     "nama": "Figure InuYasha",
+     "harga": 407000,
+     "dp": 204000,
+     "stok": 1
+    },
+    {
+     "nama": "Figure Sesshomaru",
+     "harga": 407000,
+     "dp": 204000,
+     "stok": 2
+    }
+   ],
+   "kuota": 3,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-023-1.webp",
+    "assets/foto/fig-023-2.webp",
+    "assets/foto/fig-023-3.webp",
+    "assets/foto/fig-023-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
