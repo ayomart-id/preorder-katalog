@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T16:45:00+07:00",
+ "diperbarui": "2026-12-09T17:20:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4942,6 +4942,89 @@
     "assets/foto/fig-028-2.webp",
     "assets/foto/fig-028-3.webp",
     "assets/foto/fig-028-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-029",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "NIKKE",
+   "nama": "Figure Dorothy Goddess of Victory: NIKKE (Hobby Sakura, Edisi Bonus)",
+   "deskripsi": "Figure resmi Dorothy dari Goddess of Victory: NIKKE, produksi Hobby Sakura. Edisi bonus (特典版). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3737000,
+   "dp": 1869000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-029-1.webp",
+    "assets/foto/fig-029-2.webp",
+    "assets/foto/fig-029-3.webp",
+    "assets/foto/fig-029-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-030",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Hololive",
+   "nama": "Figure Hakui Koyori 1/7 Hololive",
+   "deskripsi": "Scale figure resmi Hakui Koyori dari Hololive, skala 1/7 (tinggi sekitar 25 cm), produksi Claynel. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3141000,
+   "dp": 1571000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-030-1.webp",
+    "assets/foto/fig-030-2.webp",
+    "assets/foto/fig-030-3.webp",
+    "assets/foto/fig-030-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-031",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Fate",
+   "nama": "Figure Saber & Motored Cuirassier 1/8 Fate/Zero",
+   "deskripsi": "Scale figure resmi Saber bersama motor Motored Cuirassier dari Fate/Zero, skala 1/8, produksi Good Smile Company. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3710000,
+   "dp": 1855000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-031-1.webp",
+    "assets/foto/fig-031-2.webp",
+    "assets/foto/fig-031-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-032",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Genshin Impact",
+   "nama": "Figure Yae Miko 1/7 Genshin Impact (APEX)",
+   "deskripsi": "Scale figure resmi Yae Miko dari Genshin Impact (versi 浮世笑百姿), skala 1/7 (tinggi sekitar 28 cm), produksi APEX dengan lisensi HoYoverse. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 3636000,
+   "dp": 1818000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-032-1.webp",
+    "assets/foto/fig-032-2.webp",
+    "assets/foto/fig-032-3.webp",
+    "assets/foto/fig-032-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
