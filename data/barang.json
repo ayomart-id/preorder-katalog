@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T15:30:00+07:00",
+ "diperbarui": "2026-12-09T16:45:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4840,6 +4840,108 @@
     "assets/foto/fig-023-2.webp",
     "assets/foto/fig-023-3.webp",
     "assets/foto/fig-023-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-024",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Fate",
+   "nama": "Figure Saber Alter Dress Ver. 1/7 Fate/Grand Order",
+   "deskripsi": "Scale figure resmi Saber Alter versi gaun hitam dari Fate/Grand Order, skala 1/7 (tinggi sekitar 23 cm), produksi ALTER. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 3948000,
+   "dp": 1974000,
+   "varian": [],
+   "kuota": 1,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-024-1.webp",
+    "assets/foto/fig-024-2.webp",
+    "assets/foto/fig-024-3.webp",
+    "assets/foto/fig-024-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-025",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "NIKKE",
+   "nama": "Figure Crown 1/7 Goddess of Victory: NIKKE",
+   "deskripsi": "Scale figure resmi Crown dari Goddess of Victory: NIKKE (versi 皇帝的新衣), skala 1/7 (tinggi sekitar 30 cm), produksi AniGift. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 4088000,
+   "dp": 2044000,
+   "varian": [],
+   "kuota": 5,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-025-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-026",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "NIKKE",
+   "nama": "Figure Dorothy 1/7 Goddess of Victory: NIKKE",
+   "deskripsi": "Scale figure resmi Dorothy dari Goddess of Victory: NIKKE (versi 怀旧), skala 1/7 (tinggi sekitar 22 cm), produksi Good Smile Company. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 2848000,
+   "dp": 1424000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-026-1.webp",
+    "assets/foto/fig-026-2.webp",
+    "assets/foto/fig-026-3.webp",
+    "assets/foto/fig-026-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-027",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Darling in the Franxx",
+   "nama": "Figure Zero Two Wedding Dress 1/7 Darling in the Franxx (Edisi Pertama)",
+   "deskripsi": "Scale figure resmi Zero Two versi gaun pengantin dari Darling in the Franxx, skala 1/7 (tinggi sekitar 27 cm), produksi Good Smile Company. Edisi pertama dengan bonus kartu pos. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 6194000,
+   "dp": 3097000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-027-1.webp",
+    "assets/foto/fig-027-2.webp",
+    "assets/foto/fig-027-3.webp",
+    "assets/foto/fig-027-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-028",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Girls' Frontline",
+   "nama": "Figure ST AR-15 1/7 Girls' Frontline",
+   "deskripsi": "Scale figure resmi ST AR-15 dari Girls' Frontline, skala 1/7 (tinggi sekitar 27 cm), produksi Phat!. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 2684000,
+   "dp": 1342000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-028-1.webp",
+    "assets/foto/fig-028-2.webp",
+    "assets/foto/fig-028-3.webp",
+    "assets/foto/fig-028-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
