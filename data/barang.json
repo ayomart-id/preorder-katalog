@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T15:40:00+07:00",
+ "diperbarui": "2026-12-10T15:50:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5515,6 +5515,195 @@
     "assets/foto/box-005-1.webp",
     "assets/foto/box-005-2.webp",
     "assets/foto/box-005-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-052",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Uma Musume",
+   "nama": "Figure Uma Musume Pretty Derby Seragam Sekolah (Banpresto)",
+   "deskripsi": "Prize figure resmi Uma Musume Pretty Derby dengan seragam sekolah Tracen, produksi Banpresto. Tinggi sekitar 18 cm. Tersedia 24 karakter dengan harga berbeda per karakter; stok tiap karakter sangat terbatas (umumnya 1 pcs). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 281000,
+   "dp": 141000,
+   "varian": [
+    {
+     "nama": "Figure Tokai Teio",
+     "harga": 670000,
+     "dp": 335000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v01.webp"
+    },
+    {
+     "nama": "Figure Special Week",
+     "harga": 456000,
+     "dp": 228000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v02.webp"
+    },
+    {
+     "nama": "Figure Mayano Top Gun",
+     "harga": 351000,
+     "dp": 176000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v03.webp"
+    },
+    {
+     "nama": "Figure Daitaku Helios",
+     "harga": 414000,
+     "dp": 207000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v04.webp"
+    },
+    {
+     "nama": "Figure Kitasan Black",
+     "harga": 453000,
+     "dp": 227000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v05.webp"
+    },
+    {
+     "nama": "Figure Oguri Cap",
+     "harga": 923000,
+     "dp": 462000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v06.webp"
+    },
+    {
+     "nama": "Figure Silence Suzuka",
+     "harga": 572000,
+     "dp": 286000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v07.webp"
+    },
+    {
+     "nama": "Figure Tamamo Cross",
+     "harga": 484000,
+     "dp": 242000,
+     "stok": 2,
+     "foto": "assets/foto/fig-052-v08.webp"
+    },
+    {
+     "nama": "Figure Rice Shower",
+     "harga": 544000,
+     "dp": 272000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v09.webp"
+    },
+    {
+     "nama": "Figure Mejiro McQueen",
+     "harga": 456000,
+     "dp": 228000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v10.webp"
+    },
+    {
+     "nama": "Figure Gold Ship",
+     "harga": 484000,
+     "dp": 242000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v11.webp"
+    },
+    {
+     "nama": "Figure Satono Diamond",
+     "harga": 368000,
+     "dp": 184000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v12.webp"
+    },
+    {
+     "nama": "Figure Mejiro Dober",
+     "harga": 326000,
+     "dp": 163000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v13.webp"
+    },
+    {
+     "nama": "Figure Nice Nature",
+     "harga": 344000,
+     "dp": 172000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v14.webp"
+    },
+    {
+     "nama": "Figure Matikanetannhauser",
+     "harga": 660000,
+     "dp": 330000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v15.webp"
+    },
+    {
+     "nama": "Figure Ikuno Dictus",
+     "harga": 281000,
+     "dp": 141000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v16.webp"
+    },
+    {
+     "nama": "Figure Curren Chan",
+     "harga": 351000,
+     "dp": 176000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v17.webp"
+    },
+    {
+     "nama": "Figure T.M. Opera O",
+     "harga": 502000,
+     "dp": 251000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v18.webp"
+    },
+    {
+     "nama": "Figure Admire Vega",
+     "harga": 347000,
+     "dp": 174000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v19.webp"
+    },
+    {
+     "nama": "Figure Smart Falcon",
+     "harga": 361000,
+     "dp": 181000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v20.webp"
+    },
+    {
+     "nama": "Figure Fine Motion",
+     "harga": 396000,
+     "dp": 198000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v21.webp"
+    },
+    {
+     "nama": "Figure Air Groove",
+     "harga": 396000,
+     "dp": 198000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v22.webp"
+    },
+    {
+     "nama": "Figure Eishin Flash",
+     "harga": 396000,
+     "dp": 198000,
+     "stok": 1,
+     "foto": "assets/foto/fig-052-v23.webp"
+    },
+    {
+     "nama": "Figure Sakura Laurel",
+     "harga": 396000,
+     "dp": 198000,
+     "stok": 1
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-052-5.webp",
+    "assets/foto/fig-052-4.webp",
+    "assets/foto/fig-052-2.webp",
+    "assets/foto/fig-052-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
