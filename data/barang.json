@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T13:10:00+07:00",
+ "diperbarui": "2026-12-10T13:50:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5310,6 +5310,121 @@
    "terisi": 0,
    "foto": [
     "assets/foto/fig-046-1.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-047",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Bleach",
+   "nama": "Figure Kurosaki Ichigo II Bleach (Banpresto)",
+   "deskripsi": "Prize figure resmi Kurosaki Ichigo dengan Zangetsu dari Bleach, produksi Banpresto. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 365000,
+   "dp": 183000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-047-2.webp",
+    "assets/foto/fig-047-3.webp",
+    "assets/foto/fig-047-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-048",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Vibration Stars Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi seri Vibration Stars dari Naruto, produksi Banpresto. Tersedia dua karakter: Uzumaki Naruto dan Uchiha Sasuke. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 266000,
+   "dp": 133000,
+   "varian": [
+    {
+     "nama": "Figure Uzumaki Naruto",
+     "harga": 277000,
+     "dp": 139000,
+     "foto": "assets/foto/fig-048-v1.webp",
+     "stok": 119
+    },
+    {
+     "nama": "Figure Uchiha Sasuke",
+     "harga": 266000,
+     "dp": 133000,
+     "foto": "assets/foto/fig-048-v2.webp",
+     "stok": 119
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-048-1.webp",
+    "assets/foto/fig-048-2.webp",
+    "assets/foto/fig-048-3.webp",
+    "assets/foto/fig-048-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-049",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Kamen Rider",
+   "nama": "Model Kit Kamen Rider Zi-O Figure-rise Standard (Bandai)",
+   "deskripsi": "Model kit resmi Kamen Rider Zi-O seri Figure-rise Standard produksi Bandai. Perlu dirakit sendiri tanpa lem, sendi bisa digerakkan, termasuk senjata Zikan Girade. Baru dan masih dalam box asli.",
+   "harga": 693000,
+   "dp": 347000,
+   "varian": [],
+   "kuota": 2,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-049-2.webp",
+    "assets/foto/fig-049-3.webp",
+    "assets/foto/fig-049-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-050",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Digimon",
+   "nama": "Model Kit Omegamon X-Antibody Figure-rise Standard Amplified Digimon (Bandai)",
+   "deskripsi": "Model kit resmi Omegamon X-Antibody dari Digimon, seri Figure-rise Standard Amplified produksi Bandai. Perlu dirakit sendiri tanpa lem, sendi bisa digerakkan. Baru dan masih dalam box asli.",
+   "harga": 1252000,
+   "dp": 626000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-050-1.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-051",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Fate",
+   "nama": "Figure figma Saber 2.0 Fate/stay night (Good Smile Company)",
+   "deskripsi": "Action figure resmi figma Saber 2.0 dari Fate/stay night, produksi Max Factory / Good Smile Company. Sendi bisa digerakkan, dilengkapi aksesori senjata dan stand. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 1658000,
+   "dp": 829000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-051-1.webp",
+    "assets/foto/fig-051-2.webp",
+    "assets/foto/fig-051-3.webp",
+    "assets/foto/fig-051-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
