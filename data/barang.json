@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T12:45:00+07:00",
+ "diperbarui": "2026-12-10T14:10:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4870,15 +4870,18 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "NIKKE",
-   "nama": "Figure Crown 1/7 Goddess of Victory: NIKKE",
-   "deskripsi": "Scale figure resmi Crown dari Goddess of Victory: NIKKE (versi 皇帝的新衣), skala 1/7 (tinggi sekitar 30 cm), produksi AniGift. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "nama": "Figure Crown Naked King Ver. 1/7 Goddess of Victory: NIKKE (AniGift)",
+   "deskripsi": "Scale figure resmi Crown versi Naked King dari Goddess of Victory: NIKKE, skala 1/7 (tinggi sekitar 30 cm), produksi AniGift. Dilengkapi wajah alternatif ekspresi malu dan efek bintang dengan penyangga. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
    "harga": 4088000,
    "dp": 2044000,
    "varian": [],
    "kuota": 5,
    "terisi": 0,
    "foto": [
-    "assets/foto/fig-025-3.webp"
+    "assets/foto/fig-025-1.webp",
+    "assets/foto/fig-025-2.webp",
+    "assets/foto/fig-025-3.webp",
+    "assets/foto/fig-025-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
