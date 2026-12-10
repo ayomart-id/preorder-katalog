@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T22:50:00+07:00",
+ "diperbarui": "2026-12-10T23:05:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5883,6 +5883,42 @@
     "assets/foto/mer-021-5.webp",
     "assets/foto/mer-021-v01.webp",
     "assets/foto/mer-021-v04.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-053",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "My Dress-Up Darling",
+   "nama": "Figure Marin Kitagawa Liz Ver. My Dress-Up Darling (TAITO)",
+   "deskripsi": "Prize figure resmi Marin Kitagawa dalam cosplay Liz dari My Dress-Up Darling, produksi TAITO. Tersedia 2 pose: berdiri (tinggi sekitar 25 cm, produksi ulang) dan duduk (tinggi sekitar 13 cm). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih pose di daftar varian.",
+   "harga": 509000,
+   "dp": 255000,
+   "varian": [
+    {
+     "nama": "Figure Berdiri (tinggi 25 cm, produksi ulang)",
+     "harga": 552000,
+     "dp": 276000,
+     "stok": 2,
+     "foto": "assets/foto/fig-053-v1.webp"
+    },
+    {
+     "nama": "Figure Duduk (tinggi 13 cm)",
+     "harga": 509000,
+     "dp": 255000,
+     "stok": 1,
+     "foto": "assets/foto/fig-053-v2.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-053-3.webp",
+    "assets/foto/fig-053-2.webp",
+    "assets/foto/fig-053-5.webp",
+    "assets/foto/fig-053-v2.webp"
    ],
    "catatan": "",
    "siapKirim": ""
