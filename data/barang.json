@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T23:05:00+07:00",
+ "diperbarui": "2026-12-10T23:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5919,6 +5919,268 @@
     "assets/foto/fig-053-2.webp",
     "assets/foto/fig-053-5.webp",
     "assets/foto/fig-053-v2.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-054",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "JoJo's Bizarre Adventure",
+   "nama": "Figure JoJo's Bizarre Adventure (Banpresto & SEGA)",
+   "deskripsi": "Prize figure resmi JoJo's Bizarre Adventure produksi Banpresto dan SEGA, dari berbagai part: Phantom Blood, Battle Tendency, Stardust Crusaders, Diamond is Unbreakable, Golden Wind, Stone Ocean, dan Steel Ball Run. Tersedia 17 karakter dengan harga berbeda per karakter; stok sebagian besar hanya 1 pcs. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 317000,
+   "dp": 159000,
+   "varian": [
+    {
+     "nama": "Figure Johnny Joestar - Steel Ball Run (Banpresto)",
+     "harga": 798000,
+     "dp": 399000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v01.webp"
+    },
+    {
+     "nama": "Figure Gyro Zeppeli - Steel Ball Run (Banpresto)",
+     "harga": 798000,
+     "dp": 399000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v02.webp"
+    },
+    {
+     "nama": "Figure Josuke Higashikata - Diamond is Unbreakable (Banpresto)",
+     "harga": 587000,
+     "dp": 294000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v03.webp"
+    },
+    {
+     "nama": "Figure Yoshikage Kira - Diamond is Unbreakable (Banpresto)",
+     "harga": 851000,
+     "dp": 426000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v04.webp"
+    },
+    {
+     "nama": "Figure DIO - Stardust Crusaders (Banpresto)",
+     "harga": 517000,
+     "dp": 259000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v05.webp"
+    },
+    {
+     "nama": "Figure Jotaro Kujo - Stardust Crusaders (Banpresto)",
+     "harga": 798000,
+     "dp": 399000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v06.webp"
+    },
+    {
+     "nama": "Figure Kars - Battle Tendency (Banpresto)",
+     "harga": 780000,
+     "dp": 390000,
+     "stok": 2,
+     "foto": "assets/foto/fig-054-v07.webp"
+    },
+    {
+     "nama": "Figure Joseph Joestar - Battle Tendency (Banpresto)",
+     "harga": 693000,
+     "dp": 347000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v08.webp"
+    },
+    {
+     "nama": "Figure Dio Brando - Phantom Blood (Banpresto)",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 2,
+     "foto": "assets/foto/fig-054-v09.webp"
+    },
+    {
+     "nama": "Figure Jonathan Joestar - Phantom Blood (Banpresto)",
+     "harga": 465000,
+     "dp": 233000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v10.webp"
+    },
+    {
+     "nama": "Figure Enrico Pucci - Stone Ocean (Banpresto)",
+     "harga": 317000,
+     "dp": 159000,
+     "stok": 7,
+     "foto": "assets/foto/fig-054-v11.webp"
+    },
+    {
+     "nama": "Figure Jolyne Cujoh - Stone Ocean (Banpresto)",
+     "harga": 451000,
+     "dp": 226000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v12.webp"
+    },
+    {
+     "nama": "Figure Giorno Giovanna - Golden Wind (Banpresto)",
+     "harga": 377000,
+     "dp": 189000,
+     "stok": 8,
+     "foto": "assets/foto/fig-054-v13.webp"
+    },
+    {
+     "nama": "Figure Diavolo - Golden Wind (Banpresto)",
+     "harga": 377000,
+     "dp": 189000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v14.webp"
+    },
+    {
+     "nama": "Figure Killer Queen - Diamond is Unbreakable (Banpresto)",
+     "harga": 377000,
+     "dp": 189000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v15.webp"
+    },
+    {
+     "nama": "Figure Johnny Joestar - Steel Ball Run (SEGA)",
+     "harga": 412000,
+     "dp": 206000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v16.webp"
+    },
+    {
+     "nama": "Figure Gyro Zeppeli - Steel Ball Run (SEGA)",
+     "harga": 447000,
+     "dp": 224000,
+     "stok": 1,
+     "foto": "assets/foto/fig-054-v17.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-054-3.webp",
+    "assets/foto/fig-054-2.webp",
+    "assets/foto/fig-054-v06.webp",
+    "assets/foto/fig-054-v05.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-055",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Hunter x Hunter",
+   "nama": "Figure Grandista Hunter x Hunter (Banpresto)",
+   "deskripsi": "Prize figure resmi Hunter x Hunter seri Grandista produksi Banpresto. Tersedia 3 karakter: Killua Zoldyck, Gon Freecss, dan Kurapika. Ukuran besar, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 389000,
+   "dp": 195000,
+   "varian": [
+    {
+     "nama": "Figure Killua Zoldyck",
+     "harga": 539000,
+     "dp": 270000,
+     "stok": 2,
+     "foto": "assets/foto/fig-055-v01.webp"
+    },
+    {
+     "nama": "Figure Gon Freecss",
+     "harga": 389000,
+     "dp": 195000,
+     "stok": 2,
+     "foto": "assets/foto/fig-055-v02.webp"
+    },
+    {
+     "nama": "Figure Kurapika",
+     "harga": 494000,
+     "dp": 247000,
+     "stok": 3,
+     "foto": "assets/foto/fig-055-v03.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-055-2.webp",
+    "assets/foto/fig-055-v01.webp",
+    "assets/foto/fig-055-v02.webp",
+    "assets/foto/fig-055-v03.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-056",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Demon Slayer",
+   "nama": "Figure Xross Link Demon Slayer (SEGA)",
+   "deskripsi": "Prize figure resmi Demon Slayer: Kimetsu no Yaiba seri Xross Link produksi SEGA, dengan dasar efek jurus. Tersedia 8 pilihan: Kyojuro Rengoku, Akaza (2 versi), Giyu Tomioka, Tanjiro Kamado, Sanemi Shinazugawa, Muichiro Tokito, dan Obanai Iguro. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 377000,
+   "dp": 189000,
+   "varian": [
+    {
+     "nama": "Figure Kyojuro Rengoku",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v01.webp"
+    },
+    {
+     "nama": "Figure Akaza (Versi 1)",
+     "harga": 528000,
+     "dp": 264000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v02.webp"
+    },
+    {
+     "nama": "Figure Akaza (Versi 2)",
+     "harga": 429000,
+     "dp": 215000,
+     "stok": 2,
+     "foto": "assets/foto/fig-056-v03.webp"
+    },
+    {
+     "nama": "Figure Giyu Tomioka",
+     "harga": 623000,
+     "dp": 312000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v04.webp"
+    },
+    {
+     "nama": "Figure Tanjiro Kamado",
+     "harga": 394000,
+     "dp": 197000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v05.webp"
+    },
+    {
+     "nama": "Figure Sanemi Shinazugawa",
+     "harga": 377000,
+     "dp": 189000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v06.webp"
+    },
+    {
+     "nama": "Figure Muichiro Tokito",
+     "harga": 465000,
+     "dp": 233000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v07.webp"
+    },
+    {
+     "nama": "Figure Obanai Iguro",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 1,
+     "foto": "assets/foto/fig-056-v08.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-056-2.webp",
+    "assets/foto/fig-056-3.webp",
+    "assets/foto/fig-056-4.webp",
+    "assets/foto/fig-056-5.webp"
    ],
    "catatan": "",
    "siapKirim": ""
