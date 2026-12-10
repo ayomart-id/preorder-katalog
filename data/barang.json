@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T23:40:00+07:00",
+ "diperbarui": "2026-12-10T23:55:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6327,6 +6327,99 @@
    ],
    "catatan": "",
    "siapKirim": ""
+  },
+  {
+   "kode": "FIG-060",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "One Punch Man",
+   "nama": "Figure Grandista Saitama One Punch Man (Banpresto)",
+   "deskripsi": "Prize figure resmi Saitama dari One Punch Man seri Grandista produksi Banpresto, ukuran besar. Tersedia 2 versi warna: warna asli dan warna metalik. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih versi di daftar varian.",
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-060-3.webp",
+    "assets/foto/fig-060-2.webp",
+    "assets/foto/fig-060-v01.webp",
+    "assets/foto/fig-060-v02.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "harga": 385000,
+   "dp": 193000,
+   "varian": [
+    {
+     "nama": "Figure Saitama Warna Asli",
+     "harga": 420000,
+     "dp": 210000,
+     "stok": 1,
+     "foto": "assets/foto/fig-060-v01.webp"
+    },
+    {
+     "nama": "Figure Saitama Warna Metalik",
+     "harga": 385000,
+     "dp": 193000,
+     "stok": 1,
+     "foto": "assets/foto/fig-060-v02.webp"
+    }
+   ],
+   "kuota": null
+  },
+  {
+   "kode": "FIG-061",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Bleach",
+   "nama": "Figure SOLID AND SOULS Bleach (Banpresto)",
+   "deskripsi": "Prize figure resmi Bleach seri SOLID AND SOULS produksi Banpresto. Tinggi sekitar 17 cm. Tersedia 2 karakter: Kurosaki Ichigo dan Uryu Ishida. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-061-1.webp",
+    "assets/foto/fig-061-4.webp",
+    "assets/foto/fig-061-v01.webp",
+    "assets/foto/fig-061-v02.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "harga": 372000,
+   "dp": 186000,
+   "varian": [
+    {
+     "nama": "Figure Kurosaki Ichigo SOLID AND SOULS",
+     "harga": 484000,
+     "dp": 242000,
+     "stok": 71,
+     "foto": "assets/foto/fig-061-v01.webp"
+    },
+    {
+     "nama": "Figure Uryu Ishida SOLID AND SOULS",
+     "harga": 372000,
+     "dp": 186000,
+     "stok": 91,
+     "foto": "assets/foto/fig-061-v02.webp"
+    }
+   ],
+   "kuota": null
+  },
+  {
+   "kode": "FIG-062",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Grandista Itachi Uchiha Anbu Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi Itachi Uchiha versi Anbu dari Naruto Shippuden, seri Grandista produksi Banpresto, ukuran besar. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-062-v01.webp",
+    "assets/foto/fig-062-1.webp",
+    "assets/foto/fig-062-2.webp",
+    "assets/foto/fig-062-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "harga": 431000,
+   "dp": 216000,
+   "varian": [],
+   "kuota": 1
   }
  ],
  "kloter": [
