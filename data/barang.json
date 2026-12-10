@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T13:50:00+07:00",
+ "diperbarui": "2026-12-10T14:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5425,6 +5425,83 @@
     "assets/foto/fig-051-2.webp",
     "assets/foto/fig-051-3.webp",
     "assets/foto/fig-051-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-017",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Monster Hunter",
+   "nama": "Plush Seikret Monster Hunter Wilds (Good Smile Company)",
+   "deskripsi": "Boneka plush resmi Seikret versi chibi dari Monster Hunter Wilds, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel.",
+   "harga": 760000,
+   "dp": 380000,
+   "varian": [],
+   "kuota": 5,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-017-3.webp",
+    "assets/foto/mer-017-2.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-018",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Monster Hunter",
+   "nama": "Plush Uth Duna Monster Hunter Wilds (Good Smile Company)",
+   "deskripsi": "Boneka plush resmi Uth Duna versi chibi dari Monster Hunter Wilds, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel.",
+   "harga": 648000,
+   "dp": 324000,
+   "varian": [],
+   "kuota": 4,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-018-3.webp",
+    "assets/foto/mer-018-2.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-019",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Monster Hunter",
+   "nama": "Plush Quematrice Monster Hunter Wilds (Good Smile Company)",
+   "deskripsi": "Boneka plush resmi Quematrice versi chibi dari Monster Hunter Wilds, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel.",
+   "harga": 648000,
+   "dp": 324000,
+   "varian": [],
+   "kuota": 10,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-019-3.webp",
+    "assets/foto/mer-019-2.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-020",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Monster Hunter",
+   "nama": "Plush Magnamalo Monster Hunter Rise (Good Smile Company)",
+   "deskripsi": "Boneka plush resmi Magnamalo versi chibi dari Monster Hunter Rise, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel. Produksi ulang (re-release).",
+   "harga": 725000,
+   "dp": 363000,
+   "varian": [],
+   "kuota": 5,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-020-5.webp",
+    "assets/foto/mer-020-2.webp",
+    "assets/foto/mer-020-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
