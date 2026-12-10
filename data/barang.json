@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T12:40:00+07:00",
+ "diperbarui": "2026-12-10T13:10:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5210,10 +5210,106 @@
    "kuota": null,
    "terisi": 0,
    "foto": [
-    "assets/foto/fig-041-1.webp",
     "assets/foto/fig-041-2.webp",
     "assets/foto/fig-041-3.webp",
     "assets/foto/fig-041-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-042",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Bleach",
+   "nama": "Figure Kurosaki Ichigo Grandista Bleach (Banpresto)",
+   "deskripsi": "Prize figure resmi Kurosaki Ichigo seri Grandista dari Bleach, produksi Banpresto. Bahan PVC. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 634000,
+   "dp": 317000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-042-1.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-043",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Uchiha Madara Naruto Shippuden (Banpresto, Edisi Eksklusif GIGO)",
+   "deskripsi": "Prize figure resmi Uchiha Madara dari Naruto Shippuden, produksi Banpresto, edisi eksklusif GIGO berukuran besar. Tinggi sekitar 29 cm. Bahan PVC. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 589000,
+   "dp": 295000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-043-1.webp",
+    "assets/foto/fig-043-2.webp",
+    "assets/foto/fig-043-3.webp",
+    "assets/foto/fig-043-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-044",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Uzumaki Naruto II Special Edition Grandista Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi Uzumaki Naruto mode chakra Kyuubi, seri Grandista Naruto Uzumaki II Special Edition dari Naruto Shippuden, produksi Banpresto. Bahan PVC. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 683000,
+   "dp": 342000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-044-1.webp",
+    "assets/foto/fig-044-2.webp",
+    "assets/foto/fig-044-3.webp",
+    "assets/foto/fig-044-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-045",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Uchiha Sasuke II Memorable Saga Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi Uchiha Sasuke seri Memorable Saga dari Naruto Shippuden, produksi Banpresto. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 372000,
+   "dp": 186000,
+   "varian": [],
+   "kuota": 6,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-045-1.webp",
+    "assets/foto/fig-045-2.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-046",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Fate",
+   "nama": "Model Kit Mash Kyrielight 30MS Fate/Grand Order (Bandai)",
+   "deskripsi": "Model kit resmi Mash Kyrielight dari Fate/Grand Order, seri 30 Minutes Sisters (30MS) produksi Bandai. Perlu dirakit sendiri tanpa lem, sendi bisa digerakkan. Baru dan masih dalam box asli.",
+   "harga": 974000,
+   "dp": 487000,
+   "varian": [],
+   "kuota": 5,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-046-1.webp"
    ],
    "catatan": "",
    "siapKirim": ""
