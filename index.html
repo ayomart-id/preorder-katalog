@@ -157,6 +157,9 @@
   .galeri::-webkit-scrollbar{display:none}
   .galeri img{flex:none;width:100%;aspect-ratio:1;object-fit:contain;background:#fff;scroll-snap-align:center}
   .galeri-bungkus{position:relative}
+  .lagi{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 0 4px;color:var(--sekunder);font-size:13px}
+  .lagi button{height:46px;padding:0 26px;border-radius:999px;border:1.5px solid var(--biru);background:#fff;color:var(--biru);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+  .lagi button:hover{background:var(--biru-pucat)}
   .geser{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:var(--biru);box-shadow:0 2px 8px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;transition:opacity .2s}
   .geser svg{width:18px;height:18px}
   .geser.kiri{left:10px}.geser.kanan{right:10px}
@@ -317,7 +320,7 @@
 <script>
 (function(){
   "use strict";
-  var DATA=null, kategoriAktif="Semua", ipAktif="Semua", kataCari="";
+  var DATA=null, kategoriAktif="Semua", ipAktif="Semua", kataCari="", PER_HAL=30, batas=30;
   var KATEGORI=["Semua","Figure","Merchandise","Blind Box","Kostum cosplay"];
   var $=function(id){return document.getElementById(id)};
 
@@ -406,12 +409,13 @@
     return u;
   }
 
+  function kecil(x){return /^assets\/foto\/[^\/]+\.webp$/.test(x)?x.replace('assets/foto/','assets/foto/kecil/'):x}
   function kartu(b){
     var k=keadaan(b), r=rentang(b), fs=(b.foto||[]).slice(0,3); if(!fs.length) fs=["assets/maskot.webp"]; var tiga=fs.length>=3;
     var nv=daftarVarian(b).length, kuota=+b.kuota||0, isi=+b.terisi||0;
     var slot=kuota?(isi+"/"+kuota+" slot"):"Slot bebas";
     return '<button class="kartu" type="button" data-kode="'+esc(b.kode)+'" aria-label="'+esc(b.nama)+', '+(r.beda?'mulai ':'')+esc(rp(r.min))+'">'+
-      '<div class="k-foto'+(tiga?'':' satu')+'">'+(tiga?fs:[fs[0]]).map(function(x){return '<img loading="lazy" src="'+esc(x)+'" alt="" referrerpolicy="no-referrer">'}).join("")+''+(b.contoh?'<span class="lencana contoh">CONTOH</span>':'')+'</div>'+
+      '<div class="k-foto'+(tiga?'':' satu')+'">'+(tiga?fs:[fs[0]]).map(function(x){return '<img loading="lazy" src="'+esc(kecil(x))+'" data-asli="'+esc(x)+'" onerror="if(this.dataset.asli&&this.src.indexOf(this.dataset.asli)<0){this.src=this.dataset.asli}" alt="" referrerpolicy="no-referrer">'}).join("")+''+(b.contoh?'<span class="lencana contoh">CONTOH</span>':'')+'</div>'+
       '<div class="k-badan">'+
         '<span class="k-kode">'+esc(b.kode)+'</span>'+
         '<span class="k-nama">'+esc(b.nama)+'</span>'+
@@ -423,7 +427,8 @@
       '</div></button>';
   }
 
-  function render(){
+  function render(tambah){
+    batas=tambah?batas+PER_HAL:PER_HAL;
     var q=kataCari.trim().toLowerCase();
     var tayang=DATA.barang.filter(function(b){return b.status==="Tayang"||b.status==="PO ditutup"});
     var tiba=DATA.barang.filter(function(b){return b.status==="Barang tiba"});
@@ -433,7 +438,7 @@
       if(q&&(b.nama+" "+b.kode+" "+daftarVarian(b).map(function(v){return v.nama}).join(" ")).toLowerCase().indexOf(q)<0) return false;
       return true;
     }).sort(function(a,b){return (keadaan(b).bisa-keadaan(a).bisa)||((sisaHari(a)||999)-(sisaHari(b)||999))});
-    $("grid").innerHTML=hasil.length?hasil.map(kartu).join(""):
+    $("grid").innerHTML=hasil.length?hasil.slice(0,batas).map(kartu).join("")+(hasil.length>batas?'<div class="lagi"><span>Menampilkan '+batas+' dari '+hasil.length+' barang</span><button type="button" id="tombolLagi">Lihat '+Math.min(PER_HAL,hasil.length-batas)+' barang lagi</button></div>':""):
       '<div class="kosong" style="grid-column:1/-1"><img src="assets/maskot-sapa.webp" alt=""><b>'+
       (tayang.length?"Barang tidak ditemukan":"Belum ada PO yang dibuka")+'</b>'+
       (tayang.length?"Coba kata kunci atau kategori lain.":"Pantau terus, atau tanya admin barang apa yang akan dibuka berikutnya.")+'</div>';
@@ -575,6 +580,7 @@
     $("ipBaris").addEventListener("click",function(e){var t=e.target.closest(".ip");if(!t)return;ipAktif=t.dataset.ip;tombolIP();render()});
     $("chips").addEventListener("click",function(e){var t=e.target.closest(".chip");if(!t)return;kategoriAktif=t.dataset.k;chips();render()});
     $("cari").addEventListener("input",function(e){kataCari=e.target.value;render()});
+    $("grid").addEventListener("click",function(e){if(e.target.id==="tombolLagi"){e.stopPropagation();render(true)}},true);
     document.addEventListener("click",function(e){var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});
     $("lapis").addEventListener("click",function(e){if(e.target===$("lapis"))tutupDetail()});
     document.addEventListener("keydown",function(e){if(e.key==="Escape")tutupDetail()});
