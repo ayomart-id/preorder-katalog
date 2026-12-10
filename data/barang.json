@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T15:35:00+07:00",
+ "diperbarui": "2026-12-10T22:50:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5707,6 +5707,182 @@
     "assets/foto/fig-052-4.webp",
     "assets/foto/fig-052-2.webp",
     "assets/foto/fig-052-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "MER-021",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Hatsune Miku",
+   "nama": "Plush Fufu Hatsune Miku (SEGA)",
+   "deskripsi": "Boneka plush resmi Hatsune Miku seri Fufu produksi SEGA, lengkap dengan tag. Tersedia 22 versi dengan harga berbeda per versi. Tinggi umumnya sekitar 27 cm; versi Pita dan Kolaborasi Cinnamoroll sekitar 32 cm, Seri Gembira Snow/Sakura sekitar 25 cm, serta Star Voice, Sweet Dream, dan Wings of Waves sekitar 40 cm. Stok tiap versi sangat terbatas. Baru dan bersegel. Pilih versi di daftar varian.",
+   "harga": 223000,
+   "dp": 112000,
+   "varian": [
+    {
+     "nama": "Fufu Pita (Produksi Ulang)",
+     "harga": 816000,
+     "dp": 408000,
+     "stok": 2,
+     "foto": "assets/foto/mer-021-v01.webp"
+    },
+    {
+     "nama": "Fufu Pita Sakura",
+     "harga": 532000,
+     "dp": 266000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v02.webp"
+    },
+    {
+     "nama": "Fufu Kostum Resmi (Produksi Ulang)",
+     "harga": 504000,
+     "dp": 252000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v03.webp"
+    },
+    {
+     "nama": "Fufu Kolaborasi Cinnamoroll",
+     "harga": 675000,
+     "dp": 338000,
+     "stok": 2,
+     "foto": "assets/foto/mer-021-v04.webp"
+    },
+    {
+     "nama": "Fufu Balet",
+     "harga": 311000,
+     "dp": 156000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v05.webp"
+    },
+    {
+     "nama": "Fufu Snow Miku 2017",
+     "harga": 626000,
+     "dp": 313000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v06.webp"
+    },
+    {
+     "nama": "Fufu Manusia Purba",
+     "harga": 240000,
+     "dp": 120000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v07.webp"
+    },
+    {
+     "nama": "Fufu Fallen Angel",
+     "harga": 275000,
+     "dp": 138000,
+     "stok": 2,
+     "foto": "assets/foto/mer-021-v08.webp"
+    },
+    {
+     "nama": "Fufu Seri Gembira",
+     "harga": 346000,
+     "dp": 173000,
+     "stok": 2,
+     "foto": "assets/foto/mer-021-v09.webp"
+    },
+    {
+     "nama": "Fufu Seri Gembira Snow Miku",
+     "harga": 223000,
+     "dp": 112000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v10.webp"
+    },
+    {
+     "nama": "Fufu Seri Gembira Sakura Miku",
+     "harga": 223000,
+     "dp": 112000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v11.webp"
+    },
+    {
+     "nama": "Fufu Hantu",
+     "harga": 539000,
+     "dp": 270000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v12.webp"
+    },
+    {
+     "nama": "Fufu Kepala Pabrik Egois",
+     "harga": 381000,
+     "dp": 191000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v13.webp"
+    },
+    {
+     "nama": "Fufu Kucing",
+     "harga": 381000,
+     "dp": 191000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v14.webp"
+    },
+    {
+     "nama": "Fufu Maid Wink",
+     "harga": 398000,
+     "dp": 199000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v15.webp"
+    },
+    {
+     "nama": "Fufu Seragam",
+     "harga": 328000,
+     "dp": 164000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v16.webp"
+    },
+    {
+     "nama": "Fufu Natal 2023",
+     "harga": 381000,
+     "dp": 191000,
+     "stok": 2,
+     "foto": "assets/foto/mer-021-v17.webp"
+    },
+    {
+     "nama": "Fufu Pramugari",
+     "harga": 275000,
+     "dp": 138000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v18.webp"
+    },
+    {
+     "nama": "Fufu Gaun Pengantin",
+     "harga": 451000,
+     "dp": 226000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v19.webp"
+    },
+    {
+     "nama": "Fufu Star Voice",
+     "harga": 394000,
+     "dp": 197000,
+     "stok": 5,
+     "foto": "assets/foto/mer-021-v20.webp"
+    },
+    {
+     "nama": "Fufu Sweet Dream",
+     "harga": 570000,
+     "dp": 285000,
+     "stok": 2,
+     "foto": "assets/foto/mer-021-v21.webp"
+    },
+    {
+     "nama": "Fufu Wings of Waves",
+     "harga": 359000,
+     "dp": 180000,
+     "stok": 1,
+     "foto": "assets/foto/mer-021-v22.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-021-4.webp",
+    "assets/foto/mer-021-5.webp",
+    "assets/foto/mer-021-v01.webp",
+    "assets/foto/mer-021-v04.webp"
    ],
    "catatan": "",
    "siapKirim": ""
