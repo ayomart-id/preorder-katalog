@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T14:30:00+07:00",
+ "diperbarui": "2026-12-10T12:45:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5641,6 +5641,14 @@
   {
    "nama": "Darling in the Franxx",
    "logo": "assets/ip/darling-in-the-franxx.webp"
+  },
+  {
+   "nama": "Kamen Rider",
+   "logo": "assets/ip/kamen-rider.webp"
+  },
+  {
+   "nama": "Digimon",
+   "logo": "assets/ip/digimon.webp"
   }
  ]
 }
