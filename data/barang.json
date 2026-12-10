@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T23:55:00+07:00",
+ "diperbarui": "2026-12-11T00:15:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6247,10 +6247,10 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "Jujutsu Kaisen",
-   "nama": "Figure FIGURIZMα Jujutsu Kaisen (SEGA)",
-   "deskripsi": "Figure resmi Jujutsu Kaisen seri FIGURIZMα produksi SEGA, dengan dasar diorama. Tersedia 4 karakter: Ryomen Sukuna, Satoru Gojo (Unlimited Void), Yuta Okkotsu, dan Megumi Fushiguro (Culling Game). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
-   "harga": 368000,
-   "dp": 184000,
+   "nama": "Figure Jujutsu Kaisen (SEGA)",
+   "deskripsi": "Prize figure resmi Jujutsu Kaisen produksi SEGA. Tersedia seri FIGURIZMα dengan dasar diorama (Ryomen Sukuna, Satoru Gojo Unlimited Void, Yuta Okkotsu, Megumi Fushiguro Culling Game) dan seri Luminasta (Ryu Ishigori). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 307000,
+   "dp": 154000,
    "varian": [
     {
      "nama": "Figure Ryomen Sukuna",
@@ -6279,6 +6279,12 @@
      "dp": 184000,
      "stok": 1,
      "foto": "assets/foto/fig-058-5.webp"
+    },
+    {
+     "nama": "Figure Ryu Ishigori Luminasta",
+     "harga": 307000,
+     "dp": 154000,
+     "stok": 1
     }
    ],
    "kuota": null,
@@ -6420,6 +6426,253 @@
    "dp": 216000,
    "varian": [],
    "kuota": 1
+  },
+  {
+   "kode": "FIG-063",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Hatsune Miku",
+   "nama": "Figure Hatsune Miku TAITO (AMP, Wonderland, Fashion & lainnya)",
+   "deskripsi": "Prize figure resmi Hatsune Miku produksi TAITO, dari seri AMP (termasuk Birthday 2023–2025), Wonderland, Fashion, dan lainnya. Tersedia 24 versi dengan harga berbeda per versi; stok tiap versi sangat terbatas (umumnya 1 pcs). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih versi di daftar varian.",
+   "harga": 324000,
+   "dp": 162000,
+   "varian": [
+    {
+     "nama": "Figure AMP Birthday 2023",
+     "harga": 710000,
+     "dp": 355000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v01.webp"
+    },
+    {
+     "nama": "Figure AMP Birthday 2024",
+     "harga": 422000,
+     "dp": 211000,
+     "stok": 2,
+     "foto": "assets/foto/fig-063-v02.webp"
+    },
+    {
+     "nama": "Figure AMP Birthday 2025",
+     "harga": 658000,
+     "dp": 329000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v03.webp"
+    },
+    {
+     "nama": "Figure AMP Kuda Goyang",
+     "harga": 429000,
+     "dp": 215000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v04.webp"
+    },
+    {
+     "nama": "Figure AMP Lentera Sakura",
+     "harga": 605000,
+     "dp": 303000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v05.webp"
+    },
+    {
+     "nama": "Figure AMP Putri Duyung",
+     "harga": 570000,
+     "dp": 285000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v06.webp"
+    },
+    {
+     "nama": "Figure AMP Alice",
+     "harga": 415000,
+     "dp": 208000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v07.webp"
+    },
+    {
+     "nama": "Figure Wonderland Puss in Boots",
+     "harga": 412000,
+     "dp": 206000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v08.webp"
+    },
+    {
+     "nama": "Figure Wonderland Sleeping Beauty",
+     "harga": 465000,
+     "dp": 233000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v09.webp"
+    },
+    {
+     "nama": "Figure Wonderland Cinderella",
+     "harga": 412000,
+     "dp": 206000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v10.webp"
+    },
+    {
+     "nama": "Figure Wonderland Rapunzel",
+     "harga": 412000,
+     "dp": 206000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v11.webp"
+    },
+    {
+     "nama": "Figure Wonderland Thumbelina",
+     "harga": 342000,
+     "dp": 171000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v12.webp"
+    },
+    {
+     "nama": "Figure Wonderland Little Red Riding Hood",
+     "harga": 324000,
+     "dp": 162000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v13.webp"
+    },
+    {
+     "nama": "Figure Fashion Lolita",
+     "harga": 535000,
+     "dp": 268000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v14.webp"
+    },
+    {
+     "nama": "Figure Fashion Subculture",
+     "harga": 693000,
+     "dp": 347000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v15.webp"
+    },
+    {
+     "nama": "Figure Fashion Country",
+     "harga": 605000,
+     "dp": 303000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v16.webp"
+    },
+    {
+     "nama": "Figure Fashion Punk",
+     "harga": 465000,
+     "dp": 233000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v17.webp"
+    },
+    {
+     "nama": "Figure Fashion Cheerleader",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v18.webp"
+    },
+    {
+     "nama": "Figure Fashion College",
+     "harga": 587000,
+     "dp": 294000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v19.webp"
+    },
+    {
+     "nama": "Figure Seri Empat Musim Swimsuit",
+     "harga": 359000,
+     "dp": 180000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v20.webp"
+    },
+    {
+     "nama": "Figure Qipao Hitam",
+     "harga": 601000,
+     "dp": 301000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v21.webp"
+    },
+    {
+     "nama": "Figure Sakura Miku Kimono Cafe Maid",
+     "harga": 366000,
+     "dp": 183000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v22.webp"
+    },
+    {
+     "nama": "Figure Kaos Kucing",
+     "harga": 429000,
+     "dp": 215000,
+     "stok": 1,
+     "foto": "assets/foto/fig-063-v23.webp"
+    },
+    {
+     "nama": "Figure T-most",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 2,
+     "foto": "assets/foto/fig-063-v24.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-063-2.webp",
+    "assets/foto/fig-063-3.webp",
+    "assets/foto/fig-063-4.webp",
+    "assets/foto/fig-063-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-064",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "The Quintessential Quintuplets",
+   "nama": "Figure Nakano Quintuplets Seragam Sekolah (TAITO)",
+   "deskripsi": "Prize figure resmi The Quintessential Quintuplets produksi TAITO, versi seragam sekolah (produksi ulang). Tinggi sekitar 17 cm. Tersedia 5 karakter: Ichika, Nino, Miku, Yotsuba, dan Itsuki Nakano. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 379000,
+   "dp": 190000,
+   "varian": [
+    {
+     "nama": "Figure Ichika Nakano",
+     "harga": 379000,
+     "dp": 190000,
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v01.webp"
+    },
+    {
+     "nama": "Figure Nino Nakano",
+     "harga": 537000,
+     "dp": 269000,
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v02.webp"
+    },
+    {
+     "nama": "Figure Miku Nakano",
+     "harga": 642000,
+     "dp": 321000,
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v03.webp"
+    },
+    {
+     "nama": "Figure Yotsuba Nakano",
+     "harga": 642000,
+     "dp": 321000,
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v04.webp"
+    },
+    {
+     "nama": "Figure Itsuki Nakano",
+     "harga": 484000,
+     "dp": 242000,
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v05.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-064-1.webp",
+    "assets/foto/fig-064-2.webp",
+    "assets/foto/fig-064-3.webp",
+    "assets/foto/fig-064-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
   }
  ],
  "kloter": [
