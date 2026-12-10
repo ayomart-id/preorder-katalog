@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T14:10:00+07:00",
+ "diperbarui": "2026-12-10T15:40:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5437,74 +5437,84 @@
    "status": "Tayang",
    "kategori": "Merchandise",
    "ip": "Monster Hunter",
-   "nama": "Plush Seikret Monster Hunter Wilds (Good Smile Company)",
-   "deskripsi": "Boneka plush resmi Seikret versi chibi dari Monster Hunter Wilds, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel.",
-   "harga": 760000,
-   "dp": 380000,
-   "varian": [],
-   "kuota": 5,
+   "nama": "Plush Monster Hunter Chibi (Good Smile Company)",
+   "deskripsi": "Boneka plush resmi monster Monster Hunter versi chibi, produksi Good Smile Company. Tersedia 6 monster: Seikret, Uth Duna, Quematrice, Ajarakan (Monster Hunter Wilds), Magnamalo (Monster Hunter Rise, produksi ulang), dan Mizutsune (produksi ulang). Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel. Pilih monster di daftar varian.",
+   "harga": 648000,
+   "dp": 324000,
+   "varian": [
+    {
+     "nama": "Plush Seikret (Wilds)",
+     "harga": 760000,
+     "dp": 380000,
+     "foto": "assets/foto/mer-017-3.webp",
+     "stok": 5
+    },
+    {
+     "nama": "Plush Uth Duna (Wilds)",
+     "harga": 648000,
+     "dp": 324000,
+     "foto": "assets/foto/mer-018-3.webp",
+     "stok": 4
+    },
+    {
+     "nama": "Plush Quematrice (Wilds)",
+     "harga": 648000,
+     "dp": 324000,
+     "foto": "assets/foto/mer-019-3.webp",
+     "stok": 10
+    },
+    {
+     "nama": "Plush Ajarakan (Wilds)",
+     "harga": 648000,
+     "dp": 324000,
+     "foto": "assets/foto/mer-017-ajr-2.webp",
+     "stok": 11
+    },
+    {
+     "nama": "Plush Magnamalo (Rise)",
+     "harga": 725000,
+     "dp": 363000,
+     "foto": "assets/foto/mer-020-5.webp",
+     "stok": 5
+    },
+    {
+     "nama": "Plush Mizutsune",
+     "harga": 648000,
+     "dp": 324000,
+     "foto": "assets/foto/mer-017-miz-1.webp",
+     "stok": 4
+    }
+   ],
+   "kuota": null,
    "terisi": 0,
    "foto": [
     "assets/foto/mer-017-3.webp",
-    "assets/foto/mer-017-2.webp"
-   ],
-   "catatan": "",
-   "siapKirim": ""
-  },
-  {
-   "kode": "MER-018",
-   "status": "Tayang",
-   "kategori": "Merchandise",
-   "ip": "Monster Hunter",
-   "nama": "Plush Uth Duna Monster Hunter Wilds (Good Smile Company)",
-   "deskripsi": "Boneka plush resmi Uth Duna versi chibi dari Monster Hunter Wilds, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel.",
-   "harga": 648000,
-   "dp": 324000,
-   "varian": [],
-   "kuota": 4,
-   "terisi": 0,
-   "foto": [
     "assets/foto/mer-018-3.webp",
-    "assets/foto/mer-018-2.webp"
-   ],
-   "catatan": "",
-   "siapKirim": ""
-  },
-  {
-   "kode": "MER-019",
-   "status": "Tayang",
-   "kategori": "Merchandise",
-   "ip": "Monster Hunter",
-   "nama": "Plush Quematrice Monster Hunter Wilds (Good Smile Company)",
-   "deskripsi": "Boneka plush resmi Quematrice versi chibi dari Monster Hunter Wilds, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel.",
-   "harga": 648000,
-   "dp": 324000,
-   "varian": [],
-   "kuota": 10,
-   "terisi": 0,
-   "foto": [
     "assets/foto/mer-019-3.webp",
-    "assets/foto/mer-019-2.webp"
+    "assets/foto/mer-017-ajr-2.webp",
+    "assets/foto/mer-020-5.webp",
+    "assets/foto/mer-017-miz-1.webp"
    ],
    "catatan": "",
    "siapKirim": ""
   },
   {
-   "kode": "MER-020",
+   "kode": "BOX-005",
    "status": "Tayang",
-   "kategori": "Merchandise",
+   "kategori": "Blind Box",
    "ip": "Monster Hunter",
-   "nama": "Plush Magnamalo Monster Hunter Rise (Good Smile Company)",
-   "deskripsi": "Boneka plush resmi Magnamalo versi chibi dari Monster Hunter Rise, produksi Good Smile Company. Bahan lembut, cocok untuk koleksi atau hadiah. Baru dan bersegel. Produksi ulang (re-release).",
-   "harga": 725000,
-   "dp": 363000,
+   "nama": "Capcom Figure Builder Standard Model Plus THE BEST Vol.22·23·24 Monster Hunter (1 Box Penuh)",
+   "deskripsi": "Figure resmi Monster Hunter seri Capcom Figure Builder Standard Model Plus THE BEST Vol.22·23·24, produksi Capcom. Dijual per 1 box penuh berisi 6 kotak, sesuai 6 desain monster di foto. Setiap figure sudah dicat, dengan dasar heksagonal. Baru dan bersegel.",
+   "harga": 2195000,
+   "dp": 1098000,
    "varian": [],
-   "kuota": 5,
+   "kuota": 2,
    "terisi": 0,
    "foto": [
-    "assets/foto/mer-020-5.webp",
-    "assets/foto/mer-020-2.webp",
-    "assets/foto/mer-020-3.webp"
+    "assets/foto/box-005-4.webp",
+    "assets/foto/box-005-1.webp",
+    "assets/foto/box-005-2.webp",
+    "assets/foto/box-005-3.webp"
    ],
    "catatan": "",
    "siapKirim": ""
