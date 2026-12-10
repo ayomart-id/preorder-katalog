@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T17:20:00+07:00",
+ "diperbarui": "2026-12-10T12:00:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5025,6 +5025,111 @@
     "assets/foto/fig-032-2.webp",
     "assets/foto/fig-032-3.webp",
     "assets/foto/fig-032-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-033",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Honkai Impact 3rd",
+   "nama": "Figure Elysia Herrscher of Human: Ego 1/7 Honkai Impact 3rd (APEX)",
+   "deskripsi": "Scale figure resmi Elysia versi Herrscher of Human: Ego dari Honkai Impact 3rd, skala 1/7 (tinggi sekitar 38 cm), produksi APEX dengan lisensi HoYoverse. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 4833000,
+   "dp": 2417000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-033-1.webp",
+    "assets/foto/fig-033-2.webp",
+    "assets/foto/fig-033-3.webp",
+    "assets/foto/fig-033-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-034",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Honkai: Star Rail",
+   "nama": "Figure Kafka 1/7 Honkai: Star Rail (APEX)",
+   "deskripsi": "Scale figure resmi Kafka dari Honkai: Star Rail, skala 1/7 (tinggi sekitar 26,5 cm), produksi APEX dengan lisensi HoYoverse. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 3176000,
+   "dp": 1588000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-034-1.webp",
+    "assets/foto/fig-034-2.webp",
+    "assets/foto/fig-034-3.webp",
+    "assets/foto/fig-034-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-035",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Zenless Zone Zero",
+   "nama": "Figure Alexandrina Sebastiane (Rina) 1/7 Zenless Zone Zero (APEX)",
+   "deskripsi": "Scale figure resmi Alexandrina Sebastiane (Rina) dari Zenless Zone Zero, seri faksi Victoria Housekeeping, skala 1/7 (tinggi sekitar 31 cm), produksi APEX dengan lisensi HoYoverse. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 3636000,
+   "dp": 1818000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-035-1.webp",
+    "assets/foto/fig-035-2.webp",
+    "assets/foto/fig-035-3.webp",
+    "assets/foto/fig-035-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-036",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Honkai Impact 3rd",
+   "nama": "Figure Kiana Night Invitation Ver. 1/7 Honkai Impact 3rd (APEX)",
+   "deskripsi": "Scale figure resmi Kiana versi 夜邀 (Night Invitation) dari Honkai Impact 3rd, skala 1/7 (tinggi sekitar 24,5 cm), produksi APEX dengan lisensi HoYoverse. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 3737000,
+   "dp": 1869000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-036-1.webp",
+    "assets/foto/fig-036-2.webp",
+    "assets/foto/fig-036-3.webp",
+    "assets/foto/fig-036-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-037",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Genshin Impact",
+   "nama": "Figure Xiao Vigilant Yaksha Ver. 1/7 Genshin Impact (APEX)",
+   "deskripsi": "Scale figure resmi Xiao versi Vigilant Yaksha dari Genshin Impact, skala 1/7 (tinggi sekitar 28 cm), produksi APEX dengan lisensi HoYoverse. Versi standar tanpa bonus. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 3741000,
+   "dp": 1871000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-037-1.webp",
+    "assets/foto/fig-037-2.webp",
+    "assets/foto/fig-037-3.webp",
+    "assets/foto/fig-037-4.webp"
    ],
    "catatan": "",
    "siapKirim": ""
