@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T12:00:00+07:00",
+ "diperbarui": "2026-12-10T12:40:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5133,6 +5133,90 @@
    ],
    "catatan": "",
    "siapKirim": ""
+  },
+  {
+   "kode": "FIG-038",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Honkai: Star Rail",
+   "nama": "Figure Dan Heng Imbibitor Lunae 1/7 Honkai: Star Rail (APEX, Edisi Expanded)",
+   "deskripsi": "Scale figure resmi Dan Heng Imbibitor Lunae dari Honkai: Star Rail, skala 1/7 (tinggi sekitar 33 cm), produksi APEX dengan lisensi HoYoverse. Edisi expanded (拓展版). Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 5184000,
+   "dp": 2592000,
+   "varian": [],
+   "kuota": 4,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-038-1.webp",
+    "assets/foto/fig-038-2.webp",
+    "assets/foto/fig-038-3.webp",
+    "assets/foto/fig-038-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-039",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Genshin Impact",
+   "nama": "Figure Qiqi Frozen Night Ver. 1/8 Genshin Impact (APEX)",
+   "deskripsi": "Figure resmi Qiqi versi 冻冻回魂夜 dari Genshin Impact, skala 1/8 (tinggi sekitar 16 cm), produksi APEX dengan lisensi HoYoverse. Bisa digerakkan sebagian. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 2610000,
+   "dp": 1305000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-039-1.webp",
+    "assets/foto/fig-039-2.webp",
+    "assets/foto/fig-039-3.webp",
+    "assets/foto/fig-039-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-040",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Arknights",
+   "nama": "Figure Chen Qianyu 1/7 Arknights: Endfield (APEX)",
+   "deskripsi": "Scale figure resmi Chen Qianyu dari Arknights: Endfield, skala 1/7 (tinggi sekitar 28 cm), produksi APEX dengan lisensi Hypergryph. Bahan PVC dan ABS, sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 3390000,
+   "dp": 1695000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-040-1.webp",
+    "assets/foto/fig-040-2.webp",
+    "assets/foto/fig-040-3.webp",
+    "assets/foto/fig-040-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-041",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Hatsune Miku",
+   "nama": "Figure Snow Miku x Kuromi Hatsune Miku (FuRyu)",
+   "deskripsi": "Prize figure resmi Snow Miku kolaborasi MIKU x KUROMI dari Hatsune Miku, produksi FuRyu. Tinggi sekitar 19 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 593000,
+   "dp": 297000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-041-1.webp",
+    "assets/foto/fig-041-2.webp",
+    "assets/foto/fig-041-3.webp",
+    "assets/foto/fig-041-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
   }
  ],
  "kloter": [
@@ -5195,6 +5279,10 @@
    "logo": "assets/ip/honkai-star-rail.webp"
   },
   {
+   "nama": "Honkai Impact 3rd",
+   "logo": "assets/ip/honkai-impact-3rd.webp"
+  },
+  {
    "nama": "Zenless Zone Zero",
    "logo": "assets/ip/zenless-zone-zero.webp"
   },
@@ -5223,8 +5311,32 @@
    "logo": "assets/ip/hololive.webp"
   },
   {
+   "nama": "Hatsune Miku",
+   "logo": "assets/ip/hatsune-miku.webp"
+  },
+  {
    "nama": "Girls' Frontline",
    "logo": "assets/ip/girls-frontline.webp"
+  },
+  {
+   "nama": "Uma Musume",
+   "logo": "assets/ip/uma-musume.webp"
+  },
+  {
+   "nama": "Monster Hunter",
+   "logo": "assets/ip/monster-hunter.webp"
+  },
+  {
+   "nama": "Naruto",
+   "logo": "assets/ip/naruto.webp"
+  },
+  {
+   "nama": "Bleach",
+   "logo": "assets/ip/bleach.webp"
+  },
+  {
+   "nama": "Demon Slayer",
+   "logo": "assets/ip/demon-slayer.webp"
   },
   {
    "nama": "Solo Leveling",
