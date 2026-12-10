@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T23:30:00+07:00",
+ "diperbarui": "2026-12-10T23:40:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4815,31 +4815,52 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "InuYasha",
-   "nama": "Figure Trio-Try-iT InuYasha & Sesshomaru Vol. 2",
-   "deskripsi": "Prize figure resmi Trio-Try-iT vol. 2 dari InuYasha, produksi FuRyu. Tinggi sekitar 18 cm. Tersedia dua karakter: InuYasha dan Sesshomaru. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
-   "harga": 407000,
-   "dp": 204000,
+   "nama": "Figure InuYasha & Sesshomaru (FuRyu)",
+   "deskripsi": "Prize figure resmi InuYasha produksi FuRyu. Tersedia Trio-Try-iT Vol. 1 dan Vol. 2 (InuYasha dan Sesshomaru, tinggi sekitar 18 cm), serta Noodle Stopper InuYasha Vol. 2. Bahan PVC, sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih figure di daftar varian.",
+   "harga": 309000,
+   "dp": 155000,
    "varian": [
     {
-     "nama": "Figure InuYasha",
+     "nama": "Figure Trio-Try-iT InuYasha (Vol. 2)",
      "harga": 407000,
      "dp": 204000,
      "stok": 1
     },
     {
-     "nama": "Figure Sesshomaru",
+     "nama": "Figure Trio-Try-iT Sesshomaru (Vol. 2)",
      "harga": 407000,
      "dp": 204000,
      "stok": 2
+    },
+    {
+     "nama": "Figure Trio-Try-iT InuYasha (Vol. 1)",
+     "harga": 337000,
+     "dp": 169000,
+     "stok": 1,
+     "foto": "assets/foto/fig-023-v03.webp"
+    },
+    {
+     "nama": "Figure Trio-Try-iT Sesshomaru (Vol. 1)",
+     "harga": 337000,
+     "dp": 169000,
+     "stok": 1,
+     "foto": "assets/foto/fig-023-v04.webp"
+    },
+    {
+     "nama": "Figure Noodle Stopper InuYasha (Vol. 2)",
+     "harga": 309000,
+     "dp": 155000,
+     "stok": 1,
+     "foto": "assets/foto/fig-023-v05.webp"
     }
    ],
-   "kuota": 3,
+   "kuota": null,
    "terisi": 0,
    "foto": [
     "assets/foto/fig-023-1.webp",
     "assets/foto/fig-023-2.webp",
-    "assets/foto/fig-023-3.webp",
-    "assets/foto/fig-023-4.webp"
+    "assets/foto/fig-023-v03.webp",
+    "assets/foto/fig-023-v05.webp"
    ],
    "catatan": "",
    "siapKirim": ""
@@ -6181,6 +6202,128 @@
     "assets/foto/fig-056-3.webp",
     "assets/foto/fig-056-4.webp",
     "assets/foto/fig-056-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-057",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Attack on Titan",
+   "nama": "Figure Grandista Attack on Titan (Banpresto)",
+   "deskripsi": "Prize figure resmi Attack on Titan seri Grandista produksi Banpresto, ukuran besar. Tersedia 2 karakter: Eren Yeager dan Levi Ackerman. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 617000,
+   "dp": 309000,
+   "varian": [
+    {
+     "nama": "Figure Eren Yeager",
+     "harga": 617000,
+     "dp": 309000,
+     "stok": 1,
+     "foto": "assets/foto/fig-057-v01.webp"
+    },
+    {
+     "nama": "Figure Levi Ackerman",
+     "harga": 845000,
+     "dp": 423000,
+     "stok": 1,
+     "foto": "assets/foto/fig-057-v02.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-057-2.webp",
+    "assets/foto/fig-057-3.webp",
+    "assets/foto/fig-057-v01.webp",
+    "assets/foto/fig-057-v02.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-058",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Jujutsu Kaisen",
+   "nama": "Figure FIGURIZMα Jujutsu Kaisen (SEGA)",
+   "deskripsi": "Figure resmi Jujutsu Kaisen seri FIGURIZMα produksi SEGA, dengan dasar diorama. Tersedia 4 karakter: Ryomen Sukuna, Satoru Gojo (Unlimited Void), Yuta Okkotsu, dan Megumi Fushiguro (Culling Game). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 368000,
+   "dp": 184000,
+   "varian": [
+    {
+     "nama": "Figure Ryomen Sukuna",
+     "harga": 543000,
+     "dp": 272000,
+     "stok": 1,
+     "foto": "assets/foto/fig-058-v01.webp"
+    },
+    {
+     "nama": "Figure Satoru Gojo Unlimited Void",
+     "harga": 726000,
+     "dp": 363000,
+     "stok": 1,
+     "foto": "assets/foto/fig-058-v02.webp"
+    },
+    {
+     "nama": "Figure Yuta Okkotsu",
+     "harga": 526000,
+     "dp": 263000,
+     "stok": 1,
+     "foto": "assets/foto/fig-058-v03.webp"
+    },
+    {
+     "nama": "Figure Megumi Fushiguro Culling Game",
+     "harga": 368000,
+     "dp": 184000,
+     "stok": 1,
+     "foto": "assets/foto/fig-058-5.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-058-4.webp",
+    "assets/foto/fig-058-2.webp",
+    "assets/foto/fig-058-3.webp",
+    "assets/foto/fig-058-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-059",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "That Time I Got Reincarnated as a Slime",
+   "nama": "Figure Rimuru Tempest Tensura (Banpresto)",
+   "deskripsi": "Prize figure resmi Rimuru Tempest dari That Time I Got Reincarnated as a Slime, produksi Banpresto. Tersedia 2 model: ESPRESTO dan Otherworlder Plus. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih model di daftar varian.",
+   "harga": 412000,
+   "dp": 206000,
+   "varian": [
+    {
+     "nama": "Figure Rimuru Tempest ESPRESTO",
+     "harga": 412000,
+     "dp": 206000,
+     "stok": 1,
+     "foto": "assets/foto/fig-059-v01.webp"
+    },
+    {
+     "nama": "Figure Rimuru Tempest Otherworlder Plus",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 1,
+     "foto": "assets/foto/fig-059-v02.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-059-2.webp",
+    "assets/foto/fig-059-3.webp",
+    "assets/foto/fig-059-v01.webp",
+    "assets/foto/fig-059-v02.webp"
    ],
    "catatan": "",
    "siapKirim": ""
