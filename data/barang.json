@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T00:15:00+07:00",
+ "diperbarui": "2026-12-11T10:45:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6670,6 +6670,98 @@
     "assets/foto/fig-064-2.webp",
     "assets/foto/fig-064-3.webp",
     "assets/foto/fig-064-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
+   "kode": "FIG-065",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "One Piece",
+   "nama": "Figure One Piece (Banpresto)",
+   "deskripsi": "Prize figure resmi One Piece produksi Banpresto dari seri Grandista, DXF, King of Artist, THE Shukko, dan lainnya. Tersedia berbagai karakter: Shanks, Uta, Boa Hancock, Whitebeard, Sabo, Portgas D. Ace, Jewelry Bonney, Blackbeard, dan Luffy Gear 5. Harga berbeda per karakter; stok sebagian besar hanya 1 pcs. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 256000,
+   "dp": 128000,
+   "varian": [
+    {
+     "nama": "Figure Shanks Grandista II",
+     "harga": 353000,
+     "dp": 177000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-1.webp"
+    },
+    {
+     "nama": "Figure Uta DXF Film Red",
+     "harga": 372000,
+     "dp": 186000,
+     "stok": 73,
+     "foto": "assets/foto/fig-065-v02.webp"
+    },
+    {
+     "nama": "Figure Boa Hancock Grandista",
+     "harga": 494000,
+     "dp": 247000,
+     "stok": 2,
+     "foto": "assets/foto/fig-065-v03.webp"
+    },
+    {
+     "nama": "Figure Whitebeard Edward Newgate Grandista",
+     "harga": 441000,
+     "dp": 221000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v04.webp"
+    },
+    {
+     "nama": "Figure Sabo King of Artist",
+     "harga": 256000,
+     "dp": 128000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v05.webp"
+    },
+    {
+     "nama": "Figure Sabo Grandista",
+     "harga": 406000,
+     "dp": 203000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v06.webp"
+    },
+    {
+     "nama": "Figure Portgas D. Ace THE Shukko",
+     "harga": 394000,
+     "dp": 197000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v07.webp"
+    },
+    {
+     "nama": "Figure Bonney Nika Form Grandista",
+     "harga": 396000,
+     "dp": 198000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v08.webp"
+    },
+    {
+     "nama": "Figure Blackbeard Marshall D. Teach Grandista",
+     "harga": 459000,
+     "dp": 230000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v09.webp"
+    },
+    {
+     "nama": "Figure Monkey D. Luffy Gear 5 III Grandista",
+     "harga": 441000,
+     "dp": 221000,
+     "stok": 2,
+     "foto": "assets/foto/fig-065-v10.webp"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-065-1.webp",
+    "assets/foto/fig-065-3.webp",
+    "assets/foto/fig-065-5.webp",
+    "assets/foto/fig-065-6.webp"
    ],
    "catatan": "",
    "siapKirim": ""
