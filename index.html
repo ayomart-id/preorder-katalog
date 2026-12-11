@@ -85,6 +85,30 @@
   .ip.semua{min-width:auto;padding:0 18px;justify-content:center}
   .ip[aria-pressed="true"]{border-color:var(--biru);background:var(--biru-pucat);box-shadow:0 0 0 1.5px var(--biru) inset}
   .chip[aria-pressed="true"]{background:var(--biru);border-color:var(--biru);color:#fff}
+  .ip.buka-ip{min-width:auto;padding:0 16px;justify-content:center;color:var(--biru);border-style:dashed;border-color:var(--biru-muda);white-space:nowrap}
+  .ip.buka-ip b{font-size:18px;line-height:1}
+  .ip-aktif{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--isi)}
+  .ip-aktif[hidden]{display:none}
+  .ip-aktif button{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--biru);color:#fff;border-radius:999px;padding:6px 12px 6px 14px;font:inherit;font-size:13px;font-weight:600}
+  .ip-aktif button span{font-size:15px;line-height:1;opacity:.85}
+  .panel-ip{background:var(--latar);width:100%;max-width:640px;max-height:88vh;display:flex;flex-direction:column;border-radius:var(--r-besar) var(--r-besar) 0 0;animation:naik .22s ease-out;position:relative}
+  @media (min-width:700px){.panel-ip{border-radius:var(--r-besar);max-height:84vh}}
+  .panel-ip header{position:static;display:block;padding:18px 18px 10px;background:transparent;border:0;box-shadow:none}
+  .panel-ip h3{margin:0 44px 12px 0;font-family:Helvetica,Arial,sans-serif;font-size:19px;color:var(--judul)}
+  .panel-ip .cari input{height:44px;font-size:14px}
+  .panel-ip .cari{display:block}
+  .panel-ip .cari svg{top:50%;transform:translateY(-50%)}
+  .tab-ip{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
+  .tab-ip .chip{padding:6px 16px;font-size:13px}
+  .isi-ip{overflow-y:auto;padding:6px 18px 22px}
+  .grid-ip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  @media (min-width:520px){.grid-ip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .ubin-ip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:96px;padding:10px 8px;border:1.5px solid var(--garis);border-radius:14px;background:#fff;color:var(--judul);font:inherit;text-align:center}
+  .ubin-ip img{height:40px;max-width:100%;object-fit:contain}
+  .ubin-ip .nm{font-weight:700;font-size:13px;line-height:1.25}
+  .ubin-ip small{font-size:11px;color:var(--sekunder)}
+  .ubin-ip[aria-pressed="true"]{border-color:var(--biru);background:var(--biru-pucat);box-shadow:0 0 0 1.5px var(--biru) inset}
+  .kosong-ip{grid-column:1/-1;text-align:center;color:var(--sekunder);font-size:13px;padding:24px 0}
 
   /* Grid kartu */
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -268,6 +292,7 @@
       </label>
       <div class="ip-baris" role="group" aria-label="Filter seri / IP" id="ipBaris" hidden></div>
       <div class="chips" role="group" aria-label="Filter kategori" id="chips"></div>
+      <div class="ip-aktif" id="ipAktif" hidden></div>
     </div>
     <div class="grid" id="grid"></div>
   </section>
@@ -315,6 +340,21 @@
   </div>
 </footer>
 
+<div class="lapis" id="lapisIP" aria-hidden="true">
+  <div class="panel-ip" role="dialog" aria-modal="true" aria-labelledby="judulIP">
+    <button class="tutup-detail" type="button" id="tutupIP" aria-label="Tutup">×</button>
+    <header>
+      <h3 id="judulIP">Pilih IP / seri</h3>
+      <label class="cari">
+        <span class="sr">Cari IP</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="cariIP" type="search" placeholder="Cari IP, misalnya Naruto" autocomplete="off">
+      </label>
+      <div class="tab-ip" role="group" aria-label="Jenis IP" id="tabIP"></div>
+    </header>
+    <div class="isi-ip"><div class="grid-ip" id="gridIP"></div></div>
+  </div>
+</div>
 <div class="lapis" id="lapis" aria-hidden="true">
   <div class="detail" role="dialog" aria-modal="true" aria-labelledby="dNama" id="detail"></div>
 </div>
@@ -453,15 +493,48 @@
     var hit={}, foto={};
     tayang.forEach(function(b){ if(!b.ip) return; hit[b.ip]=(hit[b.ip]||0)+1; if(!foto[b.ip]&&b.foto&&b.foto[0]) foto[b.ip]=b.foto[0]; });
     var urut=(DATA.ip||[]).map(function(x){return x.nama});
-    return Object.keys(hit).sort(function(a,b){var ia=urut.indexOf(a),ib=urut.indexOf(b);return ((ia<0?999:ia)-(ib<0?999:ib))||(hit[b]-hit[a])})
-      .map(function(n){var m=(DATA.ip||[]).filter(function(x){return x.nama===n})[0]||{};return {nama:n,jumlah:hit[n],logo:m.logo||"",foto:m.foto||foto[n]||"assets/maskot.webp"}});
+    return Object.keys(hit).sort(function(a,b){return (hit[b]-hit[a])||((urut.indexOf(a)<0?999:urut.indexOf(a))-(urut.indexOf(b)<0?999:urut.indexOf(b)))})
+      .map(function(n){var m=(DATA.ip||[]).filter(function(x){return x.nama===n})[0]||{};return {nama:n,jumlah:hit[n],logo:m.logo||"",jenis:m.jenis||"Lainnya",foto:m.foto||foto[n]||"assets/maskot.webp"}});
   }
+  var IP_DEPAN=8, tabIP="Semua", cariIP="";
+  function ubinIP(x){
+    return '<button class="ubin-ip" type="button" data-ip="'+esc(x.nama)+'" aria-pressed="'+(x.nama===ipAktif)+'" aria-label="'+esc(x.nama)+', '+x.jumlah+' barang">'+
+      (x.logo?'<img src="'+esc(x.logo)+'" alt="" loading="lazy">':'<span class="nm">'+esc(x.nama)+'</span>')+'<small>'+x.jumlah+' barang</small></button>';
+  }
+  function isiPanelIP(){
+    var semua=daftarIP(), q=cariIP.trim().toLowerCase();
+    var jenis=["Semua"].concat(["Anime","Game","Lainnya"].filter(function(j){return semua.some(function(x){return x.jenis===j})}));
+    $("tabIP").innerHTML=jenis.map(function(j){return '<button class="chip" type="button" data-j="'+j+'" aria-pressed="'+(j===tabIP)+'">'+j+'</button>'}).join("");
+    var ips=semua.filter(function(x){return (tabIP==="Semua"||x.jenis===tabIP)&&(!q||x.nama.toLowerCase().indexOf(q)>=0)})
+      .sort(function(a,b){return a.nama.localeCompare(b.nama)});
+    $("gridIP").innerHTML=ips.length?ips.map(ubinIP).join(""):'<div class="kosong-ip">IP tidak ditemukan.</div>';
+  }
+  var fokusSebelumIP=null;
+  function bukaPanelIP(){
+    fokusSebelumIP=document.activeElement; tabIP="Semua"; cariIP=""; $("cariIP").value="";
+    isiPanelIP(); var l=$("lapisIP"); l.classList.add("buka"); l.setAttribute("aria-hidden","false");
+    document.body.style.overflow="hidden"; setTimeout(function(){$("tutupIP").focus()},30);
+  }
+  function tutupPanelIP(){
+    var l=$("lapisIP"); if(!l.classList.contains("buka")) return false;
+    l.classList.remove("buka"); l.setAttribute("aria-hidden","true"); document.body.style.overflow="";
+    if(fokusSebelumIP&&fokusSebelumIP.focus) fokusSebelumIP.focus(); return true;
+  }
+  function pilihIP(n){ ipAktif=n; tombolIP(); render(); }
   function tombolIP(){
-    var ips=daftarIP(), el=$("ipBaris");
-    el.hidden=ips.length<2;
-    el.innerHTML='<button class="ip semua" type="button" data-ip="Semua" aria-pressed="'+(ipAktif==="Semua")+'">Semua IP</button>'+
+    var semua=daftarIP(), el=$("ipBaris");
+    el.hidden=semua.length<2;
+    var ips=semua.slice(0,IP_DEPAN);
+    if(ipAktif!=="Semua"&&!ips.some(function(x){return x.nama===ipAktif})){
+      var a=semua.filter(function(x){return x.nama===ipAktif})[0]; if(a) ips=[a].concat(ips.slice(0,IP_DEPAN-1));
+    }
+    var c=$("ipAktif");
+    c.hidden=ipAktif==="Semua";
+    c.innerHTML=ipAktif==="Semua"?"":'Menampilkan IP <button type="button" id="hapusIP" aria-label="Hapus filter '+esc(ipAktif)+'">'+esc(ipAktif)+' <span aria-hidden="true">✕</span></button>';
+    el.innerHTML='<button class="ip semua" type="button" data-ip="Semua" aria-pressed="'+(ipAktif==="Semua")+'">Semua</button>'+
       ips.map(function(x){return '<button class="ip'+(x.logo?' logo-saja':'')+'" type="button" data-ip="'+esc(x.nama)+'" aria-pressed="'+(x.nama===ipAktif)+'" aria-label="'+esc(x.nama)+'">'+
-        (x.logo?'<img class="logo" src="'+esc(x.logo)+'" alt="">':'<img class="th" src="'+esc(x.foto)+'" alt="" loading="lazy"><span>'+esc(x.nama)+'<small>'+x.jumlah+' barang</small></span>')+'</button>'}).join("");
+        (x.logo?'<img class="logo" src="'+esc(x.logo)+'" alt="">':'<img class="th" src="'+esc(x.foto)+'" alt="" loading="lazy"><span>'+esc(x.nama)+'<small>'+x.jumlah+' barang</small></span>')+'</button>'}).join("")+
+      (semua.length>IP_DEPAN?'<button class="ip buka-ip" type="button" id="bukaIP">Semua IP ('+semua.length+') <b aria-hidden="true">→</b></button>':'');
   }
   function chips(){
     $("chips").innerHTML=KATEGORI.map(function(k){return '<button class="chip" type="button" aria-pressed="'+(k===kategoriAktif)+'" data-k="'+k+'">'+k+'</button>'}).join("");
@@ -579,13 +652,19 @@
       $("diperbarui").textContent="Katalog diperbarui "+t.toLocaleDateString("id-ID",{day:"numeric",month:"short",timeZone:"Asia/Jakarta"});
     }
     bannerKloter(); tombolIP(); chips(); render();
-    $("ipBaris").addEventListener("click",function(e){var t=e.target.closest(".ip");if(!t)return;ipAktif=t.dataset.ip;tombolIP();render()});
+    $("ipBaris").addEventListener("click",function(e){var t=e.target.closest(".ip");if(!t)return;if(t.id==="bukaIP"){bukaPanelIP();return}pilihIP(t.dataset.ip)});
+    $("ipAktif").addEventListener("click",function(e){if(e.target.closest("#hapusIP"))pilihIP("Semua")});
+    $("gridIP").addEventListener("click",function(e){var t=e.target.closest(".ubin-ip");if(!t)return;var n=t.dataset.ip;pilihIP(ipAktif===n?"Semua":n);tutupPanelIP();$("ipBaris").scrollLeft=0});
+    $("tabIP").addEventListener("click",function(e){var t=e.target.closest(".chip");if(!t)return;tabIP=t.dataset.j;isiPanelIP()});
+    $("cariIP").addEventListener("input",function(e){cariIP=e.target.value;isiPanelIP()});
+    $("tutupIP").addEventListener("click",tutupPanelIP);
+    $("lapisIP").addEventListener("click",function(e){if(e.target===$("lapisIP"))tutupPanelIP()});
     $("chips").addEventListener("click",function(e){var t=e.target.closest(".chip");if(!t)return;kategoriAktif=t.dataset.k;chips();render()});
     $("cari").addEventListener("input",function(e){kataCari=e.target.value;render()});
     $("grid").addEventListener("click",function(e){if(e.target.id==="tombolLagi"){e.stopPropagation();render(true)}},true);
     document.addEventListener("click",function(e){var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});
     $("lapis").addEventListener("click",function(e){if(e.target===$("lapis"))tutupDetail()});
-    document.addEventListener("keydown",function(e){if(e.key==="Escape")tutupDetail()});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!tutupPanelIP())tutupDetail()});
     window.addEventListener("popstate",function(){var h=location.hash.slice(1);if(h)bukaDetail(h);else tutupDetail(true)});
     var awal=location.hash.slice(1); if(awal) bukaDetail(awal);
   }

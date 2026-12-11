@@ -7129,127 +7129,158 @@
  "ip": [
   {
    "nama": "Genshin Impact",
-   "logo": "assets/ip/genshin-impact.webp"
+   "logo": "assets/ip/genshin-impact.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Honkai: Star Rail",
-   "logo": "assets/ip/honkai-star-rail.webp"
+   "logo": "assets/ip/honkai-star-rail.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Honkai Impact 3rd",
-   "logo": "assets/ip/honkai-impact-3rd.webp"
+   "logo": "assets/ip/honkai-impact-3rd.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Zenless Zone Zero",
-   "logo": "assets/ip/zenless-zone-zero.webp"
+   "logo": "assets/ip/zenless-zone-zero.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Wuthering Waves",
-   "logo": "assets/ip/wuthering-waves.webp"
+   "logo": "assets/ip/wuthering-waves.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Blue Archive",
-   "logo": "assets/ip/blue-archive.webp"
+   "logo": "assets/ip/blue-archive.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Arknights",
-   "logo": "assets/ip/arknights.webp"
+   "logo": "assets/ip/arknights.webp",
+   "jenis": "Game"
   },
   {
    "nama": "NIKKE",
-   "logo": "assets/ip/nikke.webp"
+   "logo": "assets/ip/nikke.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Fate",
-   "logo": "assets/ip/fate.webp"
+   "logo": "assets/ip/fate.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Hololive",
-   "logo": "assets/ip/hololive.webp"
+   "logo": "assets/ip/hololive.webp",
+   "jenis": "Lainnya"
   },
   {
    "nama": "Hatsune Miku",
-   "logo": "assets/ip/hatsune-miku.webp"
+   "logo": "assets/ip/hatsune-miku.webp",
+   "jenis": "Lainnya"
   },
   {
    "nama": "Girls' Frontline",
-   "logo": "assets/ip/girls-frontline.webp"
+   "logo": "assets/ip/girls-frontline.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Uma Musume",
-   "logo": "assets/ip/uma-musume.webp"
+   "logo": "assets/ip/uma-musume.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Monster Hunter",
-   "logo": "assets/ip/monster-hunter.webp"
+   "logo": "assets/ip/monster-hunter.webp",
+   "jenis": "Game"
   },
   {
    "nama": "Naruto",
-   "logo": "assets/ip/naruto.webp"
+   "logo": "assets/ip/naruto.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Bleach",
-   "logo": "assets/ip/bleach.webp"
+   "logo": "assets/ip/bleach.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Demon Slayer",
-   "logo": "assets/ip/demon-slayer.webp"
+   "logo": "assets/ip/demon-slayer.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Solo Leveling",
-   "logo": "assets/ip/solo-leveling.webp"
+   "logo": "assets/ip/solo-leveling.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "One Piece",
-   "logo": "assets/ip/one-piece.webp"
+   "logo": "assets/ip/one-piece.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "InuYasha",
-   "logo": "assets/ip/inuyasha.webp"
+   "logo": "assets/ip/inuyasha.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Darling in the Franxx",
-   "logo": "assets/ip/darling-in-the-franxx.webp"
+   "logo": "assets/ip/darling-in-the-franxx.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Kamen Rider",
-   "logo": "assets/ip/kamen-rider.webp"
+   "logo": "assets/ip/kamen-rider.webp",
+   "jenis": "Lainnya"
   },
   {
    "nama": "Digimon",
-   "logo": "assets/ip/digimon.webp"
+   "logo": "assets/ip/digimon.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "My Dress-Up Darling",
-   "logo": "assets/ip/my-dress-up-darling.webp"
+   "logo": "assets/ip/my-dress-up-darling.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "JoJo's Bizarre Adventure",
-   "logo": "assets/ip/jojo.webp"
+   "logo": "assets/ip/jojo.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Hunter x Hunter",
-   "logo": "assets/ip/hunter-x-hunter.webp"
+   "logo": "assets/ip/hunter-x-hunter.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Attack on Titan",
-   "logo": "assets/ip/attack-on-titan.webp"
+   "logo": "assets/ip/attack-on-titan.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "Jujutsu Kaisen",
-   "logo": "assets/ip/jujutsu-kaisen.webp"
+   "logo": "assets/ip/jujutsu-kaisen.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "That Time I Got Reincarnated as a Slime",
-   "logo": "assets/ip/tensura.webp"
+   "logo": "assets/ip/tensura.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "One Punch Man",
-   "logo": "assets/ip/one-punch-man.webp"
+   "logo": "assets/ip/one-punch-man.webp",
+   "jenis": "Anime"
   },
   {
    "nama": "The Quintessential Quintuplets",
-   "logo": "assets/ip/quintuplets.webp"
+   "logo": "assets/ip/quintuplets.webp",
+   "jenis": "Anime"
   }
  ]
 }
