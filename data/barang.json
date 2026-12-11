@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T11:20:00+07:00",
+ "diperbarui": "2026-12-11T11:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6430,7 +6430,7 @@
    "kategori": "Figure",
    "ip": "Naruto",
    "nama": "Figure Naruto Shippuden (Banpresto)",
-   "deskripsi": "Prize figure resmi Naruto Shippuden produksi Banpresto, dari seri Grandista, EFFECTREME, Memorable Saga, dan lainnya. Tersedia: Itachi Uchiha Anbu, Susanoo, Naruto Kurama Link Mode, Sasuke Uchiha (EFFECTREME dan Memorable Saga), serta Minato Namikaze. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "deskripsi": "Prize figure resmi Naruto Shippuden dan Boruto produksi Banpresto, dari seri Grandista, EFFECTREME, Memorable Saga, VS, Shinobi Relations, dan lainnya. Tersedia: Itachi Uchiha Anbu, Susanoo, Naruto Kurama Link Mode, Sasuke Uchiha (beberapa versi), Minato Namikaze, Kakashi Hatake Anbu, dan Boruto Uzumaki. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
     "assets/foto/fig-062-v06.webp",
@@ -6440,8 +6440,8 @@
    ],
    "catatan": "",
    "siapKirim": "",
-   "harga": 406000,
-   "dp": 203000,
+   "harga": 291000,
+   "dp": 146000,
    "varian": [
     {
      "nama": "Figure Itachi Uchiha Anbu Grandista",
@@ -6483,6 +6483,33 @@
      "dp": 305000,
      "stok": 1,
      "foto": "assets/foto/fig-062-v06.webp"
+    },
+    {
+     "nama": "Figure Sasuke Uchiha Taka VS Series",
+     "harga": 621000,
+     "dp": 311000,
+     "stok": 4
+    },
+    {
+     "nama": "Figure Sasuke Uchiha II Cursed Seal Memorable Saga",
+     "harga": 326000,
+     "dp": 163000,
+     "stok": 1,
+     "foto": "assets/foto/fig-062-v08.webp"
+    },
+    {
+     "nama": "Figure Kakashi Hatake Anbu II Grandista",
+     "harga": 406000,
+     "dp": 203000,
+     "stok": 1,
+     "foto": "assets/foto/fig-062-v09.webp"
+    },
+    {
+     "nama": "Figure Boruto Uzumaki Shinobi Relations (Boruto)",
+     "harga": 291000,
+     "dp": 146000,
+     "stok": 1,
+     "foto": "assets/foto/fig-062-v10.webp"
     }
    ],
    "kuota": null
@@ -6682,45 +6709,86 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "The Quintessential Quintuplets",
-   "nama": "Figure Nakano Quintuplets Seragam Sekolah (TAITO)",
-   "deskripsi": "Prize figure resmi The Quintessential Quintuplets produksi TAITO, versi seragam sekolah (produksi ulang). Tinggi sekitar 17 cm. Tersedia 5 karakter: Ichika, Nino, Miku, Yotsuba, dan Itsuki Nakano. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
-   "harga": 379000,
-   "dp": 190000,
+   "nama": "Figure The Quintessential Quintuplets (TAITO & Banpresto)",
+   "deskripsi": "Prize figure resmi The Quintessential Quintuplets. Tersedia versi seragam sekolah produksi TAITO (tinggi sekitar 17 cm, produksi ulang) dan versi perawat produksi Banpresto (tinggi sekitar 18 cm), untuk kelima saudari Nakano: Ichika, Nino, Miku, Yotsuba, dan Itsuki. Versi perawat juga tersedia sebagai set lengkap 5 figure. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih figure di daftar varian.",
+   "harga": 333000,
+   "dp": 167000,
    "varian": [
     {
-     "nama": "Figure Ichika Nakano",
+     "nama": "Figure Ichika Nakano Seragam Sekolah (TAITO)",
      "harga": 379000,
      "dp": 190000,
      "stok": 1,
      "foto": "assets/foto/fig-064-v01.webp"
     },
     {
-     "nama": "Figure Nino Nakano",
+     "nama": "Figure Nino Nakano Seragam Sekolah (TAITO)",
      "harga": 537000,
      "dp": 269000,
      "stok": 1,
      "foto": "assets/foto/fig-064-v02.webp"
     },
     {
-     "nama": "Figure Miku Nakano",
+     "nama": "Figure Miku Nakano Seragam Sekolah (TAITO)",
      "harga": 642000,
      "dp": 321000,
      "stok": 1,
      "foto": "assets/foto/fig-064-v03.webp"
     },
     {
-     "nama": "Figure Yotsuba Nakano",
+     "nama": "Figure Yotsuba Nakano Seragam Sekolah (TAITO)",
      "harga": 642000,
      "dp": 321000,
      "stok": 1,
      "foto": "assets/foto/fig-064-v04.webp"
     },
     {
-     "nama": "Figure Itsuki Nakano",
+     "nama": "Figure Itsuki Nakano Seragam Sekolah (TAITO)",
      "harga": 484000,
      "dp": 242000,
      "stok": 1,
      "foto": "assets/foto/fig-064-v05.webp"
+    },
+    {
+     "nama": "Figure Ichika Nakano Nurse (Banpresto)",
+     "harga": 333000,
+     "dp": 167000,
+     "stok": 2,
+     "foto": "assets/foto/fig-064-v06.webp"
+    },
+    {
+     "nama": "Figure Nino Nakano Nurse (Banpresto)",
+     "harga": 382000,
+     "dp": 191000,
+     "stok": 3,
+     "foto": "assets/foto/fig-064-v07.webp"
+    },
+    {
+     "nama": "Figure Miku Nakano Nurse (Banpresto)",
+     "harga": 484000,
+     "dp": 242000,
+     "stok": 3,
+     "foto": "assets/foto/fig-064-v08.webp"
+    },
+    {
+     "nama": "Figure Yotsuba Nakano Nurse (Banpresto)",
+     "harga": 393000,
+     "dp": 197000,
+     "stok": 2,
+     "foto": "assets/foto/fig-064-v09.webp"
+    },
+    {
+     "nama": "Figure Itsuki Nakano Nurse (Banpresto)",
+     "harga": 382000,
+     "dp": 191000,
+     "stok": 1
+    },
+    {
+     "nama": "Set Lengkap 5 Figure Nurse (Banpresto)",
+     "harga": 1927000,
+     "dp": 964000,
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v11.webp"
     }
    ],
    "kuota": null,
@@ -6729,7 +6797,8 @@
     "assets/foto/fig-064-1.webp",
     "assets/foto/fig-064-2.webp",
     "assets/foto/fig-064-3.webp",
-    "assets/foto/fig-064-4.webp"
+    "assets/foto/fig-064-4.webp",
+    "assets/foto/fig-064-6.webp"
    ],
    "catatan": "",
    "siapKirim": ""
