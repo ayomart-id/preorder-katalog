@@ -414,8 +414,11 @@
     if(a[0]===z[0]) return ba===bz?ba+" "+a[0]:ba+"–"+bz+" "+a[0];
     return ba+" "+a[0]+"–"+bz+" "+z[0];
   }
+  var UJI=(function(){try{return (new URLSearchParams(location.search).get("uji")||"").toLowerCase()}catch(e){return ""}})();
+  function ujiBuka(b){return !!UJI&&((b.ip||"").toLowerCase()===UJI||(b.kode||"").toLowerCase()===UJI)}
+  function bukaUntuk(b,a){return a&&(a.buka||ujiBuka(b))}
   function batasPesan(b){
-    var a=kloterAktif(); if(!a||!a.buka) return null;
+    var a=kloterAktif(); if(!bukaUntuk(b,a)) return null;
     return b.tutup&&b.tutup<a.k.tutup?b.tutup:a.k.tutup;
   }
   function keadaan(b){
@@ -423,7 +426,7 @@
     if(b.status==="Barang tiba") return {bisa:false,teks:"Sudah tiba",kelas:""};
     var a=kloterAktif();
     if(!a) return {bisa:false,teks:"PO belum dibuka",kelas:"abu"};
-    if(!a.buka) return {bisa:false,teks:"Dibuka "+tglIndo(a.k.buka).replace(/ \d{4}$/,""),kelas:"abu"};
+    if(!bukaUntuk(b,a)) return {bisa:false,teks:"Dibuka "+tglIndo(a.k.buka).replace(/ \d{4}$/,""),kelas:"abu"};
     if(b.tutup&&hariKe(b.tutup)<0) return {bisa:false,teks:"PO ditutup",kelas:"abu"};
     if(!kloterBarang(b)) return {bisa:false,teks:"Segera dibuka",kelas:"abu"};
     if(b.kuota && b.terisi>=b.kuota) return {bisa:false,teks:"Slot penuh",kelas:"abu"};
@@ -435,7 +438,7 @@
   function sisaHari(b){var bp=batasPesan(b);return bp?hariKe(bp):null}
   function teksSisa(b){
     var a=kloterAktif();
-    if(a&&!a.buka) return "Dibuka "+tglIndo(a.k.buka).replace(/ \d{4}$/,"");
+    if(a&&!bukaUntuk(b,a)) return "Dibuka "+tglIndo(a.k.buka).replace(/ \d{4}$/,"");
     var h=sisaHari(b);
     if(h===null) return "";
     if(h<0) return "Sudah tutup";
