@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T11:40:00+07:00",
+ "diperbarui": "2026-12-11T11:45:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -4824,13 +4824,15 @@
      "nama": "Figure Trio-Try-iT InuYasha (Vol. 2)",
      "harga": 407000,
      "dp": 204000,
-     "stok": 1
+     "stok": 1,
+     "foto": "assets/foto/fig-023-3.webp"
     },
     {
      "nama": "Figure Trio-Try-iT Sesshomaru (Vol. 2)",
      "harga": 407000,
      "dp": 204000,
-     "stok": 2
+     "stok": 2,
+     "foto": "assets/foto/fig-023-1.webp"
     },
     {
      "nama": "Figure Trio-Try-iT InuYasha (Vol. 1)",
