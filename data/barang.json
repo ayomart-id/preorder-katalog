@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T11:45:00+07:00",
+ "diperbarui": "2026-12-11T11:55:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -7059,6 +7059,38 @@
   {
    "nama": "Digimon",
    "logo": "assets/ip/digimon.webp"
+  },
+  {
+   "nama": "My Dress-Up Darling",
+   "logo": "assets/ip/my-dress-up-darling.webp"
+  },
+  {
+   "nama": "JoJo's Bizarre Adventure",
+   "logo": "assets/ip/jojo.webp"
+  },
+  {
+   "nama": "Hunter x Hunter",
+   "logo": "assets/ip/hunter-x-hunter.webp"
+  },
+  {
+   "nama": "Attack on Titan",
+   "logo": "assets/ip/attack-on-titan.webp"
+  },
+  {
+   "nama": "Jujutsu Kaisen",
+   "logo": "assets/ip/jujutsu-kaisen.webp"
+  },
+  {
+   "nama": "That Time I Got Reincarnated as a Slime",
+   "logo": "assets/ip/tensura.webp"
+  },
+  {
+   "nama": "One Punch Man",
+   "logo": "assets/ip/one-punch-man.webp"
+  },
+  {
+   "nama": "The Quintessential Quintuplets",
+   "logo": "assets/ip/quintuplets.webp"
   }
  ]
 }
