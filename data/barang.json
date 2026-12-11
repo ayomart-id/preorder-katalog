@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T12:30:00+07:00",
+ "diperbarui": "2026-12-11T12:15:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6469,7 +6469,8 @@
    "terisi": 0,
    "foto": [
     "assets/foto/fig-061-v03.webp",
-    "assets/foto/fig-061-v04.webp",
+    "assets/foto/fig-061-h3.webp",
+    "assets/foto/fig-061-h2.webp",
     "assets/foto/fig-061-v05.webp"
    ],
    "catatan": "",
@@ -6487,7 +6488,7 @@
      "harga": 392000,
      "dp": 196000,
      "stok": 1,
-     "foto": "assets/foto/fig-061-v04.webp"
+     "foto": "assets/foto/fig-061-h2.webp"
     },
     {
      "nama": "Figure Toshiro Hitsugaya MAXIMATIC",
