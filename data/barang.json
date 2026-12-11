@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T11:30:00+07:00",
+ "diperbarui": "2026-12-11T11:45:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6284,7 +6284,8 @@
      "nama": "Figure Ryu Ishigori Luminasta",
      "harga": 307000,
      "dp": 154000,
-     "stok": 1
+     "stok": 1,
+     "foto": "assets/foto/fig-058-v05.webp"
     }
    ],
    "kuota": null,
@@ -6407,19 +6408,22 @@
      "nama": "Figure Kenpachi Zaraki MAXIMATIC",
      "harga": 357000,
      "dp": 179000,
-     "stok": 1
+     "stok": 1,
+     "foto": "assets/foto/fig-061-v03.webp"
     },
     {
      "nama": "Figure Toshiro Hitsugaya II MAXIMATIC",
      "harga": 392000,
      "dp": 196000,
-     "stok": 1
+     "stok": 1,
+     "foto": "assets/foto/fig-061-v04.webp"
     },
     {
      "nama": "Figure Toshiro Hitsugaya MAXIMATIC",
      "harga": 322000,
      "dp": 161000,
-     "stok": 1
+     "stok": 1,
+     "foto": "assets/foto/fig-061-v05.webp"
     }
    ],
    "kuota": null
@@ -6468,7 +6472,8 @@
      "nama": "Figure Sasuke Uchiha II EFFECTREME",
      "harga": 463000,
      "dp": 232000,
-     "stok": 29
+     "stok": 29,
+     "foto": "assets/foto/fig-062-v04.webp"
     },
     {
      "nama": "Figure Sasuke Uchiha Memorable Saga (14 cm)",
@@ -6485,10 +6490,11 @@
      "foto": "assets/foto/fig-062-v06.webp"
     },
     {
-     "nama": "Figure Sasuke Uchiha Taka VS Series",
+     "nama": "Figure Sasuke Uchiha IV VIBRATION STARS",
      "harga": 621000,
      "dp": 311000,
-     "stok": 4
+     "stok": 4,
+     "foto": "assets/foto/fig-062-v07.webp"
     },
     {
      "nama": "Figure Sasuke Uchiha II Cursed Seal Memorable Saga",
@@ -6781,7 +6787,8 @@
      "nama": "Figure Itsuki Nakano Nurse (Banpresto)",
      "harga": 382000,
      "dp": 191000,
-     "stok": 1
+     "stok": 1,
+     "foto": "assets/foto/fig-064-v10.webp"
     },
     {
      "nama": "Set Lengkap 5 Figure Nurse (Banpresto)",
