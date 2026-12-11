@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T10:45:00+07:00",
+ "diperbarui": "2026-12-11T11:20:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6375,8 +6375,8 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "Bleach",
-   "nama": "Figure SOLID AND SOULS Bleach (Banpresto)",
-   "deskripsi": "Prize figure resmi Bleach seri SOLID AND SOULS produksi Banpresto. Tinggi sekitar 17 cm. Tersedia 2 karakter: Kurosaki Ichigo dan Uryu Ishida. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "nama": "Figure Bleach (Banpresto)",
+   "deskripsi": "Prize figure resmi Bleach produksi Banpresto, seri SOLID AND SOULS (tinggi sekitar 17 cm) dan MAXIMATIC. Tersedia: Kurosaki Ichigo, Uryu Ishida, Kenpachi Zaraki, dan Toshiro Hitsugaya (2 versi). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
     "assets/foto/fig-061-1.webp",
@@ -6386,8 +6386,8 @@
    ],
    "catatan": "",
    "siapKirim": "",
-   "harga": 372000,
-   "dp": 186000,
+   "harga": 322000,
+   "dp": 161000,
    "varian": [
     {
      "nama": "Figure Kurosaki Ichigo SOLID AND SOULS",
@@ -6402,6 +6402,24 @@
      "dp": 186000,
      "stok": 91,
      "foto": "assets/foto/fig-061-v02.webp"
+    },
+    {
+     "nama": "Figure Kenpachi Zaraki MAXIMATIC",
+     "harga": 357000,
+     "dp": 179000,
+     "stok": 1
+    },
+    {
+     "nama": "Figure Toshiro Hitsugaya II MAXIMATIC",
+     "harga": 392000,
+     "dp": 196000,
+     "stok": 1
+    },
+    {
+     "nama": "Figure Toshiro Hitsugaya MAXIMATIC",
+     "harga": 322000,
+     "dp": 161000,
+     "stok": 1
     }
    ],
    "kuota": null
@@ -6411,21 +6429,63 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "Naruto",
-   "nama": "Figure Grandista Itachi Uchiha Anbu Naruto Shippuden (Banpresto)",
-   "deskripsi": "Prize figure resmi Itachi Uchiha versi Anbu dari Naruto Shippuden, seri Grandista produksi Banpresto, ukuran besar. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "nama": "Figure Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi Naruto Shippuden produksi Banpresto, dari seri Grandista, EFFECTREME, Memorable Saga, dan lainnya. Tersedia: Itachi Uchiha Anbu, Susanoo, Naruto Kurama Link Mode, Sasuke Uchiha (EFFECTREME dan Memorable Saga), serta Minato Namikaze. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
+    "assets/foto/fig-062-v06.webp",
     "assets/foto/fig-062-v01.webp",
-    "assets/foto/fig-062-1.webp",
-    "assets/foto/fig-062-2.webp",
-    "assets/foto/fig-062-3.webp"
+    "assets/foto/fig-062-v03.webp",
+    "assets/foto/fig-062-v02.webp"
    ],
    "catatan": "",
    "siapKirim": "",
-   "harga": 431000,
-   "dp": 216000,
-   "varian": [],
-   "kuota": 1
+   "harga": 406000,
+   "dp": 203000,
+   "varian": [
+    {
+     "nama": "Figure Itachi Uchiha Anbu Grandista",
+     "harga": 431000,
+     "dp": 216000,
+     "stok": 1,
+     "foto": "assets/foto/fig-062-v01.webp"
+    },
+    {
+     "nama": "Figure Susanoo",
+     "harga": 494000,
+     "dp": 247000,
+     "stok": 2,
+     "foto": "assets/foto/fig-062-v02.webp"
+    },
+    {
+     "nama": "Figure Naruto Kurama Link Mode",
+     "harga": 406000,
+     "dp": 203000,
+     "stok": 1,
+     "foto": "assets/foto/fig-062-v03.webp"
+    },
+    {
+     "nama": "Figure Sasuke Uchiha II EFFECTREME",
+     "harga": 463000,
+     "dp": 232000,
+     "stok": 29
+    },
+    {
+     "nama": "Figure Sasuke Uchiha Memorable Saga (14 cm)",
+     "harga": 537000,
+     "dp": 269000,
+     "stok": 23,
+     "foto": "assets/foto/fig-062-v05.webp"
+    },
+    {
+     "nama": "Figure Minato Namikaze Grandista",
+     "harga": 610000,
+     "dp": 305000,
+     "stok": 1,
+     "foto": "assets/foto/fig-062-v06.webp"
+    }
+   ],
+   "kuota": null
   },
   {
    "kode": "FIG-063",
@@ -6680,7 +6740,7 @@
    "kategori": "Figure",
    "ip": "One Piece",
    "nama": "Figure One Piece (Banpresto)",
-   "deskripsi": "Prize figure resmi One Piece produksi Banpresto dari seri Grandista, DXF, King of Artist, THE Shukko, dan lainnya. Tersedia berbagai karakter: Shanks, Uta, Boa Hancock, Whitebeard, Sabo, Portgas D. Ace, Jewelry Bonney, Blackbeard, dan Luffy Gear 5. Harga berbeda per karakter; stok sebagian besar hanya 1 pcs. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "deskripsi": "Prize figure resmi One Piece produksi Banpresto dari seri Grandista, DXF, King of Artist, THE Shukko, THE ORAMA SOUL, dan lainnya. Tersedia berbagai karakter: Shanks, Uta, Boa Hancock, Whitebeard, Sabo, Portgas D. Ace, Jewelry Bonney, Blackbeard, Luffy Gear 5, dan Roronoa Zoro. Harga berbeda per karakter; stok sebagian besar hanya 1 pcs. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "harga": 256000,
    "dp": 128000,
    "varian": [
@@ -6753,6 +6813,20 @@
      "dp": 221000,
      "stok": 2,
      "foto": "assets/foto/fig-065-v10.webp"
+    },
+    {
+     "nama": "Figure Shanks THE ORAMA SOUL",
+     "harga": 480000,
+     "dp": 240000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v11.webp"
+    },
+    {
+     "nama": "Figure Roronoa Zoro THE ORAMA SOUL",
+     "harga": 403000,
+     "dp": 202000,
+     "stok": 1,
+     "foto": "assets/foto/fig-065-v12.webp"
     }
    ],
    "kuota": null,
