@@ -598,7 +598,7 @@
         '<div class="ringkas" id="ringkas"></div>'+
         (b.deskripsi?'<div class="blok"><h4>Deskripsi produk</h4><p>'+esc(b.deskripsi)+'</p></div>':'')+
         (b.catatan?'<div class="catatan">'+esc(b.catatan)+'</div>':'')+
-        '<div class="blok alur"><h4>Cara ikut PO</h4><ol><li><b>Pilih varian, klik Ikut PO</b>, lalu isi form singkat.</li><li><b>Admin cek stok</b> dan mengirim tagihan DP lewat WhatsApp.</li><li><b>Bayar DP 50%</b>. Sisanya dibayar saat barang tiba.</li></ol><div class="aman"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>Belum perlu transfer sekarang</div></div>'+
+        '<div class="blok alur"><h4>Cara ikut PO</h4><ol><li><b>'+(varian.length?'Pilih varian':'Atur jumlah')+', klik Ikut PO</b>, lalu isi form singkat.</li><li><b>Admin cek stok</b> dan mengirim tagihan DP lewat WhatsApp.</li><li><b>Bayar DP 50%</b>. Sisanya dibayar saat barang tiba.</li></ol><div class="aman"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>Belum perlu transfer sekarang</div></div>'+
       '</div>'+
       '<div class="aksi">'+
         '<a class="btn kedua" id="dTanya" target="_blank" rel="noopener" href="#">Tanya</a>'+
