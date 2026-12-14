@@ -43,12 +43,12 @@
   /* Hero */
   .hero{padding:22px 0 4px}
   .hero-kartu{position:relative;overflow:hidden;background:#1550D8 url(assets/hero-bg.webp) center/cover no-repeat;color:#fff;border-radius:28px;padding:26px 20px 24px;min-height:200px}
-  .hero-kartu h1{margin:0 0 8px;font-weight:700;font-size:clamp(17px,4.7vw,40px);line-height:1.25;letter-spacing:-.3px}
+  .hero-kartu h1{margin:0 0 8px;font-weight:700;font-size:clamp(15px,4.4vw,40px);line-height:1.25;letter-spacing:-.3px}
   .hero-kartu p{margin:0 0 16px;color:#DCE6FF;font-size:clamp(10.5px,2.6vw,15px);line-height:1.5}
-  .hero-isi{position:relative;z-index:1;max-width:58%}
+  .hero-isi{position:relative;z-index:1;max-width:calc(58% - 4px)}
   .tombol-hero{display:inline-block;background:#fff;color:var(--biru);font-weight:500;font-size:clamp(12px,2.8vw,16px);padding:6px 16px;border-radius:12px;text-decoration:none}
-  .hero-gambar{position:absolute;right:2%;bottom:0;height:98%;width:auto;max-width:48%;object-fit:contain;object-position:right bottom;pointer-events:none}
-  @media (min-width:700px){.hero-kartu{padding:46px 44px;min-height:330px}.hero-isi{max-width:56%}}
+  .hero-gambar{position:absolute;right:2%;bottom:0;height:98%;width:auto;max-width:40%;object-fit:contain;object-position:right bottom;pointer-events:none}
+  @media (min-width:700px){.hero-kartu{padding:46px 44px;min-height:330px}.hero-isi{max-width:56%}.hero-gambar{max-width:46%}}
 
   /* Langkah */
   .langkah{display:grid;grid-template-columns:repeat(4,1fr);margin:18px 0 0;position:relative}
@@ -397,6 +397,15 @@
   function waLink(teks){return "https://wa.me/"+DATA.toko.wa+"?text="+encodeURIComponent(teks)}
   function tglIndo(iso){var b=["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];var p=iso.split("-");return +p[2]+" "+b[+p[1]-1]+" "+p[0]}
   var BULAN=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+  function lebarHero(){
+    var h=document.querySelector(".hero-isi h1"),p=document.querySelector(".hero-isi p"); if(!h||!p) return;
+    p.style.maxWidth="";
+    var r=document.createRange(); r.selectNodeContents(h);
+    var k=r.getClientRects(),a=Infinity,b=0;
+    for(var i=0;i<k.length;i++){a=Math.min(a,k[i].left);b=Math.max(b,k[i].right)}
+    if(b>a) p.style.maxWidth=Math.ceil(b-a)+"px";
+  }
+  lebarHero(); window.addEventListener("resize",lebarHero); if(document.fonts) document.fonts.ready.then(lebarHero);
   function hariIni(){return new Date(Date.now()+7*3600e3).toISOString().slice(0,10)}
   function hariKe(iso){return Math.round((Date.parse(iso)-Date.parse(hariIni()))/86400000)}
   function kloterAktif(){
