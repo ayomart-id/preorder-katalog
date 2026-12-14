@@ -336,11 +336,12 @@
         <li><strong>Jangan transfer apa pun sebelum admin mengonfirmasi stok lewat WhatsApp.</strong></li>
         <li>Harga barang menyesuaikan nilai tukar rupiah setiap minggu. Harga yang berlaku untukmu adalah harga saat admin mengonfirmasi stok pesananmu, dan tidak berubah lagi setelah itu.</li>
         <li>Setelah stok dikonfirmasi, DP dibayar maksimal 1×24 jam. Lewat dari itu, pesanan batal otomatis.</li>
+        <li>Mau langsung lunas? Boleh transfer total harga sekaligus saat menerima tagihan DP. Pesanan yang sudah lunas tidak perlu pelunasan lagi; saat barang tiba kamu hanya membayar ongkir dalam negeri.</li>
         <li>DP tidak dapat dikembalikan jika pesanan dibatalkan oleh customer.</li>
         <li>Pelunasan paling lambat 7 hari setelah barang tiba. Lewat dari itu, DP hangus dan barang dapat dijual ke orang lain.</li>
-        <li>Jika supplier membatalkan atau barang gagal didapat, DP dikembalikan penuh.</li>
+        <li>Jika supplier membatalkan atau barang gagal didapat, semua pembayaranmu (DP atau pelunasan) dikembalikan penuh.</li>
         <li>Pesanan ikut kloter pengiriman terdekat sesuai tanggal pesan. Estimasi tiba bisa mundur karena jadwal rilis atau pengiriman. Admin akan selalu mengabari.</li>
-        <li>Ongkir dalam negeri (gudang ke alamatmu) ditanggung customer dan diinfokan admin lewat WA saat pelunasan.</li>
+        <li>Ongkir dalam negeri (gudang ke alamatmu) ditanggung customer dan diinfokan admin lewat WA saat barang tiba.</li>
       </ul>
     </div>
   </section>
@@ -601,7 +602,7 @@
         '<div class="ringkas" id="ringkas"></div>'+
         (b.deskripsi?'<div class="blok"><h4>Deskripsi produk</h4><p>'+esc(b.deskripsi)+'</p></div>':'')+
         (b.catatan?'<div class="catatan">'+esc(b.catatan)+'</div>':'')+
-        '<div class="blok alur"><h4>Cara ikut PO</h4><ol><li><b>'+(varian.length?'Pilih varian':'Atur jumlah')+', klik Ikut PO</b>, lalu isi form singkat.</li><li><b>Admin cek stok</b> dan mengirim tagihan DP lewat WhatsApp.</li><li><b>Bayar DP 50%</b>. Sisanya dibayar saat barang tiba.</li></ol><div class="aman"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>Belum perlu transfer sekarang</div></div>'+
+        '<div class="blok alur"><h4>Cara ikut PO</h4><ol><li><b>'+(varian.length?'Pilih varian':'Atur jumlah')+', klik Ikut PO</b>, lalu isi form singkat.</li><li><b>Admin cek stok</b> dan mengirim tagihan DP lewat WhatsApp.</li><li><b>Bayar DP 50%</b> atau langsung lunas. Kalau DP, sisanya dibayar saat barang tiba.</li></ol><div class="aman"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>Belum perlu transfer sekarang</div></div>'+
       '</div>'+
       '<div class="aksi">'+
         '<a class="btn kedua" id="dTanya" target="_blank" rel="noopener" href="#">Tanya</a>'+
