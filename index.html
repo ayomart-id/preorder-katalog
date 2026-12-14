@@ -484,7 +484,8 @@
   function linkOrder(b,pilihan,jumlah){
     var t=DATA.toko;
     var u=t.formOrder+"?usp=pp_url&"+t.entryBarang+"="+encodeURIComponent(b.kode+" \u00b7 "+b.nama);
-    if(pilihan.length) u+="&"+t.entryVarian+"="+encodeURIComponent(teksPilihan(pilihan,true));
+    var tv=pilihan.length?teksPilihan(pilihan,true):teksPilihan([{sku:b.sku,nama:b.nama,jml:jumlah||1,harga:b.harga}],true);
+    u+="&"+t.entryVarian+"="+encodeURIComponent(tv);
     if(t.entryJumlah&&jumlah) u+="&"+t.entryJumlah+"="+jumlah;
     return u;
   }
