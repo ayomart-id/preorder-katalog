@@ -41,6 +41,8 @@
   .tombol-wa-kecil svg{width:16px;height:16px}
 
   /* Hero */
+  .hero-banner{display:block;border-radius:3.8%/8.6%;overflow:hidden;line-height:0;box-shadow:0 6px 16px rgba(0,30,110,.18)}
+  .hero-banner img{display:block;width:100%;height:auto}
   .hero{padding:22px 0 4px}
   .hero-kartu{position:relative;overflow:hidden;background:linear-gradient(100deg,#0636BF 0%,#1550D8 50%,#3A86EE 100%);color:#fff;border-radius:28px;padding:26px 20px 24px;min-height:200px}
   .hero-kartu h1{margin:0 0 8px;font-weight:700;font-size:clamp(17px,4.7vw,40px);line-height:1.25;letter-spacing:-.3px}
@@ -285,14 +287,10 @@
 
 <main class="wadah">
   <section class="hero">
-    <div class="hero-kartu">
-      <div class="hero-isi">
-        <h1>Figure, Merch, dan Kostum Cosplay Incaranmu kami yang Carikan</h1>
-        <p>Pilih barang, isi form, tunggu admin cek stok, DP, dan bayar setelah barangnya pasti ada</p>
-        <a class="tombol-hero" href="#katalog">Open Pre Order</a>
-      </div>
-      <img class="hero-gambar" src="assets/hero.webp" alt="" width="571" height="601">
-    </div>
+    <a class="hero-banner" href="#katalog">
+      <img src="assets/banner.webp" width="695" height="304" alt="Figure, Merch, dan Kostum Cosplay Incaranmu kami yang Carikan. Pilih barang, isi form, tunggu admin cek stok, DP, dan bayar setelah barangnya pasti ada. Open Pre Order">
+    </a>
+    <h1 class="sr">Figure, Merch, dan Kostum Cosplay Incaranmu kami yang Carikan</h1>
     <div class="langkah" aria-label="Cara ikut PO">
       <div class="lk"><div class="bulat">1</div><b>Pilih Barang</b><span>Klik ikut PO lalu isi form</span></div>
       <div class="lk"><div class="bulat">2</div><b>Proses cek</b><span>Akan dikirim tagihan DP via WhatsApp</span></div>
