@@ -111,6 +111,22 @@
   .kosong-ip{grid-column:1/-1;text-align:center;color:var(--sekunder);font-size:13px;padding:24px 0}
 
   /* Grid kartu */
+  .gulir{display:flex;align-items:center;gap:8px}
+  .gulir .ip-baris{flex:1;min-width:0}
+  .panah-gulir{display:flex;gap:6px;flex:none}
+  .panah-gulir button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--biru);background:#fff;color:var(--biru);font-size:22px;line-height:1;padding:0 0 3px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(20,20,40,.12)}
+  .panah-gulir button:disabled{opacity:.3;cursor:default}
+  @media (max-width:699px){.panah-gulir{gap:4px}.panah-gulir button{width:28px;height:28px;font-size:18px}.gulir{gap:6px}}
+  .baru{margin:4px 0 18px}
+  .baru[hidden]{display:none}
+  .baru-kepala{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
+  .baru-kepala h3{margin:0;font-size:18px;color:var(--judul)}
+  .baru-trek{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 10px;margin:0 -2px}
+  .baru-trek::-webkit-scrollbar{display:none}
+  .baru-trek .kartu{flex:none;width:calc((100% - 10px)/2);scroll-snap-align:start}
+  .baru-trek .kartu .label-baru{position:absolute;top:10px;left:10px;z-index:2;background:#FF3B6B;color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+  @media (min-width:700px){.baru-trek{gap:14px}.baru-trek .kartu{width:calc((100% - 28px)/3)}}
+  @media (min-width:980px){.baru-trek .kartu{width:calc((100% - 42px)/4)}}
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
   @media (min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}}
   @media (min-width:980px){.grid{grid-template-columns:repeat(4,1fr)}}
@@ -314,9 +330,15 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="cari" type="search" placeholder="Cari nama atau kode barang" autocomplete="off">
       </label>
-      <div class="ip-baris" role="group" aria-label="Filter seri / IP" id="ipBaris" hidden></div>
+      <div class="gulir" id="gulirIP"><div class="ip-baris" role="group" aria-label="Filter seri / IP" id="ipBaris" hidden></div>
+        <div class="panah-gulir" data-target="ipBaris"><button type="button" data-arah="-1" aria-label="Geser ke kiri">‹</button><button type="button" data-arah="1" aria-label="Geser ke kanan">›</button></div></div>
       <div class="chips" role="group" aria-label="Filter kategori" id="chips"></div>
       <div class="ip-aktif" id="ipAktif" hidden></div>
+    </div>
+    <div class="baru" id="baru" hidden>
+      <div class="baru-kepala"><h3>✨ Baru ditambahkan</h3>
+        <div class="panah-gulir" data-target="baruTrek"><button type="button" data-arah="-1" aria-label="Geser ke kiri">‹</button><button type="button" data-arah="1" aria-label="Geser ke kanan">›</button></div></div>
+      <div class="baru-trek" id="baruTrek"></div>
     </div>
     <div class="grid" id="grid"></div>
   </section>
@@ -523,10 +545,19 @@
       '<div class="kosong" style="grid-column:1/-1"><img src="assets/maskot-sapa.webp" alt=""><b>'+
       (tayang.length?"Barang tidak ditemukan":"Belum ada PO yang dibuka")+'</b>'+
       (tayang.length?"Coba kata kunci atau kategori lain.":"Pantau terus, atau tanya admin barang apa yang akan dibuka berikutnya.")+'</div>';
+    var polos=!q&&kategoriAktif==="Semua"&&ipAktif==="Semua";
+    var baruL=tayang.filter(function(b){return b.baru}).sort(function(a,b){return (b.baru>a.baru?1:b.baru<a.baru?-1:0)||(b.kode>a.kode?1:-1)}).slice(0,12);
+    $("baru").hidden=!polos||baruL.length<4;
+    if(polos)$("baruTrek").innerHTML=baruL.map(function(b){return kartu(b).replace('<div class="k-foto','<span class="label-baru">Baru</span><div class="k-foto')}).join("");
+    setTimeout(cekPanah,0);
     $("tiba").hidden=!tiba.length;
     $("gridTiba").innerHTML=tiba.map(kartu).join("");
   }
 
+  function cekPanah(){
+    [].forEach.call(document.querySelectorAll(".panah-gulir"),function(p){var t=$(p.dataset.target);if(!t)return;var b=p.querySelectorAll("button"),maks=t.scrollWidth-t.clientWidth;
+      p.style.display=maks>4?"":"none";b[0].disabled=t.scrollLeft<=2;b[1].disabled=t.scrollLeft>=maks-2});
+  }
   function daftarIP(){
     var tayang=DATA.barang.filter(function(b){return b.status==="Tayang"||b.status==="PO ditutup"||b.status==="Barang tiba"});
     var hit={}, foto={};
@@ -700,7 +731,10 @@
     $("chips").addEventListener("click",function(e){var t=e.target.closest(".chip");if(!t)return;kategoriAktif=t.dataset.k;chips();render()});
     $("cari").addEventListener("input",function(e){kataCari=e.target.value;render()});
     $("grid").addEventListener("click",function(e){if(e.target.id==="tombolLagi"){e.stopPropagation();render(true)}},true);
-    document.addEventListener("click",function(e){var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});
+    document.addEventListener("click",function(e){var g=e.target.closest(".panah-gulir button");if(g){var t=$(g.closest(".panah-gulir").dataset.target);t.scrollBy({left:(+g.dataset.arah)*t.clientWidth*0.85,behavior:"smooth"});return}var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});
+    ["ipBaris","baruTrek"].forEach(function(id){$(id).addEventListener("scroll",cekPanah,{passive:true})});
+    window.addEventListener("resize",cekPanah);
+    window.addEventListener("load",cekPanah);setTimeout(cekPanah,1500);
     $("lapis").addEventListener("click",function(e){if(e.target===$("lapis"))tutupDetail()});
     document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!tutupPanelIP())tutupDetail()});
     window.addEventListener("popstate",function(){var h=location.hash.slice(1);if(h)bukaDetail(h);else tutupDetail(true)});
