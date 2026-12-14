@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T12:15:00+07:00",
+ "diperbarui": "2026-12-14T11:30:00+07:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -5437,6 +5437,52 @@
    "siapKirim": ""
   },
   {
+   "kode": "FIG-077",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure VIBRATION STARS Naruto 72 Volumes Vol.71 (Banpresto)",
+   "deskripsi": "Prize figure resmi Naruto seri VIBRATION STARS edisi peringatan 72 volume manga (sampul Vol.71), produksi Banpresto, tinggi sekitar 14 cm. Tersedia: Sasuke Uchiha, Sakura Haruno, dan Naruto Uzumaki. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 295000,
+   "dp": 148000,
+   "varian": [
+    {
+     "nama": "Figure Sasuke Uchiha VIBRATION STARS Vol.71",
+     "harga": 361000,
+     "dp": 181000,
+     "stok": 4,
+     "foto": "assets/foto/fig-077-2.webp",
+     "habis": false
+    },
+    {
+     "nama": "Figure Sakura Haruno VIBRATION STARS Vol.71",
+     "harga": 295000,
+     "dp": 148000,
+     "stok": 5,
+     "foto": "assets/foto/fig-077-3.webp",
+     "habis": false
+    },
+    {
+     "nama": "Figure Naruto Uzumaki VIBRATION STARS Vol.71",
+     "harga": 361000,
+     "dp": 181000,
+     "stok": 1,
+     "foto": "assets/foto/fig-077-4.webp",
+     "habis": false
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-077-5.webp",
+    "assets/foto/fig-077-2.webp",
+    "assets/foto/fig-077-3.webp",
+    "assets/foto/fig-077-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
    "kode": "FIG-049",
    "status": "Tayang",
    "kategori": "Figure",
@@ -6171,6 +6217,52 @@
    "siapKirim": ""
   },
   {
+   "kode": "FIG-076",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Hunter x Hunter",
+   "nama": "Figure Hunter x Hunter ARCHIVES & Memorable Saga (Banpresto)",
+   "deskripsi": "Prize figure resmi Hunter x Hunter produksi Banpresto: Killua Zoldyck Godspeed dan Chrollo Lucilfer dari seri ARCHIVES, serta Hisoka dari seri Memorable Saga. Harga berbeda per figure; stok tiap figure 1 pcs. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih figure di daftar varian.",
+   "harga": 344000,
+   "dp": 172000,
+   "varian": [
+    {
+     "nama": "Figure Killua Zoldyck Godspeed ARCHIVES",
+     "harga": 344000,
+     "dp": 172000,
+     "stok": 1,
+     "foto": "assets/foto/fig-076-v01.webp",
+     "habis": false
+    },
+    {
+     "nama": "Figure Chrollo Lucilfer ARCHIVES",
+     "harga": 642000,
+     "dp": 321000,
+     "stok": 1,
+     "foto": "assets/foto/fig-076-v02.webp",
+     "habis": false
+    },
+    {
+     "nama": "Figure Hisoka Memorable Saga",
+     "harga": 572000,
+     "dp": 286000,
+     "stok": 1,
+     "foto": "assets/foto/fig-076-v03.webp",
+     "habis": false
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-076-5.webp",
+    "assets/foto/fig-076-2.webp",
+    "assets/foto/fig-076-3.webp",
+    "assets/foto/fig-076-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": ""
+  },
+  {
    "kode": "FIG-056",
    "status": "Tayang",
    "kategori": "Figure",
@@ -6290,13 +6382,14 @@
    "kategori": "Figure",
    "ip": "Jujutsu Kaisen",
    "nama": "Figure FIGURIZMα Jujutsu Kaisen (SEGA)",
-   "deskripsi": "Prize figure resmi Jujutsu Kaisen seri FIGURIZMα produksi SEGA, lengkap dengan dasar diorama. Tersedia: Ryomen Sukuna, Satoru Gojo Unlimited Void, Yuta Okkotsu, dan Megumi Fushiguro Culling Game. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "deskripsi": "Prize figure resmi Jujutsu Kaisen seri FIGURIZMα produksi SEGA, lengkap dengan dasar diorama. Tersedia: Ryomen Sukuna, Satoru Gojo Unlimited Void, Yuta Okkotsu, Megumi Fushiguro Culling Game, dan Mahoraga. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
     "assets/foto/fig-058-4.webp",
     "assets/foto/fig-058-2.webp",
     "assets/foto/fig-058-3.webp",
-    "assets/foto/fig-058-5.webp"
+    "assets/foto/fig-058-5.webp",
+    "assets/foto/fig-058-m2.webp"
    ],
    "catatan": "",
    "siapKirim": "",
@@ -6328,6 +6421,14 @@
      "dp": 184000,
      "stok": 1,
      "foto": "assets/foto/fig-058-5.webp"
+    },
+    {
+     "nama": "Figure Mahoraga FIGURIZMα",
+     "harga": 792000,
+     "dp": 396000,
+     "stok": 1,
+     "foto": "assets/foto/fig-058-m5.webp",
+     "habis": false
     }
    ],
    "harga": 368000,
@@ -6339,17 +6440,47 @@
    "status": "Tayang",
    "kategori": "Figure",
    "ip": "Jujutsu Kaisen",
-   "nama": "Figure Ryu Ishigori Luminasta Jujutsu Kaisen (SEGA)",
-   "deskripsi": "Prize figure resmi Ryu Ishigori seri Luminasta dari Jujutsu Kaisen, produksi SEGA. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "nama": "Figure Luminasta Jujutsu Kaisen (SEGA)",
+   "deskripsi": "Prize figure resmi Jujutsu Kaisen seri Luminasta produksi SEGA. Tersedia: Ryu Ishigori, serta Satoru Gojo dan Suguru Geto versi Hidden Inventory (tinggi sekitar 19–20 cm). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
+    "assets/foto/fig-073-2.webp",
+    "assets/foto/fig-073-5.webp",
+    "assets/foto/fig-073-v01.webp",
+    "assets/foto/fig-073-v02.webp",
     "assets/foto/fig-058-v05.webp"
    ],
    "catatan": "",
    "siapKirim": "",
    "harga": 307000,
    "dp": 154000,
-   "kuota": 1
+   "kuota": null,
+   "varian": [
+    {
+     "nama": "Figure Ryu Ishigori Luminasta",
+     "harga": 307000,
+     "dp": 154000,
+     "stok": 1,
+     "foto": "assets/foto/fig-058-v05.webp",
+     "habis": false
+    },
+    {
+     "nama": "Figure Satoru Gojo Luminasta (Hidden Inventory)",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 3,
+     "foto": "assets/foto/fig-073-v01.webp",
+     "habis": false
+    },
+    {
+     "nama": "Figure Suguru Geto Luminasta (Hidden Inventory)",
+     "harga": 500000,
+     "dp": 250000,
+     "stok": 1,
+     "foto": "assets/foto/fig-073-v02.webp",
+     "habis": false
+    }
+   ]
   },
   {
    "kode": "FIG-059",
@@ -6465,10 +6596,11 @@
    "kategori": "Figure",
    "ip": "Bleach",
    "nama": "Figure MAXIMATIC Bleach (Banpresto)",
-   "deskripsi": "Prize figure resmi Bleach seri MAXIMATIC produksi Banpresto: Kenpachi Zaraki dan Toshiro Hitsugaya (2 versi). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "deskripsi": "Prize figure resmi Bleach seri MAXIMATIC produksi Banpresto: Kenpachi Zaraki, Toshiro Hitsugaya (2 versi), dan Kisuke Urahara. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
     "assets/foto/fig-061-v03.webp",
+    "assets/foto/fig-072-u2.webp",
     "assets/foto/fig-061-h3.webp",
     "assets/foto/fig-061-h2.webp",
     "assets/foto/fig-061-v05.webp"
@@ -6496,10 +6628,18 @@
      "dp": 161000,
      "stok": 1,
      "foto": "assets/foto/fig-061-v05.webp"
+    },
+    {
+     "nama": "Figure Kisuke Urahara MAXIMATIC",
+     "harga": 287000,
+     "dp": 144000,
+     "stok": 2,
+     "foto": "assets/foto/fig-072-u5.webp",
+     "habis": false
     }
    ],
-   "harga": 322000,
-   "dp": 161000,
+   "harga": 287000,
+   "dp": 144000,
    "kuota": null
   },
   {
@@ -6508,14 +6648,15 @@
    "kategori": "Figure",
    "ip": "Naruto",
    "nama": "Figure Grandista Naruto Shippuden (Banpresto)",
-   "deskripsi": "Prize figure resmi Naruto Shippuden seri Grandista produksi Banpresto, ukuran besar (sekitar 25 cm). Tersedia: Itachi Uchiha Anbu, Minato Namikaze, Kakashi Hatake Anbu II, dan Naruto Uzumaki II Special Edition. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "deskripsi": "Prize figure resmi Naruto Shippuden seri Grandista produksi Banpresto, ukuran besar (sekitar 25 cm). Tersedia: Itachi Uchiha (versi Anbu dan Akatsuki), Minato Namikaze, Kakashi Hatake Anbu II, dan Naruto Uzumaki II Special Edition. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
    "terisi": 0,
    "foto": [
     "assets/foto/fig-062-v06.webp",
     "assets/foto/fig-062-v01.webp",
     "assets/foto/fig-062-v09.webp",
     "assets/foto/fig-044-1.webp",
-    "assets/foto/fig-044-2.webp"
+    "assets/foto/fig-044-2.webp",
+    "assets/foto/fig-062-a2.webp"
    ],
    "catatan": "",
    "siapKirim": "",
@@ -6547,6 +6688,14 @@
      "dp": 342000,
      "stok": 74,
      "foto": "assets/foto/fig-044-1.webp"
+    },
+    {
+     "nama": "Figure Itachi Uchiha Akatsuki Grandista",
+     "harga": 582000,
+     "dp": 291000,
+     "stok": 2,
+     "foto": "assets/foto/fig-062-a5.webp",
+     "habis": false
     }
    ],
    "harga": 406000,
