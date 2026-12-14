@@ -111,17 +111,16 @@
   .kosong-ip{grid-column:1/-1;text-align:center;color:var(--sekunder);font-size:13px;padding:24px 0}
 
   /* Grid kartu */
-  .gulir{display:flex;align-items:center;gap:8px}
-  .gulir .ip-baris{flex:1;min-width:0}
-  .panah-gulir{display:flex;gap:6px;flex:none}
-  .panah-gulir button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--biru);background:#fff;color:var(--biru);font-size:22px;line-height:1;padding:0 0 3px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(20,20,40,.12)}
-  .panah-gulir button:disabled{opacity:.3;cursor:default}
-  @media (max-width:699px){.panah-gulir{gap:4px}.panah-gulir button{width:28px;height:28px;font-size:18px}.gulir{gap:6px}}
+  .gulir{position:relative}
+  .geser.gl{width:32px;height:32px}
+  .geser.gl.kiri{left:4px}.geser.gl.kanan{right:4px}
+  .gulir .baru-trek+.geser.gl,.gulir .baru-trek~.geser.gl{top:42%}
   .baru{margin:4px 0 18px}
   .baru[hidden]{display:none}
-  .baru-kepala{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
+  .baru-kepala{margin:0 0 10px}
   .baru-kepala h3{margin:0;font-size:18px;color:var(--judul)}
-  .baru-trek{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 10px;margin:0 -2px}
+  .baru-trek{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 6px;margin:0 -2px}
+  #titikBaru{padding-top:4px}
   .baru-trek::-webkit-scrollbar{display:none}
   .baru-trek .kartu{flex:none;width:calc((100% - 10px)/2);scroll-snap-align:start}
   .baru-trek .kartu .label-baru{position:absolute;top:10px;left:10px;z-index:2;background:#FF3B6B;color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
@@ -330,15 +329,14 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="cari" type="search" placeholder="Cari nama atau kode barang" autocomplete="off">
       </label>
-      <div class="gulir" id="gulirIP"><div class="ip-baris" role="group" aria-label="Filter seri / IP" id="ipBaris" hidden></div>
-        <div class="panah-gulir" data-target="ipBaris"><button type="button" data-arah="-1" aria-label="Geser ke kiri">‹</button><button type="button" data-arah="1" aria-label="Geser ke kanan">›</button></div></div>
+      <div class="gulir" id="gulirIP"><div class="ip-baris" role="group" aria-label="Filter seri / IP" id="ipBaris" hidden></div><button type="button" class="geser kiri gl" data-target="ipBaris" data-arah="-1" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="geser kanan gl" data-target="ipBaris" data-arah="1" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
       <div class="chips" role="group" aria-label="Filter kategori" id="chips"></div>
       <div class="ip-aktif" id="ipAktif" hidden></div>
     </div>
     <div class="baru" id="baru" hidden>
-      <div class="baru-kepala"><h3>✨ Baru ditambahkan</h3>
-        <div class="panah-gulir" data-target="baruTrek"><button type="button" data-arah="-1" aria-label="Geser ke kiri">‹</button><button type="button" data-arah="1" aria-label="Geser ke kanan">›</button></div></div>
-      <div class="baru-trek" id="baruTrek"></div>
+      <div class="baru-kepala"><h3>✨ Baru ditambahkan</h3></div>
+      <div class="gulir"><div class="baru-trek" id="baruTrek"></div><button type="button" class="geser kiri gl" data-target="baruTrek" data-arah="-1" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="geser kanan gl" data-target="baruTrek" data-arah="1" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
+      <div class="titik" id="titikBaru"></div>
     </div>
     <div class="grid" id="grid"></div>
   </section>
@@ -555,8 +553,10 @@
   }
 
   function cekPanah(){
-    [].forEach.call(document.querySelectorAll(".panah-gulir"),function(p){var t=$(p.dataset.target);if(!t)return;var b=p.querySelectorAll("button"),maks=t.scrollWidth-t.clientWidth;
-      p.style.display=maks>4?"":"none";b[0].disabled=t.scrollLeft<=2;b[1].disabled=t.scrollLeft>=maks-2});
+    ["ipBaris","baruTrek"].forEach(function(id){var t=$(id);if(!t)return;var maks=t.scrollWidth-t.clientWidth,b=document.querySelectorAll('.geser.gl[data-target="'+id+'"]');
+      if(b.length){b[0].disabled=maks<=4||t.scrollLeft<=2;b[1].disabled=maks<=4||t.scrollLeft>=maks-2}});
+    var t=$("baruTrek"),d=$("titikBaru");if(t&&d){var n=t.children.length,per=Math.max(1,Math.round(t.clientWidth/((t.children[0]||{}).offsetWidth||1))),hal=Math.max(1,Math.ceil(n/per)),ak=Math.min(hal-1,Math.round(t.scrollLeft/Math.max(1,t.clientWidth)));
+      if(t.scrollLeft>=t.scrollWidth-t.clientWidth-2)ak=hal-1;d.innerHTML=hal>1?Array.apply(null,Array(hal)).map(function(_,i){return '<i class="'+(i===ak?"aktif":"")+'"></i>'}).join(""):""}
   }
   function daftarIP(){
     var tayang=DATA.barang.filter(function(b){return b.status==="Tayang"||b.status==="PO ditutup"||b.status==="Barang tiba"});
@@ -731,7 +731,7 @@
     $("chips").addEventListener("click",function(e){var t=e.target.closest(".chip");if(!t)return;kategoriAktif=t.dataset.k;chips();render()});
     $("cari").addEventListener("input",function(e){kataCari=e.target.value;render()});
     $("grid").addEventListener("click",function(e){if(e.target.id==="tombolLagi"){e.stopPropagation();render(true)}},true);
-    document.addEventListener("click",function(e){var g=e.target.closest(".panah-gulir button");if(g){var t=$(g.closest(".panah-gulir").dataset.target);t.scrollBy({left:(+g.dataset.arah)*t.clientWidth*0.85,behavior:"smooth"});return}var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});
+    document.addEventListener("click",function(e){var g=e.target.closest(".geser.gl");if(g){var t=$(g.dataset.target);t.scrollBy({left:(+g.dataset.arah)*t.clientWidth*0.85,behavior:"smooth"});return}var c=e.target.closest(".kartu");if(c)bukaDetail(c.dataset.kode)});
     ["ipBaris","baruTrek"].forEach(function(id){$(id).addEventListener("scroll",cekPanah,{passive:true})});
     window.addEventListener("resize",cekPanah);
     window.addEventListener("load",cekPanah);setTimeout(cekPanah,1500);
