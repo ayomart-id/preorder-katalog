@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T18:10",
+ "diperbarui": "2026-12-14T18:35",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -8429,6 +8429,48 @@
    "siapKirim": "",
    "sku": "FIG08300",
    "baru": "2026-12-14T18:10"
+  },
+  {
+   "kode": "FIG-084",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Date A Live",
+   "nama": "Figure Artist MasterPiece Date A Live IV (TAITO)",
+   "deskripsi": "Prize figure resmi Date A Live IV seri Artist MasterPiece (AMP) produksi TAITO, tinggi sekitar 21 cm (produksi ulang). Tersedia: Kurumi Tokisaki versi Zafkiel dan Tohka Yatogami versi Sandalphon. Harga berbeda per figure; stok tiap figure 1 pcs. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 598000,
+   "dp": 299000,
+   "varian": [
+    {
+     "nama": "Figure Kurumi Tokisaki Zafkiel AMP",
+     "harga": 652000,
+     "dp": 326000,
+     "stok": 1,
+     "foto": "assets/foto/fig-084-v01.webp",
+     "habis": false,
+     "sku": "FIG08401"
+    },
+    {
+     "nama": "Figure Tohka Yatogami Sandalphon AMP",
+     "harga": 598000,
+     "dp": 299000,
+     "stok": 1,
+     "foto": "assets/foto/fig-084-v02.webp",
+     "habis": false,
+     "sku": "FIG08402"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-084-a2.webp",
+    "assets/foto/fig-084-v02.webp",
+    "assets/foto/fig-084-a3.webp",
+    "assets/foto/fig-084-b2.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG08400",
+   "baru": "2026-12-14T18:35"
   }
  ],
  "kloter": [
@@ -8649,6 +8691,11 @@
   },
   {
    "nama": "Overlord",
+   "logo": "",
+   "jenis": "Anime"
+  },
+  {
+   "nama": "Date A Live",
    "logo": "",
    "jenis": "Anime"
   }
