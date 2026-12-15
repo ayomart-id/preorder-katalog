@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T18:35",
+ "diperbarui": "2026-12-15T17:50",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -6166,9 +6166,9 @@
    "kategori": "Figure",
    "ip": "Naruto",
    "nama": "Figure Vibration Stars Naruto Shippuden (Banpresto)",
-   "deskripsi": "Prize figure resmi seri Vibration Stars dari Naruto, produksi Banpresto. Tersedia dua karakter: Uzumaki Naruto dan Uchiha Sasuke. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
-   "harga": 271000,
-   "dp": 136000,
+   "deskripsi": "Prize figure resmi seri Vibration Stars dari Naruto, produksi Banpresto. Tersedia: Uzumaki Naruto dan Uchiha Sasuke (Naruto Shippuden), serta Naruto Uzumaki III dari Boruto. Harga berbeda per figure. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 260000,
+   "dp": 130000,
    "varian": [
     {
      "nama": "Figure Uzumaki Naruto",
@@ -6185,6 +6185,15 @@
      "foto": "assets/foto/fig-048-v2.webp",
      "stok": 119,
      "sku": "FIG04802"
+    },
+    {
+     "nama": "Figure Naruto Uzumaki VIBRATION STARS III (Boruto)",
+     "harga": 260000,
+     "dp": 130000,
+     "stok": 1,
+     "foto": "assets/foto/fig-048-v03.webp",
+     "habis": false,
+     "sku": "FIG04803"
     }
    ],
    "kuota": null,
@@ -6193,12 +6202,14 @@
     "assets/foto/fig-048-1.webp",
     "assets/foto/fig-048-2.webp",
     "assets/foto/fig-048-3.webp",
-    "assets/foto/fig-048-4.webp"
+    "assets/foto/fig-048-4.webp",
+    "assets/foto/fig-048-v03.webp",
+    "assets/foto/fig-048-c3.webp"
    ],
    "catatan": "",
    "siapKirim": "",
    "sku": "FIG04800",
-   "baru": "2026-12-10T12:23"
+   "baru": "2026-12-15T17:50"
   },
   {
    "kode": "FIG-077",
@@ -8471,6 +8482,52 @@
    "siapKirim": "",
    "sku": "FIG08400",
    "baru": "2026-12-14T18:35"
+  },
+  {
+   "kode": "FIG-085",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Gamakichi SOFT VINYL Naruto (Banpresto)",
+   "deskripsi": "Prize figure resmi Gamakichi, katak panggilan dari Naruto, seri SOFT VINYL produksi Banpresto dengan bahan vinyl lembut. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 332000,
+   "dp": 166000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-085-2.webp",
+    "assets/foto/fig-085-3.webp",
+    "assets/foto/fig-085-5.webp",
+    "assets/foto/fig-085-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG08500",
+   "baru": "2026-12-15T17:50"
+  },
+  {
+   "kode": "FIG-086",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Genshin Impact",
+   "nama": "Figure Citlali Genshin Impact (Myethos)",
+   "deskripsi": "Figure skala resmi Citlali dari Genshin Impact produksi Myethos, pose duduk dengan alas bundar bermotif. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok terbatas.",
+   "harga": 1661000,
+   "dp": 831000,
+   "varian": [],
+   "kuota": 6,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-086-5.webp",
+    "assets/foto/fig-086-2.webp",
+    "assets/foto/fig-086-3.webp",
+    "assets/foto/fig-086-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG08600",
+   "baru": "2026-12-15T17:50"
   }
  ],
  "kloter": [
