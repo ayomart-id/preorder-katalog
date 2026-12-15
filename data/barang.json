@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T17:50",
+ "diperbarui": "2026-12-15T18:30",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -8528,6 +8528,309 @@
    "siapKirim": "",
    "sku": "FIG08600",
    "baru": "2026-12-15T17:50"
+  },
+  {
+   "kode": "MER-022",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Honkai: Star Rail",
+   "nama": "Koleksi Merchandise Cyrene Honkai: Star Rail",
+   "deskripsi": "Kumpulan merchandise resmi Cyrene dari Honkai: Star Rail: badge kaleng, kartu koleksi, kartu film, gantungan akrilik, standee quicksand, shikishi akrilik, gantungan plush, dan lainnya dari berbagai seri (Wonderful Holiday, Memories With You, Light Cone, Star Sea Celebration, Pom-Pom Exhibition Hall, dan lainnya). Produk resmi berlisensi HoYoverse, baru dan bersegel. Harga berbeda per item; pilih item di daftar varian.",
+   "harga": 59000,
+   "dp": 30000,
+   "varian": [
+    {
+     "nama": "Kartu Koleksi Cyrene (Wonderful Holiday)",
+     "harga": 75000,
+     "dp": 38000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v01.webp",
+     "habis": false,
+     "sku": "MER02201"
+    },
+    {
+     "nama": "Lukisan Akrilik Dekorasi Cyrene (Wonderful Holiday)",
+     "harga": 240000,
+     "dp": 120000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v02.webp",
+     "habis": false,
+     "sku": "MER02202"
+    },
+    {
+     "nama": "Gantungan Plush Cyrene (Wonderful Holiday)",
+     "harga": 332000,
+     "dp": 166000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v03.webp",
+     "habis": false,
+     "sku": "MER02203"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Cosmic Candy House, 58 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 4,
+     "foto": "assets/foto/mer-022-v04.webp",
+     "habis": false,
+     "sku": "MER02204"
+    },
+    {
+     "nama": "Set Badge Kaleng Cyrene (Jimi's Reception Room)",
+     "harga": 117000,
+     "dp": 59000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v05.webp",
+     "habis": false,
+     "sku": "MER02205"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Star Sea Celebration, 75 mm)",
+     "harga": 71000,
+     "dp": 36000,
+     "stok": 12,
+     "foto": "assets/foto/mer-022-v06.webp",
+     "habis": false,
+     "sku": "MER02206"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Amphoreus Heroes Chronicle)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v07.webp",
+     "habis": false,
+     "sku": "MER02207"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Nameless Medal)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 4,
+     "foto": "assets/foto/mer-022-v08.webp",
+     "habis": false,
+     "sku": "MER02208"
+    },
+    {
+     "nama": "Badge Cyrene Ripples of the Past (Nameless Medal, 58 mm) – Langka",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v09.webp",
+     "habis": false,
+     "sku": "MER02209"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Character Art, 75 mm)",
+     "harga": 71000,
+     "dp": 36000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v10.webp",
+     "habis": false,
+     "sku": "MER02210"
+    },
+    {
+     "nama": "Badge Kaleng Persegi Cyrene (Pom-Pom Exhibition Hall)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v11.webp",
+     "habis": false,
+     "sku": "MER02211"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Light Cone: Love Is Eternal)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 14,
+     "foto": "assets/foto/mer-022-v12.webp",
+     "habis": false,
+     "sku": "MER02212"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Light Cone: The Next Page of the Story)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 6,
+     "foto": "assets/foto/mer-022-v13.webp",
+     "habis": false,
+     "sku": "MER02213"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Invitation of the Stars, 58 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 7,
+     "foto": "assets/foto/mer-022-v14.webp",
+     "habis": false,
+     "sku": "MER02214"
+    },
+    {
+     "nama": "Badge Kaleng Cyrene (Interstellar Travel, 58 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v15.webp",
+     "habis": false,
+     "sku": "MER02215"
+    },
+    {
+     "nama": "Badge Cyrene Tipe A (Memories With You)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v16.webp",
+     "habis": false,
+     "sku": "MER02216"
+    },
+    {
+     "nama": "Badge Cyrene Tipe B (Memories With You)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v17.webp",
+     "habis": false,
+     "sku": "MER02217"
+    },
+    {
+     "nama": "Kartu Film Cyrene Tipe A (Memories With You)",
+     "harga": 75000,
+     "dp": 38000,
+     "stok": 1,
+     "foto": "assets/foto/mer-022-v18.webp",
+     "habis": false,
+     "sku": "MER02218"
+    },
+    {
+     "nama": "Gantungan Akrilik Cyrene (Light Cone: Love Is Eternal)",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v19.webp",
+     "habis": false,
+     "sku": "MER02219"
+    },
+    {
+     "nama": "Gantungan Akrilik Cyrene (Light Cone: The Next Page of the Story)",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v20.webp",
+     "habis": false,
+     "sku": "MER02220"
+    },
+    {
+     "nama": "Gantungan Akrilik Cyrene (Character Art: Path of Remembrance)",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v21.webp",
+     "habis": false,
+     "sku": "MER02221"
+    },
+    {
+     "nama": "Gantungan Akrilik Quicksand Cyrene (Invitation of the Stars)",
+     "harga": 153000,
+     "dp": 77000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v22.webp",
+     "habis": false,
+     "sku": "MER02222"
+    },
+    {
+     "nama": "Pajangan Akrilik Tebal Cyrene (Cosmic Candy House)",
+     "harga": 188000,
+     "dp": 94000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v23.webp",
+     "habis": false,
+     "sku": "MER02223"
+    },
+    {
+     "nama": "Gantungan & Pajangan Akrilik Cyrene (Interstellar Travel)",
+     "harga": 135000,
+     "dp": 68000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v24.webp",
+     "habis": false,
+     "sku": "MER02224"
+    },
+    {
+     "nama": "Standee Akrilik Quicksand Cyrene (Light Cone: Love Is Eternal)",
+     "harga": 268000,
+     "dp": 134000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v25.webp",
+     "habis": false,
+     "sku": "MER02225"
+    },
+    {
+     "nama": "Standee Akrilik Cyrene Tipe A (Memories With You)",
+     "harga": 188000,
+     "dp": 94000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v26.webp",
+     "habis": false,
+     "sku": "MER02226"
+    },
+    {
+     "nama": "Standee Akrilik Cyrene Tipe B (Memories With You)",
+     "harga": 188000,
+     "dp": 94000,
+     "stok": 1,
+     "foto": "assets/foto/mer-022-v27.webp",
+     "habis": false,
+     "sku": "MER02227"
+    },
+    {
+     "nama": "Standee Akrilik Quicksand Cyrene (Light Cone: The Next Page of the Story)",
+     "harga": 268000,
+     "dp": 134000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v28.webp",
+     "habis": false,
+     "sku": "MER02228"
+    },
+    {
+     "nama": "Kartu Koleksi Lenticular Cyrene Flower of Memories (Memories With You)",
+     "harga": 68000,
+     "dp": 34000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v29.webp",
+     "habis": false,
+     "sku": "MER02229"
+    },
+    {
+     "nama": "Shikishi Akrilik Cyrene (Light Cone: Love Is Eternal)",
+     "harga": 196000,
+     "dp": 98000,
+     "stok": 2,
+     "foto": "assets/foto/mer-022-v30.webp",
+     "habis": false,
+     "sku": "MER02230"
+    },
+    {
+     "nama": "Shikishi Akrilik Cyrene (Light Cone: The Next Page of the Story)",
+     "harga": 196000,
+     "dp": 98000,
+     "stok": 3,
+     "foto": "assets/foto/mer-022-v31.webp",
+     "habis": false,
+     "sku": "MER02231"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-022-1.webp",
+    "assets/foto/mer-022-2.webp",
+    "assets/foto/mer-022-4.webp",
+    "assets/foto/mer-022-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02200",
+   "baru": "2026-12-15T18:30"
   }
  ],
  "kloter": [
