@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T18:30",
+ "diperbarui": "2026-12-15T18:40",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -8831,6 +8831,48 @@
    "siapKirim": "",
    "sku": "MER02200",
    "baru": "2026-12-15T18:30"
+  },
+  {
+   "kode": "FIG-087",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Frieren",
+   "nama": "Figure Luminasta Frieren & Fern Halloween (SEGA)",
+   "deskripsi": "Prize figure resmi Frieren: Beyond Journey's End seri Luminasta produksi SEGA, versi kostum Halloween, tinggi sekitar 22 cm. Tersedia: Frieren dan Fern. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Pilih karakter di daftar varian.",
+   "harga": 498000,
+   "dp": 249000,
+   "varian": [
+    {
+     "nama": "Figure Frieren Luminasta Halloween",
+     "harga": 498000,
+     "dp": 249000,
+     "stok": 38,
+     "foto": "assets/foto/fig-087-v01.webp",
+     "habis": false,
+     "sku": "FIG08701"
+    },
+    {
+     "nama": "Figure Fern Luminasta Halloween",
+     "harga": 498000,
+     "dp": 249000,
+     "stok": 3,
+     "foto": "assets/foto/fig-087-v02.webp",
+     "habis": false,
+     "sku": "FIG08702"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-087-2.webp",
+    "assets/foto/fig-087-3.webp",
+    "assets/foto/fig-087-v01.webp",
+    "assets/foto/fig-087-v02.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG08700",
+   "baru": "2026-12-15T18:40"
   }
  ],
  "kloter": [
