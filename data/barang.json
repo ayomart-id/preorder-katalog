@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T12:45",
+ "diperbarui": "2026-12-16T12:50",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -9233,6 +9233,111 @@
    "siapKirim": "",
    "sku": "FIG08900",
    "baru": "2026-12-16T12:45"
+  },
+  {
+   "kode": "MER-024",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Honkai: Star Rail",
+   "nama": "Koleksi Merchandise Evanescia Honkai: Star Rail",
+   "deskripsi": "Kumpulan merchandise resmi Evanescia dari Honkai: Star Rail: badge kaleng berbagai ukuran, pembatas buku magnetik, dan papan foto akrilik dari beberapa seri (Memories With You, Aha Universe, Pom-Pom Exhibition Hall, dan lainnya). Produk resmi berlisensi HoYoverse, baru dan bersegel. Harga berbeda per item; pilih item di daftar varian.",
+   "harga": 59000,
+   "dp": 30000,
+   "varian": [
+    {
+     "nama": "Badge Evanescia (Memories With You, 70×40 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 16,
+     "foto": "assets/foto/mer-024-v01.webp",
+     "habis": false,
+     "sku": "MER02401"
+    },
+    {
+     "nama": "Badge Evanescia (Memories With You: Evanescia's Farewell, 70×40 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 20,
+     "foto": "assets/foto/mer-024-v02.webp",
+     "habis": false,
+     "sku": "MER02402"
+    },
+    {
+     "nama": "Badge Evanescia (Aha Universe, 80×80 mm)",
+     "harga": 78000,
+     "dp": 39000,
+     "stok": 11,
+     "foto": "assets/foto/mer-024-v03.webp",
+     "habis": false,
+     "sku": "MER02403"
+    },
+    {
+     "nama": "Badge Evanescia (Character Art, 75 mm)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 39,
+     "foto": "assets/foto/mer-024-v04.webp",
+     "habis": false,
+     "sku": "MER02404"
+    },
+    {
+     "nama": "Badge Evanescia (Meeting in the Next Bloom, 70×43 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 37,
+     "foto": "assets/foto/mer-024-v05.webp",
+     "habis": false,
+     "sku": "MER02405"
+    },
+    {
+     "nama": "Badge Evanescia (Pom-Pom Exhibition Hall, 50×50 mm)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 20,
+     "foto": "assets/foto/mer-024-v06.webp",
+     "habis": false,
+     "sku": "MER02406"
+    },
+    {
+     "nama": "Pembatas Buku Magnetik Evanescia (Pom-Pom Exhibition Hall)",
+     "harga": 77000,
+     "dp": 39000,
+     "stok": 1,
+     "foto": "assets/foto/mer-024-v07.webp",
+     "habis": false,
+     "sku": "MER02407"
+    },
+    {
+     "nama": "Papan Foto Akrilik Evanescia A (Pom-Pom Exhibition Hall)",
+     "harga": 109000,
+     "dp": 55000,
+     "stok": 4,
+     "foto": "assets/foto/mer-024-v08.webp",
+     "habis": false,
+     "sku": "MER02408"
+    },
+    {
+     "nama": "Papan Foto Akrilik Evanescia B (Pom-Pom Exhibition Hall)",
+     "harga": 109000,
+     "dp": 55000,
+     "stok": 4,
+     "foto": "assets/foto/mer-024-v09.webp",
+     "habis": false,
+     "sku": "MER02409"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-024-v04.webp",
+    "assets/foto/mer-024-2.webp",
+    "assets/foto/mer-024-v01.webp",
+    "assets/foto/mer-024-v06.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02400",
+   "baru": "2026-12-16T12:50"
   },
   {
    "kode": "FIG-090",
