@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T12:20",
+ "diperbarui": "2026-12-16T12:15",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -8873,6 +8873,66 @@
    "siapKirim": "",
    "sku": "FIG08700",
    "baru": "2026-12-15T18:40"
+  },
+  {
+   "kode": "MER-023",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Koleksi Merchandise Dottore Genshin Impact",
+   "deskripsi": "Merchandise resmi Dottore dari Genshin Impact: badge dan standee akrilik dari beberapa seri. Produk resmi berlisensi HoYoverse, baru dan bersegel. Harga berbeda per item; pilih item di daftar varian.",
+   "harga": 70000,
+   "dp": 35000,
+   "varian": [
+    {
+     "nama": "Badge Dottore (Pinnacle of Battle, 70×43 mm)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 48,
+     "foto": "assets/foto/mer-023-v01.webp",
+     "habis": false,
+     "sku": "MER02301"
+    },
+    {
+     "nama": "Standee Akrilik Dottore (Pinnacle of Battle)",
+     "harga": 267000,
+     "dp": 134000,
+     "stok": 8,
+     "foto": "assets/foto/mer-023-v02.webp",
+     "habis": false,
+     "sku": "MER02302"
+    },
+    {
+     "nama": "Badge Dottore (Winter Night Traveler, 58 mm)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 2,
+     "foto": "assets/foto/mer-023-v03.webp",
+     "habis": false,
+     "sku": "MER02303"
+    },
+    {
+     "nama": "Badge Dottore (Ashes of the Void Chronicle, 58 mm)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 29,
+     "foto": "assets/foto/mer-023-v04.webp",
+     "habis": false,
+     "sku": "MER02304"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-023-v02.webp",
+    "assets/foto/mer-023-v01.webp",
+    "assets/foto/mer-023-v03.webp",
+    "assets/foto/mer-023-v04.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02300",
+   "baru": "2026-12-16T12:15"
   },
   {
    "kode": "FIG-090",
