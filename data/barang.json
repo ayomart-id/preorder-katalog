@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T18:40",
+ "diperbarui": "2026-12-16T12:20",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -8873,6 +8873,29 @@
    "siapKirim": "",
    "sku": "FIG08700",
    "baru": "2026-12-15T18:40"
+  },
+  {
+   "kode": "FIG-090",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Hyouka",
+   "nama": "Figure Chitanda Eru Coreful Seragam Sekolah Hyouka (Taito)",
+   "deskripsi": "Prize figure resmi Eru Chitanda dari Hyouka seri Coreful produksi Taito, mengenakan seragam sailor sekolah. Tinggi sekitar 18 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok terbatas.",
+   "harga": 544000,
+   "dp": 272000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-090-3.webp",
+    "assets/foto/fig-090-2.webp",
+    "assets/foto/fig-090-4.webp",
+    "assets/foto/fig-090-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09000",
+   "baru": "2026-12-16T12:20"
   }
  ],
  "kloter": [
@@ -9099,6 +9122,11 @@
   {
    "nama": "Date A Live",
    "logo": "assets/ip/date-a-live.webp",
+   "jenis": "Anime"
+  },
+  {
+   "nama": "Hyouka",
+   "logo": "",
    "jenis": "Anime"
   }
  ]
