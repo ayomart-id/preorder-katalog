@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T12:15",
+ "diperbarui": "2026-12-16T12:30",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -8933,6 +8933,84 @@
    "siapKirim": "",
    "sku": "MER02300",
    "baru": "2026-12-16T12:15"
+  },
+  {
+   "kode": "FIG-088",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "One Piece",
+   "nama": "Figure King of Artist One Piece (Banpresto)",
+   "deskripsi": "Prize figure resmi seri King of Artist dari One Piece produksi Banpresto. Pilih karakter: Portgas D. Ace (versi alas atau versi tong), Monkey D. Luffy Gear 5, Monkey D. Luffy Gear 4, Kozuki Oden, atau Jinbe. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok tiap karakter sangat terbatas.",
+   "harga": 527000,
+   "dp": 264000,
+   "varian": [
+    {
+     "nama": "Figure Portgas D. Ace King of Artist (dengan alas)",
+     "harga": 2191000,
+     "dp": 1096000,
+     "stok": 2,
+     "foto": "assets/foto/fig-088-v01.webp",
+     "habis": false,
+     "sku": "FIG08801"
+    },
+    {
+     "nama": "Figure Portgas D. Ace King of Artist (dengan tong)",
+     "harga": 2352000,
+     "dp": 1176000,
+     "stok": 2,
+     "foto": "assets/foto/fig-088-v02.webp",
+     "habis": false,
+     "sku": "FIG08802"
+    },
+    {
+     "nama": "Figure Monkey D. Luffy Gear 5 King of Artist",
+     "harga": 1871000,
+     "dp": 936000,
+     "stok": 1,
+     "foto": "assets/foto/fig-088-v03.webp",
+     "habis": false,
+     "sku": "FIG08803"
+    },
+    {
+     "nama": "Figure Monkey D. Luffy Gear 4 King of Artist",
+     "harga": 1003000,
+     "dp": 502000,
+     "stok": 2,
+     "foto": "assets/foto/fig-088-v04.webp",
+     "habis": false,
+     "sku": "FIG08804"
+    },
+    {
+     "nama": "Figure Kozuki Oden King of Artist",
+     "harga": 527000,
+     "dp": 264000,
+     "stok": 2,
+     "foto": "assets/foto/fig-088-v05.webp",
+     "habis": false,
+     "sku": "FIG08805"
+    },
+    {
+     "nama": "Figure Jinbe King of Artist",
+     "harga": 1111000,
+     "dp": 556000,
+     "stok": 1,
+     "foto": "assets/foto/fig-088-v06.webp",
+     "habis": false,
+     "sku": "FIG08806"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-088-v01.webp",
+    "assets/foto/fig-088-v03.webp",
+    "assets/foto/fig-088-v04.webp",
+    "assets/foto/fig-088-v06.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG08800",
+   "baru": "2026-12-16T12:30"
   },
   {
    "kode": "FIG-090",
