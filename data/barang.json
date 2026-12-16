@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T12:30",
+ "diperbarui": "2026-12-16T12:45",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -9013,6 +9013,228 @@
    "baru": "2026-12-16T12:30"
   },
   {
+   "kode": "FIG-089",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Oshi no Ko",
+   "nama": "Koleksi Figure Oshi no Ko (Banpresto)",
+   "deskripsi": "Kumpulan prize figure resmi Oshi no Ko: Ai Hoshino, Ruby, Aqua, Kana Arima, MEM-cho, dan Akane Kurokawa dari berbagai seri (Espresto, panggung, kencan santai, gaun pengantin, POP IN 2, Air Flow, dan lainnya). Tinggi 12 sampai 25 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 347000,
+   "dp": 174000,
+   "varian": [
+    {
+     "nama": "Figure Ai Hoshino Espresto Poppin Heart (20 cm)",
+     "harga": 383000,
+     "dp": 192000,
+     "stok": 8,
+     "foto": "assets/foto/fig-089-v01.webp",
+     "habis": false,
+     "sku": "FIG08901"
+    },
+    {
+     "nama": "Figure Ai Hoshino Espresto Live Performance (25 cm)",
+     "harga": 521000,
+     "dp": 261000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v02.webp",
+     "habis": false,
+     "sku": "FIG08902"
+    },
+    {
+     "nama": "Figure Ai Hoshino \"Code B\" (20 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v03.webp",
+     "habis": false,
+     "sku": "FIG08903"
+    },
+    {
+     "nama": "Figure Kana Arima Stage (16 cm)",
+     "harga": 347000,
+     "dp": 174000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v04.webp",
+     "habis": false,
+     "sku": "FIG08904"
+    },
+    {
+     "nama": "Figure MEM-cho Stage (16 cm)",
+     "harga": 347000,
+     "dp": 174000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v05.webp",
+     "habis": false,
+     "sku": "FIG08905"
+    },
+    {
+     "nama": "Figure Ruby Hoshino Stage (17 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v06.webp",
+     "habis": false,
+     "sku": "FIG08906"
+    },
+    {
+     "nama": "Figure Kana Arima Casual Date (18 cm)",
+     "harga": 347000,
+     "dp": 174000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v07.webp",
+     "habis": false,
+     "sku": "FIG08907"
+    },
+    {
+     "nama": "Figure MEM-cho Casual Date (18 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v08.webp",
+     "habis": false,
+     "sku": "FIG08908"
+    },
+    {
+     "nama": "Figure Ruby Hoshino Casual Date (18 cm)",
+     "harga": 387000,
+     "dp": 194000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v09.webp",
+     "habis": false,
+     "sku": "FIG08909"
+    },
+    {
+     "nama": "Figure Ai Hoshino Wedding Dress (20 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v10.webp",
+     "habis": false,
+     "sku": "FIG08910"
+    },
+    {
+     "nama": "Figure MEM-cho Wedding Dress (20 cm)",
+     "harga": 466000,
+     "dp": 233000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v11.webp",
+     "habis": false,
+     "sku": "FIG08911"
+    },
+    {
+     "nama": "Figure Ruby Hoshino Wedding Dress (20 cm)",
+     "harga": 466000,
+     "dp": 233000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v12.webp",
+     "habis": false,
+     "sku": "FIG08912"
+    },
+    {
+     "nama": "Figure Akane Kurokawa Wedding Dress (20 cm)",
+     "harga": 387000,
+     "dp": 194000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v13.webp",
+     "habis": false,
+     "sku": "FIG08913"
+    },
+    {
+     "nama": "Figure Kana Arima Wedding Dress (19 cm)",
+     "harga": 387000,
+     "dp": 194000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v14.webp",
+     "habis": false,
+     "sku": "FIG08914"
+    },
+    {
+     "nama": "Figure Akane Kurokawa Sayahime (18 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v15.webp",
+     "habis": false,
+     "sku": "FIG08915"
+    },
+    {
+     "nama": "Figure Aqua Hoshino Toki (12 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v16.webp",
+     "habis": false,
+     "sku": "FIG08916"
+    },
+    {
+     "nama": "Figure Kana Arima Kengi (16 cm)",
+     "harga": 387000,
+     "dp": 194000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v17.webp",
+     "habis": false,
+     "sku": "FIG08917"
+    },
+    {
+     "nama": "Figure Kana Arima POP IN 2 (18 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v18.webp",
+     "habis": false,
+     "sku": "FIG08918"
+    },
+    {
+     "nama": "Figure Ruby Hoshino POP IN 2 (18 cm)",
+     "harga": 505000,
+     "dp": 253000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v19.webp",
+     "habis": false,
+     "sku": "FIG08919"
+    },
+    {
+     "nama": "Figure MEM-cho POP IN 2 (18 cm)",
+     "harga": 426000,
+     "dp": 213000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v20.webp",
+     "habis": false,
+     "sku": "FIG08920"
+    },
+    {
+     "nama": "Figure Kana Arima Air Flow (18 cm)",
+     "harga": 466000,
+     "dp": 233000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v21.webp",
+     "habis": false,
+     "sku": "FIG08921"
+    },
+    {
+     "nama": "Figure Ruby Hoshino Air Flow (18 cm)",
+     "harga": 466000,
+     "dp": 233000,
+     "stok": 10,
+     "foto": "assets/foto/fig-089-v22.webp",
+     "habis": false,
+     "sku": "FIG08922"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-089-5.webp",
+    "assets/foto/fig-089-v01.webp",
+    "assets/foto/fig-089-v10.webp",
+    "assets/foto/fig-089-v15.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG08900",
+   "baru": "2026-12-16T12:45"
+  },
+  {
    "kode": "FIG-090",
    "status": "Tayang",
    "kategori": "Figure",
@@ -9264,6 +9486,11 @@
   },
   {
    "nama": "Hyouka",
+   "logo": "",
+   "jenis": "Anime"
+  },
+  {
+   "nama": "Oshi no Ko",
    "logo": "",
    "jenis": "Anime"
   }
