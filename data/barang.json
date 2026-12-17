@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T12:50",
+ "diperbarui": "2026-12-17T13:30",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -9361,6 +9361,640 @@
    "siapKirim": "",
    "sku": "FIG09000",
    "baru": "2026-12-16T12:20"
+  },
+  {
+   "kode": "MER-025",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Koleksi Merchandise Kaeya Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Kaeya dari Genshin Impact: badge berbagai seri (Birthday 2021 sampai 2023, Genshin Concert, Genius Invokation TCG, skin Sailwind Shadow, dan lainnya), standee akrilik, shikishi Birthday 2025, badge Ichiban Kuji, dan phone stand. Produk resmi berlisensi HoYoverse, baru dan bersegel. Stok tiap item sangat terbatas. Harga berbeda per item; pilih item di daftar varian.",
+   "harga": 63000,
+   "dp": 32000,
+   "varian": [
+    {
+     "nama": "Badge Kaeya (Theme, 58 mm)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v01.webp",
+     "habis": false,
+     "sku": "MER02501"
+    },
+    {
+     "nama": "Badge Chibi Kaeya (Offline Store Theme, 58 mm)",
+     "harga": 77000,
+     "dp": 39000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v02.webp",
+     "habis": false,
+     "sku": "MER02502"
+    },
+    {
+     "nama": "Badge Kaeya (Toy Wonders, 58 mm)",
+     "harga": 63000,
+     "dp": 32000,
+     "stok": 5,
+     "foto": "assets/foto/mer-025-v03.webp",
+     "habis": false,
+     "sku": "MER02503"
+    },
+    {
+     "nama": "Badge Kaeya (Skin Sailwind Shadow, 58 mm)",
+     "harga": 63000,
+     "dp": 32000,
+     "stok": 3,
+     "foto": "assets/foto/mer-025-v04.webp",
+     "habis": false,
+     "sku": "MER02504"
+    },
+    {
+     "nama": "Badge Chibi Kaeya (Genshin Concert, 58 mm)",
+     "harga": 84000,
+     "dp": 42000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v05.webp",
+     "habis": false,
+     "sku": "MER02505"
+    },
+    {
+     "nama": "Badge Kaeya (Character Art, 75 mm)",
+     "harga": 64000,
+     "dp": 32000,
+     "stok": 3,
+     "foto": "assets/foto/mer-025-v06.webp",
+     "habis": false,
+     "sku": "MER02506"
+    },
+    {
+     "nama": "Badge Kaeya (Genius Invokation TCG, 75 mm)",
+     "harga": 78000,
+     "dp": 39000,
+     "stok": 3,
+     "foto": "assets/foto/mer-025-v07.webp",
+     "habis": false,
+     "sku": "MER02507"
+    },
+    {
+     "nama": "Badge Kaeya (Birthday 2021, 75 mm)",
+     "harga": 114000,
+     "dp": 57000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v08.webp",
+     "habis": false,
+     "sku": "MER02508"
+    },
+    {
+     "nama": "Badge Kaeya (Birthday 2022, 75 mm)",
+     "harga": 114000,
+     "dp": 57000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v09.webp",
+     "habis": false,
+     "sku": "MER02509"
+    },
+    {
+     "nama": "Badge Kaeya (Birthday 2023, 75 mm)",
+     "harga": 114000,
+     "dp": 57000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v10.webp",
+     "habis": false,
+     "sku": "MER02510"
+    },
+    {
+     "nama": "Badge Kaeya (Genshin Concert, 58 mm)",
+     "harga": 77000,
+     "dp": 39000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v11.webp",
+     "habis": false,
+     "sku": "MER02511"
+    },
+    {
+     "nama": "Set Mini Badge Kaeya (38 mm, isi 2)",
+     "harga": 77000,
+     "dp": 39000,
+     "stok": 3,
+     "foto": "assets/foto/mer-025-v12.webp",
+     "habis": false,
+     "sku": "MER02512"
+    },
+    {
+     "nama": "Standee Akrilik Kaeya (Skin Sailwind Shadow, 183×183 mm)",
+     "harga": 167000,
+     "dp": 84000,
+     "stok": 2,
+     "foto": "assets/foto/mer-025-v13.webp",
+     "habis": false,
+     "sku": "MER02513"
+    },
+    {
+     "nama": "Standee Akrilik Kaeya (Character Art, 93×144 mm)",
+     "harga": 177000,
+     "dp": 89000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v14.webp",
+     "habis": false,
+     "sku": "MER02514"
+    },
+    {
+     "nama": "Mini Standee Akrilik Chibi Kaeya (Genshin Concert, 40×71 mm)",
+     "harga": 116000,
+     "dp": 58000,
+     "stok": 2,
+     "foto": "assets/foto/mer-025-v15.webp",
+     "habis": false,
+     "sku": "MER02515"
+    },
+    {
+     "nama": "Badge Kaeya (Character Art Versi Lama, 75 mm)",
+     "harga": 132000,
+     "dp": 66000,
+     "stok": 2,
+     "foto": "assets/foto/mer-025-v16.webp",
+     "habis": false,
+     "sku": "MER02516"
+    },
+    {
+     "nama": "Standee Akrilik Kaeya Proporsional (Genshin Concert, 60×190 mm)",
+     "harga": 159000,
+     "dp": 80000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v17.webp",
+     "habis": false,
+     "sku": "MER02517"
+    },
+    {
+     "nama": "Standee Akrilik Kaeya (Universal Studios Beijing)",
+     "harga": 231000,
+     "dp": 116000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v18.webp",
+     "habis": false,
+     "sku": "MER02518"
+    },
+    {
+     "nama": "Badge Kaeya Bandai Ichiban Kuji (100 mm)",
+     "harga": 134000,
+     "dp": 67000,
+     "stok": 1,
+     "foto": "assets/foto/mer-025-v19.webp",
+     "habis": false,
+     "sku": "MER02519"
+    },
+    {
+     "nama": "Shikishi Jendela Kaeya (Birthday 2025, 168×137 mm)",
+     "harga": 195000,
+     "dp": 98000,
+     "stok": 2,
+     "foto": "assets/foto/mer-025-v20.webp",
+     "habis": false,
+     "sku": "MER02520"
+    },
+    {
+     "nama": "Phone Stand Kaeya (Genius Invokation TCG)",
+     "harga": 232000,
+     "dp": 116000,
+     "stok": 5,
+     "foto": "assets/foto/mer-025-v21.webp",
+     "habis": false,
+     "sku": "MER02521"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-025-1.webp",
+    "assets/foto/mer-025-3.webp",
+    "assets/foto/mer-025-4.webp",
+    "assets/foto/mer-025-v13.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02500",
+   "baru": "2026-12-17T13:30"
+  },
+  {
+   "kode": "MER-026",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Honkai: Star Rail",
+   "nama": "Koleksi Merchandise Herta & The Herta Honkai: Star Rail",
+   "deskripsi": "Kumpulan merchandise resmi Herta dan The Herta dari Honkai: Star Rail: badge, pin metal, gantungan dan standee akrilik, boneka plush, sarung bantal, shikishi, serta merchandise HSR LIVE dan 2nd Anniversary. Produk resmi berlisensi HoYoverse, baru dan bersegel. Stok tiap item terbatas. Harga berbeda per item; pilih item di daftar varian.",
+   "harga": 39000,
+   "dp": 20000,
+   "varian": [
+    {
+     "nama": "Gantungan Akrilik Herta (HSR LIVE)",
+     "harga": 109000,
+     "dp": 55000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v01.webp",
+     "habis": false,
+     "sku": "MER02601"
+    },
+    {
+     "nama": "Pin Metal Chibi Herta (Chibi Doll)",
+     "harga": 177000,
+     "dp": 89000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v02.webp",
+     "habis": false,
+     "sku": "MER02602"
+    },
+    {
+     "nama": "Pajangan Akrilik Stempel Herta (Nameless Medal)",
+     "harga": 138000,
+     "dp": 69000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v03.webp",
+     "habis": false,
+     "sku": "MER02603"
+    },
+    {
+     "nama": "Standee Akrilik Herta (HSR LIVE)",
+     "harga": 188000,
+     "dp": 94000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v04.webp",
+     "habis": false,
+     "sku": "MER02604"
+    },
+    {
+     "nama": "Standee Akrilik Herta (Starsea Celebration)",
+     "harga": 188000,
+     "dp": 94000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v05.webp",
+     "habis": false,
+     "sku": "MER02605"
+    },
+    {
+     "nama": "Tiket Laser HSR LIVE",
+     "harga": 39000,
+     "dp": 20000,
+     "stok": 4,
+     "foto": "assets/foto/mer-026-v06.webp",
+     "habis": false,
+     "sku": "MER02606"
+    },
+    {
+     "nama": "Badge Herta (Memories With You Vol. 2)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v07.webp",
+     "habis": false,
+     "sku": "MER02607"
+    },
+    {
+     "nama": "Set Pembatas Buku Magnetik Herta (Pom-Pom Exhibition Hall)",
+     "harga": 77000,
+     "dp": 39000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v08.webp",
+     "habis": false,
+     "sku": "MER02608"
+    },
+    {
+     "nama": "Boneka Plush Chibi Herta",
+     "harga": 398000,
+     "dp": 199000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v09.webp",
+     "habis": false,
+     "sku": "MER02609"
+    },
+    {
+     "nama": "Badge Herta (Starsea Celebration)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v10.webp",
+     "habis": false,
+     "sku": "MER02610"
+    },
+    {
+     "nama": "Gantungan Akrilik Herta (Character Art, Erudition)",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v11.webp",
+     "habis": false,
+     "sku": "MER02611"
+    },
+    {
+     "nama": "Standee Akrilik Herta (Character Art, Erudition)",
+     "harga": 224000,
+     "dp": 112000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v12.webp",
+     "habis": false,
+     "sku": "MER02612"
+    },
+    {
+     "nama": "Badge Herta (Character Art, Erudition, Desain A)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v13.webp",
+     "habis": false,
+     "sku": "MER02613"
+    },
+    {
+     "nama": "Badge Herta (Character Art, Erudition, Desain B)",
+     "harga": 70000,
+     "dp": 35000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v14.webp",
+     "habis": false,
+     "sku": "MER02614"
+    },
+    {
+     "nama": "Klip Akrilik Herta (Nameless Medal)",
+     "harga": 95000,
+     "dp": 48000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v15.webp",
+     "habis": false,
+     "sku": "MER02615"
+    },
+    {
+     "nama": "Badge Herta (Nameless Medal, Desain A)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v16.webp",
+     "habis": false,
+     "sku": "MER02616"
+    },
+    {
+     "nama": "Badge Herta (Nameless Medal, Desain B)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v17.webp",
+     "habis": false,
+     "sku": "MER02617"
+    },
+    {
+     "nama": "Sarung Bantal Persegi Herta (Little Kitty, tanpa isi)",
+     "harga": 157000,
+     "dp": 79000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v18.webp",
+     "habis": false,
+     "sku": "MER02618"
+    },
+    {
+     "nama": "Pin Metal Herta (Pom-Pom Exhibition Hall)",
+     "harga": 141000,
+     "dp": 71000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v19.webp",
+     "habis": false,
+     "sku": "MER02619"
+    },
+    {
+     "nama": "Gantungan Akrilik Quicksand Herta (Invitation of the Stars)",
+     "harga": 153000,
+     "dp": 77000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v20.webp",
+     "habis": false,
+     "sku": "MER02620"
+    },
+    {
+     "nama": "Gantungan Akrilik Herta (Little Kitty)",
+     "harga": 109000,
+     "dp": 55000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v21.webp",
+     "habis": false,
+     "sku": "MER02621"
+    },
+    {
+     "nama": "Badge Persegi Herta (Pom-Pom Exhibition Hall)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v22.webp",
+     "habis": false,
+     "sku": "MER02622"
+    },
+    {
+     "nama": "Gantungan Akrilik Herta (Pom-Pom Exhibition Hall)",
+     "harga": 109000,
+     "dp": 55000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v23.webp",
+     "habis": false,
+     "sku": "MER02623"
+    },
+    {
+     "nama": "Badge Herta (Invitation of the Stars)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v24.webp",
+     "habis": false,
+     "sku": "MER02624"
+    },
+    {
+     "nama": "Set Badge Herta (Jimi's Lounge)",
+     "harga": 116000,
+     "dp": 58000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v25.webp",
+     "habis": false,
+     "sku": "MER02625"
+    },
+    {
+     "nama": "Badge Herta (Interstellar Journey Vol. 2)",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v26.webp",
+     "habis": false,
+     "sku": "MER02626"
+    },
+    {
+     "nama": "Gantungan Akrilik Herta (Interstellar Journey)",
+     "harga": 134000,
+     "dp": 67000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v27.webp",
+     "habis": false,
+     "sku": "MER02627"
+    },
+    {
+     "nama": "Shikishi PET HSR LIVE 2024",
+     "harga": 138000,
+     "dp": 69000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v28.webp",
+     "habis": false,
+     "sku": "MER02628"
+    },
+    {
+     "nama": "Shikishi PET HSR LIVE 2025",
+     "harga": 138000,
+     "dp": 69000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v29.webp",
+     "habis": false,
+     "sku": "MER02629"
+    },
+    {
+     "nama": "Gift Box HSR LIVE 2025",
+     "harga": 795000,
+     "dp": 398000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v30.webp",
+     "habis": false,
+     "sku": "MER02630"
+    },
+    {
+     "nama": "Blind Box Kartu Koleksi 2nd Anniversary (Grup A, acak 1)",
+     "harga": 41000,
+     "dp": 21000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v31.webp",
+     "habis": false,
+     "sku": "MER02631"
+    },
+    {
+     "nama": "Hiasan Akrilik Celebration Gift",
+     "harga": 232000,
+     "dp": 116000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v32.webp",
+     "habis": false,
+     "sku": "MER02632"
+    },
+    {
+     "nama": "Shikishi PET Starsea Celebration (Malam Tahun Baru)",
+     "harga": 138000,
+     "dp": 69000,
+     "stok": 2,
+     "foto": "assets/foto/mer-026-v33.webp",
+     "habis": false,
+     "sku": "MER02633"
+    },
+    {
+     "nama": "Gantungan Akrilik Light Cone Into the Unreachable Veil",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v34.webp",
+     "habis": false,
+     "sku": "MER02634"
+    },
+    {
+     "nama": "Gantungan Akrilik Light Cone Geniuses' Greetings",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v35.webp",
+     "habis": false,
+     "sku": "MER02635"
+    },
+    {
+     "nama": "Gantungan Akrilik Light Cone The Birth of the Self",
+     "harga": 123000,
+     "dp": 62000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v36.webp",
+     "habis": false,
+     "sku": "MER02636"
+    },
+    {
+     "nama": "Set Kartu Koleksi 2nd Anniversary",
+     "harga": 1123000,
+     "dp": 562000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v37.webp",
+     "habis": false,
+     "sku": "MER02637"
+    },
+    {
+     "nama": "Badge Light Cone Into the Unreachable Veil",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 1,
+     "foto": "assets/foto/mer-026-v38.webp",
+     "habis": false,
+     "sku": "MER02638"
+    },
+    {
+     "nama": "Badge Light Cone Geniuses' Greetings",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v39.webp",
+     "habis": false,
+     "sku": "MER02639"
+    },
+    {
+     "nama": "Badge Light Cone The Birth of the Self",
+     "harga": 59000,
+     "dp": 30000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v40.webp",
+     "habis": false,
+     "sku": "MER02640"
+    },
+    {
+     "nama": "Standee Akrilik Quicksand Light Cone Into the Unreachable Veil",
+     "harga": 263000,
+     "dp": 132000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v41.webp",
+     "habis": false,
+     "sku": "MER02641"
+    },
+    {
+     "nama": "Shikishi Akrilik Light Cone Into the Unreachable Veil",
+     "harga": 191000,
+     "dp": 96000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v42.webp",
+     "habis": false,
+     "sku": "MER02642"
+    },
+    {
+     "nama": "Shikishi Akrilik Light Cone Geniuses' Greetings",
+     "harga": 191000,
+     "dp": 96000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v43.webp",
+     "habis": false,
+     "sku": "MER02643"
+    },
+    {
+     "nama": "Paket Stiker Chibi (Pom-Pom Exhibition Hall)",
+     "harga": 57000,
+     "dp": 29000,
+     "stok": 3,
+     "foto": "assets/foto/mer-026-v44.webp",
+     "habis": false,
+     "sku": "MER02644"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-026-1.webp",
+    "assets/foto/mer-026-2.webp",
+    "assets/foto/mer-026-3.webp",
+    "assets/foto/mer-026-4.webp",
+    "assets/foto/mer-026-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02600",
+   "baru": "2026-12-17T13:30"
   }
  ],
  "kloter": [
