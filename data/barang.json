@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T19:30",
+ "diperbarui": "2026-12-22T19:55",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -10085,6 +10085,147 @@
    "siapKirim": "",
    "sku": "FIG09100",
    "baru": "2026-12-22T19:30"
+  },
+  {
+   "kode": "FIG-092",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Ichiban Kuji Naruto Shippuden MASTERLISE (Bandai Spirits)",
+   "deskripsi": "Prize figure resmi Ichiban Kuji Naruto Shippuden seri MASTERLISE dari Bandai Spirits, dari dua edisi kuji. Edisi Pain's Assault: Naruto Sage Mode, Hinata, Pain, Killer Bee, Jiraiya, Naruto Six-Tails Cloak, dan set chibi Six Paths of Pain. Edisi Kazekage Rescue: Naruto, Sakura, Kakashi, Gaara, Sasori, dan Deidara. Tinggi figure besar sekitar 21 sampai 30 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 824000,
+   "dp": 412000,
+   "varian": [
+    {
+     "nama": "Figure Naruto Uzumaki Sage Mode MASTERLISE (Prize A)",
+     "harga": 2670000,
+     "dp": 1335000,
+     "stok": 1,
+     "foto": "assets/foto/fig-092-v00.webp",
+     "habis": false,
+     "sku": "FIG09201"
+    },
+    {
+     "nama": "Figure Hinata Hyuga MASTERLISE (Prize B)",
+     "harga": 1218000,
+     "dp": 609000,
+     "stok": 1,
+     "foto": "assets/foto/fig-092-v01.webp",
+     "habis": false,
+     "sku": "FIG09202"
+    },
+    {
+     "nama": "Figure Pain Tendo MASTERLISE (Prize C)",
+     "harga": 1684000,
+     "dp": 842000,
+     "stok": 3,
+     "foto": "assets/foto/fig-092-v02.webp",
+     "habis": false,
+     "sku": "FIG09203"
+    },
+    {
+     "nama": "Figure Killer Bee MASTERLISE (Prize D)",
+     "harga": 1086000,
+     "dp": 543000,
+     "stok": 1,
+     "foto": "assets/foto/fig-092-v03.webp",
+     "habis": false,
+     "sku": "FIG09204"
+    },
+    {
+     "nama": "Figure Jiraiya MASTERLISE (Prize E)",
+     "harga": 1595000,
+     "dp": 798000,
+     "stok": 1,
+     "foto": "assets/foto/fig-092-v04.webp",
+     "habis": false,
+     "sku": "FIG09205"
+    },
+    {
+     "nama": "Figure Naruto Uzumaki Six-Tails Cloak MASTERLISE (Last One Prize)",
+     "harga": 2056000,
+     "dp": 1028000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v05.webp",
+     "habis": false,
+     "sku": "FIG09206"
+    },
+    {
+     "nama": "Set Figure Chibi Six Paths of Pain MASTERLISE (Prize G, isi 6)",
+     "harga": 1277000,
+     "dp": 639000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v07.webp",
+     "habis": false,
+     "sku": "FIG09207"
+    },
+    {
+     "nama": "Figure Deidara MASTERLISE (Last One Prize, ±21 cm)",
+     "harga": 2755000,
+     "dp": 1378000,
+     "stok": 1,
+     "foto": "assets/foto/fig-092-v13.webp",
+     "habis": false,
+     "sku": "FIG09208"
+    },
+    {
+     "nama": "Figure Naruto Uzumaki MASTERLISE (Prize A, ±24 cm)",
+     "harga": 1595000,
+     "dp": 798000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v14.webp",
+     "habis": false,
+     "sku": "FIG09209"
+    },
+    {
+     "nama": "Figure Sasori MASTERLISE (Prize E, ±23 cm)",
+     "harga": 1631000,
+     "dp": 816000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v15.webp",
+     "habis": false,
+     "sku": "FIG09210"
+    },
+    {
+     "nama": "Figure Kakashi Hatake MASTERLISE (Prize C, ±25 cm)",
+     "harga": 824000,
+     "dp": 412000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v16.webp",
+     "habis": false,
+     "sku": "FIG09211"
+    },
+    {
+     "nama": "Figure Sakura Haruno MASTERLISE (Prize B, ±23 cm)",
+     "harga": 1308000,
+     "dp": 654000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v17.webp",
+     "habis": false,
+     "sku": "FIG09212"
+    },
+    {
+     "nama": "Figure Gaara MASTERLISE (Prize D, ±24 cm)",
+     "harga": 950000,
+     "dp": 475000,
+     "stok": 2,
+     "foto": "assets/foto/fig-092-v18.webp",
+     "habis": false,
+     "sku": "FIG09213"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-092-1.webp",
+    "assets/foto/fig-092-2.webp",
+    "assets/foto/fig-092-3.webp",
+    "assets/foto/fig-092-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09200",
+   "baru": "2026-12-22T19:55"
   }
  ],
  "kloter": [
