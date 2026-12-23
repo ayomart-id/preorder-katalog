@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:10",
+ "diperbarui": "2026-12-23T14:05",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -10589,6 +10589,210 @@
    "siapKirim": "",
    "sku": "MER02700",
    "baru": "2026-12-23T14:10"
+  },
+  {
+   "kode": "FIG-094",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "One Piece",
+   "nama": "Koleksi Ichiban Kuji One Piece Wano Country (Bandai Spirits)",
+   "deskripsi": "Prize figure resmi Ichiban Kuji One Piece dari Bandai Spirits, dari tiga edisi Wano Country. Act 1: Luffytaro, Zorojuro, Sangoro, Law, Sabo, dan Kaido (full blow). Act 2: Ace & Tama, Luffytaro berbaju zirah, Zorojuro & Enma, Kozuki Oden, Kozuki Hiyori. Act 3: Oden, Luffy Gear 4, Law, Kid, Zoro, Killer, dan Kaido. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 441000,
+   "dp": 221000,
+   "varian": [
+    {
+     "nama": "Figure Emorial Vignette Kozuki Oden (Prize A, Wano Act 3)",
+     "harga": 441000,
+     "dp": 221000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v00.webp",
+     "habis": false,
+     "sku": "FIG09401"
+    },
+    {
+     "nama": "Figure Monkey D. Luffy Gear 4 Four Emperors Battle (Prize B, Wano Act 3)",
+     "harga": 1086000,
+     "dp": 543000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v01.webp",
+     "habis": false,
+     "sku": "FIG09402"
+    },
+    {
+     "nama": "Figure Trafalgar Law Four Emperors Battle (Prize C, Wano Act 3)",
+     "harga": 591000,
+     "dp": 296000,
+     "stok": 3,
+     "foto": "assets/foto/fig-094-v02.webp",
+     "habis": false,
+     "sku": "FIG09403"
+    },
+    {
+     "nama": "Figure Eustass Kid Four Emperors Battle (Prize D, Wano Act 3)",
+     "harga": 477000,
+     "dp": 239000,
+     "stok": 2,
+     "foto": "assets/foto/fig-094-v03.webp",
+     "habis": false,
+     "sku": "FIG09404"
+    },
+    {
+     "nama": "Figure Roronoa Zoro Four Emperors Battle (Prize E, Wano Act 3)",
+     "harga": 770000,
+     "dp": 385000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v04.webp",
+     "habis": false,
+     "sku": "FIG09405"
+    },
+    {
+     "nama": "Figure Killer Four Emperors Battle (Prize F, Wano Act 3)",
+     "harga": 512000,
+     "dp": 256000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v05.webp",
+     "habis": false,
+     "sku": "FIG09406"
+    },
+    {
+     "nama": "Figure Kaido Four Emperors Battle (Last One Prize, Wano Act 3)",
+     "harga": 1762000,
+     "dp": 881000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v06.webp",
+     "habis": false,
+     "sku": "FIG09407"
+    },
+    {
+     "nama": "Figure Emorial Vignette Ace & Tama (Prize A, Wano Act 2)",
+     "harga": 978000,
+     "dp": 489000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v07.webp",
+     "habis": false,
+     "sku": "FIG09408"
+    },
+    {
+     "nama": "Figure Luffytaro Armored (Prize B, Wano Act 2)",
+     "harga": 878000,
+     "dp": 439000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v08.webp",
+     "habis": false,
+     "sku": "FIG09409"
+    },
+    {
+     "nama": "Figure Zorojuro & Enma (Prize C, Wano Act 2)",
+     "harga": 878000,
+     "dp": 439000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v09.webp",
+     "habis": false,
+     "sku": "FIG09410"
+    },
+    {
+     "nama": "Figure Kozuki Oden (Prize D, Wano Act 2)",
+     "harga": 477000,
+     "dp": 239000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v10.webp",
+     "habis": false,
+     "sku": "FIG09411"
+    },
+    {
+     "nama": "Figure Kozuki Hiyori (Prize E, Wano Act 2)",
+     "harga": 620000,
+     "dp": 310000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v11.webp",
+     "habis": false,
+     "sku": "FIG09412"
+    },
+    {
+     "nama": "Figure Emorial Vignette Ace & Tama Memorial Color (Last One Prize, Wano Act 2)",
+     "harga": 727000,
+     "dp": 364000,
+     "stok": 2,
+     "foto": "assets/foto/fig-094-v12.webp",
+     "habis": false,
+     "sku": "FIG09413"
+    },
+    {
+     "nama": "Figure Luffytaro full blow (Prize A, Wano Act 1)",
+     "harga": 663000,
+     "dp": 332000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v13.webp",
+     "habis": false,
+     "sku": "FIG09414"
+    },
+    {
+     "nama": "Figure Zorojuro full blow (Prize B, Wano Act 1)",
+     "harga": 1337000,
+     "dp": 669000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v14.webp",
+     "habis": false,
+     "sku": "FIG09415"
+    },
+    {
+     "nama": "Figure Sangoro full blow (Prize C, Wano Act 1)",
+     "harga": 950000,
+     "dp": 475000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v15.webp",
+     "habis": false,
+     "sku": "FIG09416"
+    },
+    {
+     "nama": "Figure Trafalgar Law full blow (Prize D, Wano Act 1)",
+     "harga": 727000,
+     "dp": 364000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v16.webp",
+     "habis": false,
+     "sku": "FIG09417"
+    },
+    {
+     "nama": "Figure Sabo full blow (Prize E, Wano Act 1)",
+     "harga": 620000,
+     "dp": 310000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v17.webp",
+     "habis": false,
+     "sku": "FIG09418"
+    },
+    {
+     "nama": "Figure Luffytaro full blow Armament Haki Ver. (Last One Prize, Wano Act 1)",
+     "harga": 835000,
+     "dp": 418000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v18.webp",
+     "habis": false,
+     "sku": "FIG09419"
+    },
+    {
+     "nama": "Figure Kaido full blow (SP Prize, Wano Act 1)",
+     "harga": 2952000,
+     "dp": 1476000,
+     "stok": 1,
+     "foto": "assets/foto/fig-094-v19.webp",
+     "habis": false,
+     "sku": "FIG09420"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-094-1.webp",
+    "assets/foto/fig-094-2.webp",
+    "assets/foto/fig-094-3.webp",
+    "assets/foto/fig-094-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09400",
+   "baru": "2026-12-23T14:05"
   }
  ],
  "kloter": [
