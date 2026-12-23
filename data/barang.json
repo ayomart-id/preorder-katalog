@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:00",
+ "diperbarui": "2026-12-23T14:10",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -10448,6 +10448,147 @@
    "siapKirim": "",
    "sku": "FIG09300",
    "baru": "2026-12-23T14:00"
+  },
+  {
+   "kode": "MER-027",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Koleksi Merchandise Skirk Genshin Impact",
+   "deskripsi": "Kumpulan merchandise resmi Skirk dari Genshin Impact: badge, badge oval, kartu kalender meja 2026, kartu pos, koin medali, gantungan akrilik, standee akrilik, dan pajangan akrilik pasir, termasuk merchandise Genshin FES 2026. Produk resmi berlisensi HoYoverse, baru dan bersegel. Stok tiap item terbatas. Harga berbeda per item; pilih item di daftar varian.",
+   "harga": 73000,
+   "dp": 37000,
+   "varian": [
+    {
+     "nama": "Badge Skirk (Character Art, 75 mm)",
+     "harga": 80000,
+     "dp": 40000,
+     "stok": 1,
+     "foto": "assets/foto/mer-027-v02.webp",
+     "habis": false,
+     "sku": "MER02701"
+    },
+    {
+     "nama": "Badge Skirk (Travel Sketch, 58 mm)",
+     "harga": 80000,
+     "dp": 40000,
+     "stok": 4,
+     "foto": "assets/foto/mer-027-v04.webp",
+     "habis": false,
+     "sku": "MER02702"
+    },
+    {
+     "nama": "Kartu Kalender Meja 2026 Skirk (Minggu ke-15, 21×14 cm)",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 6,
+     "foto": "assets/foto/mer-027-v05.webp",
+     "habis": false,
+     "sku": "MER02703"
+    },
+    {
+     "nama": "Kartu Kalender Meja 2026 Skirk (Minggu ke-49, 21×14 cm)",
+     "harga": 106000,
+     "dp": 53000,
+     "stok": 2,
+     "foto": "assets/foto/mer-027-v06.webp",
+     "habis": false,
+     "sku": "MER02704"
+    },
+    {
+     "nama": "Badge Oval Skirk (Genshin FES 2026, 58×90 mm)",
+     "harga": 98000,
+     "dp": 49000,
+     "stok": 1,
+     "foto": "assets/foto/mer-027-v07.webp",
+     "habis": false,
+     "sku": "MER02705"
+    },
+    {
+     "nama": "Pajangan Akrilik Pasir Skirk (Travel Sketch, 85×55 mm)",
+     "harga": 239000,
+     "dp": 120000,
+     "stok": 1,
+     "foto": "assets/foto/mer-027-v09.webp",
+     "habis": false,
+     "sku": "MER02706"
+    },
+    {
+     "nama": "Kartu Pos Skirk (Genshin FES 2026 Commemorative Set)",
+     "harga": 188000,
+     "dp": 94000,
+     "stok": 3,
+     "foto": "assets/foto/mer-027-v11.webp",
+     "habis": false,
+     "sku": "MER02707"
+    },
+    {
+     "nama": "Koin Medali Skirk (Genshin FES 2026, Ø45 mm)",
+     "harga": 231000,
+     "dp": 116000,
+     "stok": 5,
+     "foto": "assets/foto/mer-027-v12.webp",
+     "habis": false,
+     "sku": "MER02708"
+    },
+    {
+     "nama": "Gantungan Akrilik Putar Skirk (Genshin FES 2026)",
+     "harga": 260000,
+     "dp": 130000,
+     "stok": 2,
+     "foto": "assets/foto/mer-027-v13.webp",
+     "habis": false,
+     "sku": "MER02709"
+    },
+    {
+     "nama": "Gantungan Akrilik Chibi Skirk (Emoji)",
+     "harga": 159000,
+     "dp": 80000,
+     "stok": 2,
+     "foto": "assets/foto/mer-027-v14.webp",
+     "habis": false,
+     "sku": "MER02710"
+    },
+    {
+     "nama": "Standee Akrilik Skirk (Character Art, ±16 cm)",
+     "harga": 283000,
+     "dp": 142000,
+     "stok": 1,
+     "foto": "assets/foto/mer-027-v15.webp",
+     "habis": false,
+     "sku": "MER02711"
+    },
+    {
+     "nama": "Kartu Pos Skirk (Genshin FES 2026, 100×170 mm)",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 3,
+     "foto": "assets/foto/mer-027-v17.webp",
+     "habis": false,
+     "sku": "MER02712"
+    },
+    {
+     "nama": "Gantungan Akrilik Skirk (Tema Where You Exist)",
+     "harga": 195000,
+     "dp": 98000,
+     "stok": 1,
+     "foto": "assets/foto/mer-027-v18.webp",
+     "habis": false,
+     "sku": "MER02713"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-027-1.webp",
+    "assets/foto/mer-027-2.webp",
+    "assets/foto/mer-027-3.webp",
+    "assets/foto/mer-027-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02700",
+   "baru": "2026-12-23T14:10"
   }
  ],
  "kloter": [
