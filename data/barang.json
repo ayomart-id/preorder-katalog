@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:05",
+ "diperbarui": "2026-12-23T14:25",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -10793,6 +10793,261 @@
    "siapKirim": "",
    "sku": "FIG09400",
    "baru": "2026-12-23T14:05"
+  },
+  {
+   "kode": "FIG-095",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "One Piece",
+   "nama": "Koleksi Ichiban Kuji One Piece Grand Line & EX (Bandai Spirits)",
+   "deskripsi": "Prize figure resmi Ichiban Kuji One Piece dari Bandai Spirits, dari tiga edisi kuji. Edisi Grand Line (MASTERLISE EXPIECE): Luffy, Crocodile, Enel, Rob Lucci, dan Enel Thunder God. Edisi EX Devil Fruit Users: Sabo, Blackbeard, Smoker, dan Sabo warna metalik. Edisi EX Swordsman Lineage: Zoro Nine Sword Style, Ryuma, Mihawk, dan Zoro warna gloss. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 405000,
+   "dp": 203000,
+   "varian": [
+    {
+     "nama": "Figure Monkey D. Luffy MASTERLISE EXPIECE (Prize A, Grand Line)",
+     "harga": 405000,
+     "dp": 203000,
+     "stok": 3,
+     "foto": "assets/foto/fig-095-v00.webp",
+     "habis": false,
+     "sku": "FIG09501"
+    },
+    {
+     "nama": "Figure Crocodile MASTERLISE EXPIECE (Prize B, Grand Line)",
+     "harga": 563000,
+     "dp": 282000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v01.webp",
+     "habis": false,
+     "sku": "FIG09502"
+    },
+    {
+     "nama": "Figure Enel MASTERLISE EXPIECE (Prize C, Grand Line)",
+     "harga": 692000,
+     "dp": 346000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v02.webp",
+     "habis": false,
+     "sku": "FIG09503"
+    },
+    {
+     "nama": "Figure Rob Lucci MASTERLISE EXPIECE (Prize D, Grand Line)",
+     "harga": 563000,
+     "dp": 282000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v03.webp",
+     "habis": false,
+     "sku": "FIG09504"
+    },
+    {
+     "nama": "Figure Enel Thunder God MASTERLISE EXPIECE (Last One Prize, Grand Line)",
+     "harga": 3597000,
+     "dp": 1799000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v05.webp",
+     "habis": false,
+     "sku": "FIG09505"
+    },
+    {
+     "nama": "Figure Sabo (Prize A, EX Devil Fruit Users)",
+     "harga": 645000,
+     "dp": 323000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v06.webp",
+     "habis": false,
+     "sku": "FIG09506"
+    },
+    {
+     "nama": "Figure Marshall D. Teach / Blackbeard (Prize B, EX Devil Fruit Users)",
+     "harga": 1487000,
+     "dp": 744000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v07.webp",
+     "habis": false,
+     "sku": "FIG09507"
+    },
+    {
+     "nama": "Figure Smoker (Prize C, EX Devil Fruit Users)",
+     "harga": 1129000,
+     "dp": 565000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v08.webp",
+     "habis": false,
+     "sku": "FIG09508"
+    },
+    {
+     "nama": "Figure Sabo Metallic Color (Last One Prize, EX Devil Fruit Users)",
+     "harga": 914000,
+     "dp": 457000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v09.webp",
+     "habis": false,
+     "sku": "FIG09509"
+    },
+    {
+     "nama": "Figure Roronoa Zoro Nine Sword Style (Prize A, EX Swordsman Lineage)",
+     "harga": 1516000,
+     "dp": 758000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v11.webp",
+     "habis": false,
+     "sku": "FIG09510"
+    },
+    {
+     "nama": "Figure Ryuma (Prize B, EX Swordsman Lineage)",
+     "harga": 806000,
+     "dp": 403000,
+     "stok": 2,
+     "foto": "assets/foto/fig-095-v12.webp",
+     "habis": false,
+     "sku": "FIG09511"
+    },
+    {
+     "nama": "Figure Dracule Mihawk (Prize C, EX Swordsman Lineage)",
+     "harga": 788000,
+     "dp": 394000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v13.webp",
+     "habis": false,
+     "sku": "FIG09512"
+    },
+    {
+     "nama": "Figure Roronoa Zoro Nine Sword Style Gloss Color (Last One Prize, EX Swordsman Lineage)",
+     "harga": 1380000,
+     "dp": 690000,
+     "stok": 1,
+     "foto": "assets/foto/fig-095-v14.webp",
+     "habis": false,
+     "sku": "FIG09513"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-095-1.webp",
+    "assets/foto/fig-095-2.webp",
+    "assets/foto/fig-095-3.webp",
+    "assets/foto/fig-095-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09500",
+   "baru": "2026-12-23T14:25"
+  },
+  {
+   "kode": "FIG-096",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Digimon",
+   "nama": "Koleksi Ichiban Kuji Digimon (Bandai Spirits)",
+   "deskripsi": "Prize figure resmi Ichiban Kuji Digimon dari Bandai Spirits: Omegamon, Imperialdramon Paladin Mode dan Dragon Mode, MetalGarurumon, Dukemon (Gallantmon), Diaboromon, BlackWarGreymon, serta set mini Agumon & Gabumon dan Veemon & Guilmon. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 611000,
+   "dp": 306000,
+   "varian": [
+    {
+     "nama": "Figure Omegamon (Prize A)",
+     "harga": 2519000,
+     "dp": 1260000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v00.webp",
+     "habis": false,
+     "sku": "FIG09601"
+    },
+    {
+     "nama": "Figure Imperialdramon Paladin Mode (Prize B)",
+     "harga": 1803000,
+     "dp": 902000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v01.webp",
+     "habis": false,
+     "sku": "FIG09602"
+    },
+    {
+     "nama": "Figure Agumon & Gabumon (Prize C)",
+     "harga": 611000,
+     "dp": 306000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v02.webp",
+     "habis": false,
+     "sku": "FIG09603"
+    },
+    {
+     "nama": "Figure Diaboromon (Last One Prize)",
+     "harga": 1147000,
+     "dp": 574000,
+     "stok": 2,
+     "foto": "assets/foto/fig-096-v03.webp",
+     "habis": false,
+     "sku": "FIG09604"
+    },
+    {
+     "nama": "Figure MetalGarurumon (Prize B)",
+     "harga": 3423000,
+     "dp": 1712000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v04.webp",
+     "habis": false,
+     "sku": "FIG09605"
+    },
+    {
+     "nama": "Set Figure Agumon & Gabumon (Prize C, isi 2)",
+     "harga": 1568000,
+     "dp": 784000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v05.webp",
+     "habis": false,
+     "sku": "FIG09606"
+    },
+    {
+     "nama": "Figure Imperialdramon Dragon Mode (Prize A)",
+     "harga": 2778000,
+     "dp": 1389000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v06.webp",
+     "habis": false,
+     "sku": "FIG09607"
+    },
+    {
+     "nama": "Figure Dukemon / Gallantmon (Prize B)",
+     "harga": 2312000,
+     "dp": 1156000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v07.webp",
+     "habis": false,
+     "sku": "FIG09608"
+    },
+    {
+     "nama": "Figure Veemon & Guilmon (Prize C)",
+     "harga": 1425000,
+     "dp": 713000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v08.webp",
+     "habis": false,
+     "sku": "FIG09609"
+    },
+    {
+     "nama": "Figure BlackWarGreymon (Last One Prize)",
+     "harga": 4027000,
+     "dp": 2014000,
+     "stok": 1,
+     "foto": "assets/foto/fig-096-v09.webp",
+     "habis": false,
+     "sku": "FIG09610"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-096-1.webp",
+    "assets/foto/fig-096-2.webp",
+    "assets/foto/fig-096-3.webp",
+    "assets/foto/fig-096-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09600",
+   "baru": "2026-12-23T14:25"
   }
  ],
  "kloter": [
