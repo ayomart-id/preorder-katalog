@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:40",
+ "diperbarui": "2026-12-23T14:50",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -11297,6 +11297,28 @@
    "siapKirim": "",
    "sku": "FIG09700",
    "baru": "2026-12-23T14:40"
+  },
+  {
+   "kode": "FIG-098",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Sword Art Online",
+   "nama": "Figure Set Kirito & Asuna Sword Art Online Progressive (ENSOUTOYS)",
+   "deskripsi": "Figure set Kirito & Asuna dari film Sword Art Online Progressive: Scherzo of Deep Night, produksi ENSOUTOYS dengan lisensi resmi. Keduanya dipajang di atas diorama padang rumput dengan efek pedang. Set lengkap dengan bonus gantungan Kirito & Asuna. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok sangat terbatas.",
+   "harga": 5124000,
+   "dp": 2562000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-098-1.webp",
+    "assets/foto/fig-098-2.webp",
+    "assets/foto/fig-098-3.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09800",
+   "baru": "2026-12-23T14:50"
   }
  ],
  "kloter": [
