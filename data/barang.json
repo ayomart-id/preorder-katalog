@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:25",
+ "diperbarui": "2026-12-23T14:40",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -11048,6 +11048,255 @@
    "siapKirim": "",
    "sku": "FIG09600",
    "baru": "2026-12-23T14:25"
+  },
+  {
+   "kode": "FIG-097",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Sword Art Online",
+   "nama": "Koleksi Figure Sword Art Online (SEGA & Banpresto)",
+   "deskripsi": "Kumpulan prize figure resmi Sword Art Online dari SEGA, Banpresto, dan Ichiban Kuji: Kirito, Asuna (berbagai kostum), Sinon, Leafa, Alice, Yuuki, Eugeo, dan Pitohui (Elsa Kanzaki). Tinggi sekitar 12 sampai 23 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 681000,
+   "dp": 341000,
+   "varian": [
+    {
+     "nama": "Figure Kirito (±23 cm)",
+     "harga": 2437000,
+     "dp": 1219000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v00.webp",
+     "habis": false,
+     "sku": "FIG09701"
+    },
+    {
+     "nama": "Figure Asuna (±23 cm)",
+     "harga": 2186000,
+     "dp": 1093000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v01.webp",
+     "habis": false,
+     "sku": "FIG09702"
+    },
+    {
+     "nama": "Figure Alice (±20 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v02.webp",
+     "habis": false,
+     "sku": "FIG09703"
+    },
+    {
+     "nama": "Figure Sinon (±20 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v03.webp",
+     "habis": false,
+     "sku": "FIG09704"
+    },
+    {
+     "nama": "Figure Leafa (±19 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v04.webp",
+     "habis": false,
+     "sku": "FIG09705"
+    },
+    {
+     "nama": "Figure Asuna Seragam Pelaut (±19 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v05.webp",
+     "habis": false,
+     "sku": "FIG09706"
+    },
+    {
+     "nama": "Figure Kirito Duduk (±15 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v06.webp",
+     "habis": false,
+     "sku": "FIG09707"
+    },
+    {
+     "nama": "Figure Asuna Hakama (±20 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v07.webp",
+     "habis": false,
+     "sku": "FIG09708"
+    },
+    {
+     "nama": "Figure Sinon (±23 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v08.webp",
+     "habis": false,
+     "sku": "FIG09709"
+    },
+    {
+     "nama": "Figure Asuna (±21 cm)",
+     "harga": 681000,
+     "dp": 341000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v09.webp",
+     "habis": false,
+     "sku": "FIG09710"
+    },
+    {
+     "nama": "Figure Kirito (±15 cm)",
+     "harga": 788000,
+     "dp": 394000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v10.webp",
+     "habis": false,
+     "sku": "FIG09711"
+    },
+    {
+     "nama": "Figure Pitohui / Elsa Kanzaki (±20 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v11.webp",
+     "habis": false,
+     "sku": "FIG09712"
+    },
+    {
+     "nama": "Figure Pitohui / Elsa Kanzaki (±19 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v12.webp",
+     "habis": false,
+     "sku": "FIG09713"
+    },
+    {
+     "nama": "Figure Asuna Duduk (±13 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v13.webp",
+     "habis": false,
+     "sku": "FIG09714"
+    },
+    {
+     "nama": "Figure Sinon Gaun Hitam (±18 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v14.webp",
+     "habis": false,
+     "sku": "FIG09715"
+    },
+    {
+     "nama": "Figure Yuuki (±16 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v15.webp",
+     "habis": false,
+     "sku": "FIG09716"
+    },
+    {
+     "nama": "Figure Yuuki Konno Duduk (±13 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v16.webp",
+     "habis": false,
+     "sku": "FIG09717"
+    },
+    {
+     "nama": "Figure Asuna (±15 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v17.webp",
+     "habis": false,
+     "sku": "FIG09718"
+    },
+    {
+     "nama": "Figure Asuna Gaun (±22 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v18.webp",
+     "habis": false,
+     "sku": "FIG09719"
+    },
+    {
+     "nama": "Figure Leafa Maid Duduk (±12 cm)",
+     "harga": 716000,
+     "dp": 358000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v19.webp",
+     "habis": false,
+     "sku": "FIG09720"
+    },
+    {
+     "nama": "Figure Asuna Swimsuit Merah (±20 cm)",
+     "harga": 788000,
+     "dp": 394000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v20.webp",
+     "habis": false,
+     "sku": "FIG09721"
+    },
+    {
+     "nama": "Figure Asuna Undine Swimsuit (±17 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v21.webp",
+     "habis": false,
+     "sku": "FIG09722"
+    },
+    {
+     "nama": "Figure Eugeo (±16 cm)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v22.webp",
+     "habis": false,
+     "sku": "FIG09723"
+    },
+    {
+     "nama": "Figure Asuna (±21 cm, Progressive)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v23.webp",
+     "habis": false,
+     "sku": "FIG09724"
+    },
+    {
+     "nama": "Figure Sinon Gaun Hitam (±18 cm, Versi 2)",
+     "harga": 752000,
+     "dp": 376000,
+     "stok": 200,
+     "foto": "assets/foto/fig-097-v24.webp",
+     "habis": false,
+     "sku": "FIG09725"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-097-1.webp",
+    "assets/foto/fig-097-2.webp",
+    "assets/foto/fig-097-3.webp",
+    "assets/foto/fig-097-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09700",
+   "baru": "2026-12-23T14:40"
   }
  ],
  "kloter": [
@@ -11283,6 +11532,11 @@
   },
   {
    "nama": "Oshi no Ko",
+   "logo": "",
+   "jenis": "Anime"
+  },
+  {
+   "nama": "Sword Art Online",
    "logo": "",
    "jenis": "Anime"
   }
