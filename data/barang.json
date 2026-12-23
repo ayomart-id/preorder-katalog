@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T19:55",
+ "diperbarui": "2026-12-23T14:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -10226,6 +10226,228 @@
    "siapKirim": "",
    "sku": "FIG09200",
    "baru": "2026-12-22T19:55"
+  },
+  {
+   "kode": "FIG-093",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "That Time I Got Reincarnated as a Slime",
+   "nama": "Koleksi Ichiban Kuji Tensura (Bandai Spirits)",
+   "deskripsi": "Prize figure resmi Ichiban Kuji Tensura (That Time I Got Reincarnated as a Slime) dari Bandai Spirits, dari enam edisi kuji: Vote Festival (Rimuru Devil & Angel Style), Walpurgis (Beelzebuth Rimuru, Milim & Ramiris, Diablo), Tempest Academy II (seragam sekolah Rimuru, Milim, Shuna), Scarlet Bond (Rimuru, Benimaru, Hiiro), Haki (Raphael, Demon Lord Rimuru), dan Nova Rimuru Tempest (Rimuru di takhta, Veldora, Diablo). Tinggi sekitar 11 sampai 21 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 435000,
+   "dp": 218000,
+   "varian": [
+    {
+     "nama": "Figure Rimuru Devil Style (Prize A, ±18 cm, Vote Festival)",
+     "harga": 1098000,
+     "dp": 549000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v00.webp",
+     "habis": false,
+     "sku": "FIG09301"
+    },
+    {
+     "nama": "Figure Rimuru Angel Style (Prize B, ±19 cm, Vote Festival)",
+     "harga": 1814000,
+     "dp": 907000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v01.webp",
+     "habis": false,
+     "sku": "FIG09302"
+    },
+    {
+     "nama": "Figure Rimuru Angel Style Last One Color (Last One Prize, Vote Festival)",
+     "harga": 1349000,
+     "dp": 675000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v02.webp",
+     "habis": false,
+     "sku": "FIG09303"
+    },
+    {
+     "nama": "Figure Beelzebuth Rimuru (Prize A, Walpurgis)",
+     "harga": 578000,
+     "dp": 289000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v03.webp",
+     "habis": false,
+     "sku": "FIG09304"
+    },
+    {
+     "nama": "Figure Milim & Ramiris (Prize B, Walpurgis)",
+     "harga": 875000,
+     "dp": 438000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v04.webp",
+     "habis": false,
+     "sku": "FIG09305"
+    },
+    {
+     "nama": "Figure Demon Diablo (Prize C, Walpurgis)",
+     "harga": 488000,
+     "dp": 244000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v05.webp",
+     "habis": false,
+     "sku": "FIG09306"
+    },
+    {
+     "nama": "Figure Beelzebuth Rimuru Special Color (Last One Prize, Walpurgis)",
+     "harga": 918000,
+     "dp": 459000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v06.webp",
+     "habis": false,
+     "sku": "FIG09307"
+    },
+    {
+     "nama": "Figure Rimuru Tempest Seragam Sekolah (Prize A, ±16 cm, Tempest Academy II)",
+     "harga": 435000,
+     "dp": 218000,
+     "stok": 4,
+     "foto": "assets/foto/fig-093-v07.webp",
+     "habis": false,
+     "sku": "FIG09308"
+    },
+    {
+     "nama": "Figure Milim Seragam Sekolah (Prize B, ±14,5 cm, Tempest Academy II)",
+     "harga": 488000,
+     "dp": 244000,
+     "stok": 4,
+     "foto": "assets/foto/fig-093-v08.webp",
+     "habis": false,
+     "sku": "FIG09309"
+    },
+    {
+     "nama": "Figure Shuna Seragam Sekolah (Prize C, ±16 cm, Tempest Academy II)",
+     "harga": 445000,
+     "dp": 223000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v09.webp",
+     "habis": false,
+     "sku": "FIG09310"
+    },
+    {
+     "nama": "Figure Rimuru Seragam Sekolah Rok (Last One Prize, ±16 cm, Tempest Academy II)",
+     "harga": 883000,
+     "dp": 442000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v10.webp",
+     "habis": false,
+     "sku": "FIG09311"
+    },
+    {
+     "nama": "Figure Rimuru Tempest (Prize A, Scarlet Bond)",
+     "harga": 650000,
+     "dp": 325000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v11.webp",
+     "habis": false,
+     "sku": "FIG09312"
+    },
+    {
+     "nama": "Figure Benimaru (Prize B, Scarlet Bond)",
+     "harga": 531000,
+     "dp": 266000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v12.webp",
+     "habis": false,
+     "sku": "FIG09313"
+    },
+    {
+     "nama": "Figure Hiiro (Prize C, Scarlet Bond)",
+     "harga": 592000,
+     "dp": 296000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v13.webp",
+     "habis": false,
+     "sku": "FIG09314"
+    },
+    {
+     "nama": "Figure Rimuru Tempest Last One Ver. (Last One Prize, Scarlet Bond)",
+     "harga": 685000,
+     "dp": 343000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v14.webp",
+     "habis": false,
+     "sku": "FIG09315"
+    },
+    {
+     "nama": "Figure Raphael (Prize A, ±16 cm, Haki)",
+     "harga": 435000,
+     "dp": 218000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v15.webp",
+     "habis": false,
+     "sku": "FIG09316"
+    },
+    {
+     "nama": "Figure Demon Lord Rimuru (Prize B, ±16 cm, Haki)",
+     "harga": 470000,
+     "dp": 235000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v16.webp",
+     "habis": false,
+     "sku": "FIG09317"
+    },
+    {
+     "nama": "Figure Raphael Last One Ver. (Last One Prize, ±16 cm, Haki)",
+     "harga": 639000,
+     "dp": 320000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v17.webp",
+     "habis": false,
+     "sku": "FIG09318"
+    },
+    {
+     "nama": "Figure Rimuru Tempest di Takhta (Prize A, ±14 cm, Nova Rimuru Tempest)",
+     "harga": 947000,
+     "dp": 474000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v18.webp",
+     "habis": false,
+     "sku": "FIG09319"
+    },
+    {
+     "nama": "Figure Veldora Tempest (Prize B, ±11 cm, Nova Rimuru Tempest)",
+     "harga": 621000,
+     "dp": 311000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v19.webp",
+     "habis": false,
+     "sku": "FIG09320"
+    },
+    {
+     "nama": "Figure Demon Diablo (Prize C, ±21 cm, Nova Rimuru Tempest)",
+     "harga": 685000,
+     "dp": 343000,
+     "stok": 2,
+     "foto": "assets/foto/fig-093-v20.webp",
+     "habis": false,
+     "sku": "FIG09321"
+    },
+    {
+     "nama": "Figure Rimuru Takhta Emas (Last One Prize, ±14 cm, Nova Rimuru Tempest)",
+     "harga": 1055000,
+     "dp": 528000,
+     "stok": 1,
+     "foto": "assets/foto/fig-093-v21.webp",
+     "habis": false,
+     "sku": "FIG09322"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-093-1.webp",
+    "assets/foto/fig-093-2.webp",
+    "assets/foto/fig-093-3.webp",
+    "assets/foto/fig-093-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09300",
+   "baru": "2026-12-23T14:00"
   }
  ],
  "kloter": [
