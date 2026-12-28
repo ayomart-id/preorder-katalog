@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T16:25",
+ "diperbarui": "2026-12-28T16:40",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -11874,6 +11874,297 @@
    "siapKirim": "",
    "sku": "MER02800",
    "baru": "2026-12-28T16:20"
+  },
+  {
+   "kode": "MER-029",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Gantungan Vision Genshin Impact (Mondstadt, Liyue, Inazuma, Sumeru)",
+   "deskripsi": "Gantungan Vision (Mata Dewa) dari Genshin Impact, terbuat dari logam warna emas dengan permata elemen. Tersedia desain bingkai Mondstadt, Liyue, Inazuma, dan Sumeru dengan pilihan elemen Pyro, Hydro, Anemo, Electro, Dendro, Cryo, dan Geo. Cocok untuk tas atau pajangan. Baru. Pilih wilayah dan elemen di daftar varian.",
+   "harga": 364000,
+   "dp": 182000,
+   "varian": [
+    {
+     "nama": "Gantungan Vision Mondstadt – Anemo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 199,
+     "foto": "assets/foto/mer-029-v00.webp",
+     "habis": false,
+     "sku": "MER02901"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Geo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v01.webp",
+     "habis": false,
+     "sku": "MER02902"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Electro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 199,
+     "foto": "assets/foto/mer-029-v02.webp",
+     "habis": false,
+     "sku": "MER02903"
+    },
+    {
+     "nama": "Gantungan Vision Sumeru – Dendro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 199,
+     "foto": "assets/foto/mer-029-v03.webp",
+     "habis": false,
+     "sku": "MER02904"
+    },
+    {
+     "nama": "Gantungan Vision Mondstadt – Pyro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v04.webp",
+     "habis": false,
+     "sku": "MER02905"
+    },
+    {
+     "nama": "Gantungan Vision Mondstadt – Hydro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v05.webp",
+     "habis": false,
+     "sku": "MER02906"
+    },
+    {
+     "nama": "Gantungan Vision Mondstadt – Electro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v06.webp",
+     "habis": false,
+     "sku": "MER02907"
+    },
+    {
+     "nama": "Gantungan Vision Mondstadt – Dendro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 142,
+     "foto": "assets/foto/mer-029-v07.webp",
+     "habis": false,
+     "sku": "MER02908"
+    },
+    {
+     "nama": "Gantungan Vision Mondstadt – Cryo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 199,
+     "foto": "assets/foto/mer-029-v08.webp",
+     "habis": false,
+     "sku": "MER02909"
+    },
+    {
+     "nama": "Gantungan Vision Mondstadt – Geo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v09.webp",
+     "habis": false,
+     "sku": "MER02910"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Pyro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v10.webp",
+     "habis": false,
+     "sku": "MER02911"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Hydro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v11.webp",
+     "habis": false,
+     "sku": "MER02912"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Anemo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v12.webp",
+     "habis": false,
+     "sku": "MER02913"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Electro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v13.webp",
+     "habis": false,
+     "sku": "MER02914"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Dendro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v14.webp",
+     "habis": false,
+     "sku": "MER02915"
+    },
+    {
+     "nama": "Gantungan Vision Liyue – Cryo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 199,
+     "foto": "assets/foto/mer-029-v15.webp",
+     "habis": false,
+     "sku": "MER02916"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Pyro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v16.webp",
+     "habis": false,
+     "sku": "MER02917"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Hydro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v17.webp",
+     "habis": false,
+     "sku": "MER02918"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Anemo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v18.webp",
+     "habis": false,
+     "sku": "MER02919"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Dendro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v19.webp",
+     "habis": false,
+     "sku": "MER02920"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Cryo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v20.webp",
+     "habis": false,
+     "sku": "MER02921"
+    },
+    {
+     "nama": "Gantungan Vision Inazuma – Geo",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v21.webp",
+     "habis": false,
+     "sku": "MER02922"
+    },
+    {
+     "nama": "Gantungan Vision Sumeru – Pyro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v22.webp",
+     "habis": false,
+     "sku": "MER02923"
+    },
+    {
+     "nama": "Gantungan Vision Sumeru – Hydro",
+     "harga": 364000,
+     "dp": 182000,
+     "stok": 200,
+     "foto": "assets/foto/mer-029-v23.webp",
+     "habis": false,
+     "sku": "MER02924"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-029-1.webp",
+    "assets/foto/mer-029-2.webp",
+    "assets/foto/mer-029-3.webp",
+    "assets/foto/mer-029-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02900",
+   "baru": "2026-12-28T16:40"
+  },
+  {
+   "kode": "FIG-102",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Death Note",
+   "nama": "Koleksi Figure Noodle Stopper Death Note (FuRyu)",
+   "deskripsi": "Prize figure resmi Noodle Stopper dari Death Note produksi FuRyu: Ryuk, Light Yagami, dan L, masing-masing dengan apel merah. Didesain duduk di tepi, bisa dipakai menahan tutup mi cup atau dipajang di tepi rak. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 388000,
+   "dp": 194000,
+   "varian": [
+    {
+     "nama": "Figure Ryuk Noodle Stopper",
+     "harga": 388000,
+     "dp": 194000,
+     "stok": 3,
+     "foto": "assets/foto/fig-102-v00.webp",
+     "habis": false,
+     "sku": "FIG10201"
+    },
+    {
+     "nama": "Figure Light Yagami Noodle Stopper",
+     "harga": 442000,
+     "dp": 221000,
+     "stok": 1,
+     "foto": "assets/foto/fig-102-v01.webp",
+     "habis": false,
+     "sku": "FIG10202"
+    },
+    {
+     "nama": "Figure L (Lawliet) Noodle Stopper",
+     "harga": 442000,
+     "dp": 221000,
+     "stok": 1,
+     "foto": "assets/foto/fig-102-v02.webp",
+     "habis": false,
+     "sku": "FIG10203"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-102-1.webp",
+    "assets/foto/fig-102-2.webp",
+    "assets/foto/fig-102-3.webp",
+    "assets/foto/fig-102-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG10200",
+   "baru": "2026-12-28T16:40"
   }
  ],
  "kloter": [
@@ -12114,6 +12405,11 @@
   },
   {
    "nama": "Sword Art Online",
+   "logo": "",
+   "jenis": "Anime"
+  },
+  {
+   "nama": "Death Note",
    "logo": "",
    "jenis": "Anime"
   }
