@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T15:00",
+ "diperbarui": "2026-12-28T15:05",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -11501,6 +11501,29 @@
    "siapKirim": "",
    "sku": "FIG10000",
    "baru": "2026-12-28T15:00"
+  },
+  {
+   "kode": "FIG-101",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Attack on Titan",
+   "nama": "Figure Reiner Braun Armored Titan GigantiX Attack on Titan (SEGA)",
+   "deskripsi": "Prize figure resmi Reiner Braun dalam wujud Armored Titan dari Attack on Titan, seri GigantiX produksi SEGA yang terkenal dengan ukuran besarnya. Detail kulit lapis baja dan otot dibuat rinci, dalam pose meninju. Tinggi sekitar 25 cm. Cocok dipajang berdampingan dengan GigantiX Eren (Attack Titan). Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 552000,
+   "dp": 276000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-101-1.webp",
+    "assets/foto/fig-101-2.webp",
+    "assets/foto/fig-101-3.webp",
+    "assets/foto/fig-101-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG10100",
+   "baru": "2026-12-28T15:05"
   }
  ],
  "kloter": [
