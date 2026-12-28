@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T15:15",
+ "diperbarui": "2026-12-28T16:20",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -11543,6 +11543,336 @@
    "siapKirim": "",
    "sku": "FIG10100",
    "baru": "2026-12-28T15:05"
+  },
+  {
+   "kode": "MER-028",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Phone Stand Akrilik Genius Invokation TCG Genshin Impact",
+   "deskripsi": "Phone stand akrilik resmi Genshin Impact dari seri turnamen Genius Invokation TCG, dengan artwork kartu karakter dan musuh: Ayaka, Zhongli, Tartaglia, Albedo, Nilou, Itto, Maguu Kenki, Electro Hypostasis, dan lainnya. Bisa dipakai sebagai dudukan HP sekaligus pajangan. Produk resmi berlisensi HoYoverse, baru dan bersegel. Pilih karakter di daftar varian.",
+   "harga": 170000,
+   "dp": 85000,
+   "varian": [
+    {
+     "nama": "Phone Stand Akrilik Diona",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 55,
+     "foto": "assets/foto/mer-028-v01.webp",
+     "habis": false,
+     "sku": "MER02801"
+    },
+    {
+     "nama": "Phone Stand Akrilik Kamisato Ayaka",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 63,
+     "foto": "assets/foto/mer-028-v03.webp",
+     "habis": false,
+     "sku": "MER02802"
+    },
+    {
+     "nama": "Phone Stand Akrilik Jean",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 50,
+     "foto": "assets/foto/mer-028-v10.webp",
+     "habis": false,
+     "sku": "MER02803"
+    },
+    {
+     "nama": "Phone Stand Akrilik Sucrose",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 35,
+     "foto": "assets/foto/mer-028-v11.webp",
+     "habis": false,
+     "sku": "MER02804"
+    },
+    {
+     "nama": "Phone Stand Akrilik Amber",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 48,
+     "foto": "assets/foto/mer-028-v14.webp",
+     "habis": false,
+     "sku": "MER02805"
+    },
+    {
+     "nama": "Phone Stand Akrilik Bennett",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 32,
+     "foto": "assets/foto/mer-028-v15.webp",
+     "habis": false,
+     "sku": "MER02806"
+    },
+    {
+     "nama": "Phone Stand Akrilik Xiangling",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 59,
+     "foto": "assets/foto/mer-028-v18.webp",
+     "habis": false,
+     "sku": "MER02807"
+    },
+    {
+     "nama": "Phone Stand Akrilik Yoimiya",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 22,
+     "foto": "assets/foto/mer-028-v19.webp",
+     "habis": false,
+     "sku": "MER02808"
+    },
+    {
+     "nama": "Phone Stand Akrilik Beidou",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 22,
+     "foto": "assets/foto/mer-028-v22.webp",
+     "habis": false,
+     "sku": "MER02809"
+    },
+    {
+     "nama": "Phone Stand Akrilik Kujou Sara",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 5,
+     "foto": "assets/foto/mer-028-v24.webp",
+     "habis": false,
+     "sku": "MER02810"
+    },
+    {
+     "nama": "Phone Stand Akrilik Barbara",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 33,
+     "foto": "assets/foto/mer-028-v29.webp",
+     "habis": false,
+     "sku": "MER02811"
+    },
+    {
+     "nama": "Phone Stand Akrilik Tartaglia",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v30.webp",
+     "habis": false,
+     "sku": "MER02812"
+    },
+    {
+     "nama": "Phone Stand Akrilik Mona",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 63,
+     "foto": "assets/foto/mer-028-v31.webp",
+     "habis": false,
+     "sku": "MER02813"
+    },
+    {
+     "nama": "Phone Stand Akrilik Xingqiu",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 4,
+     "foto": "assets/foto/mer-028-v34.webp",
+     "habis": false,
+     "sku": "MER02814"
+    },
+    {
+     "nama": "Phone Stand Akrilik Noelle",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 10,
+     "foto": "assets/foto/mer-028-v36.webp",
+     "habis": false,
+     "sku": "MER02815"
+    },
+    {
+     "nama": "Phone Stand Akrilik Zhongli",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 42,
+     "foto": "assets/foto/mer-028-v37.webp",
+     "habis": false,
+     "sku": "MER02816"
+    },
+    {
+     "nama": "Phone Stand Akrilik Arataki Itto",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 87,
+     "foto": "assets/foto/mer-028-v38.webp",
+     "habis": false,
+     "sku": "MER02817"
+    },
+    {
+     "nama": "Phone Stand Akrilik Fatui Cryo Cicin Mage",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 23,
+     "foto": "assets/foto/mer-028-v39.webp",
+     "habis": false,
+     "sku": "MER02818"
+    },
+    {
+     "nama": "Phone Stand Akrilik Fatui Mirror Maiden",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 29,
+     "foto": "assets/foto/mer-028-v40.webp",
+     "habis": false,
+     "sku": "MER02819"
+    },
+    {
+     "nama": "Phone Stand Akrilik Jadeplume Terrorshroom",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 38,
+     "foto": "assets/foto/mer-028-v41.webp",
+     "habis": false,
+     "sku": "MER02820"
+    },
+    {
+     "nama": "Phone Stand Akrilik Rhodeia of Loch",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 22,
+     "foto": "assets/foto/mer-028-v42.webp",
+     "habis": false,
+     "sku": "MER02821"
+    },
+    {
+     "nama": "Phone Stand Akrilik Maguu Kenki",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 32,
+     "foto": "assets/foto/mer-028-v43.webp",
+     "habis": false,
+     "sku": "MER02822"
+    },
+    {
+     "nama": "Phone Stand Akrilik Stonehide Lawachurl",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 39,
+     "foto": "assets/foto/mer-028-v44.webp",
+     "habis": false,
+     "sku": "MER02823"
+    },
+    {
+     "nama": "Phone Stand Akrilik Abyss Lector: Fathomless Flames",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 18,
+     "foto": "assets/foto/mer-028-v45.webp",
+     "habis": false,
+     "sku": "MER02824"
+    },
+    {
+     "nama": "Phone Stand Akrilik Electro Hypostasis",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 43,
+     "foto": "assets/foto/mer-028-v46.webp",
+     "habis": false,
+     "sku": "MER02825"
+    },
+    {
+     "nama": "Phone Stand Akrilik Fatui Pyro Agent",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 33,
+     "foto": "assets/foto/mer-028-v47.webp",
+     "habis": false,
+     "sku": "MER02826"
+    },
+    {
+     "nama": "Phone Stand Akrilik Yanfei",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v49.webp",
+     "habis": false,
+     "sku": "MER02827"
+    },
+    {
+     "nama": "Phone Stand Akrilik Albedo",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 115,
+     "foto": "assets/foto/mer-028-v51.webp",
+     "habis": false,
+     "sku": "MER02828"
+    },
+    {
+     "nama": "Phone Stand Akrilik Qiqi",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v52.webp",
+     "habis": false,
+     "sku": "MER02829"
+    },
+    {
+     "nama": "Phone Stand Akrilik Lisa",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v53.webp",
+     "habis": false,
+     "sku": "MER02830"
+    },
+    {
+     "nama": "Phone Stand Akrilik Dehya",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v55.webp",
+     "habis": false,
+     "sku": "MER02831"
+    },
+    {
+     "nama": "Phone Stand Akrilik Nilou",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v57.webp",
+     "habis": false,
+     "sku": "MER02832"
+    },
+    {
+     "nama": "Phone Stand Akrilik Dori",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v58.webp",
+     "habis": false,
+     "sku": "MER02833"
+    },
+    {
+     "nama": "Phone Stand Akrilik Baizhu",
+     "harga": 170000,
+     "dp": 85000,
+     "stok": 200,
+     "foto": "assets/foto/mer-028-v59.webp",
+     "habis": false,
+     "sku": "MER02834"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-028-v03.webp",
+    "assets/foto/mer-028-v37.webp",
+    "assets/foto/mer-028-v30.webp",
+    "assets/foto/mer-028-v57.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER02800",
+   "baru": "2026-12-28T16:20"
   }
  ],
  "kloter": [
