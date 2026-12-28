@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:50",
+ "diperbarui": "2026-12-28T15:00",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -11319,6 +11319,188 @@
    "siapKirim": "",
    "sku": "FIG09800",
    "baru": "2026-12-23T14:50"
+  },
+  {
+   "kode": "FIG-099",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Figure Itachi Uchiha Noir Edge Collection Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi Itachi Uchiha dari seri Noir Edge Collection Naruto Shippuden produksi Banpresto. Tampil dengan warna hitam-putih dengan aksen merah pada Sharingan dan awan Akatsuki, dalam pose membentuk segel tangan. Tinggi sekitar 23 cm. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli.",
+   "harga": 448000,
+   "dp": 224000,
+   "varian": [],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-099-1.webp",
+    "assets/foto/fig-099-2.webp",
+    "assets/foto/fig-099-3.webp",
+    "assets/foto/fig-099-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG09900",
+   "baru": "2026-12-28T15:00"
+  },
+  {
+   "kode": "FIG-100",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Genshin Impact",
+   "nama": "Blind Box Figure Chibi Fatui Harbingers Genshin Impact (HeyDolls)",
+   "deskripsi": "Figure chibi resmi para Fatui Harbingers dari Genshin Impact, produksi HeyDolls dengan lisensi HoYoverse. Isi seri: Childe, Il Dottore, Sandrone, Pierro, Pantalone, Capitano, Arlecchino, Pulcinella, Columbina, plus secret Scaramouche dan La Signora. Tinggi sekitar 6 sampai 7 cm. Tersedia blind box acak (1, 2, 3 kotak, atau 1 box isi 9) dan figure yang sudah dibuka sehingga karakternya dipastikan. Baru dan original.",
+   "harga": 106000,
+   "dp": 53000,
+   "varian": [
+    {
+     "nama": "Blind Box Fatui Harbingers Chibi (1 kotak acak)",
+     "harga": 181000,
+     "dp": 91000,
+     "stok": 4,
+     "foto": "assets/foto/fig-100-v00.webp",
+     "habis": false,
+     "sku": "FIG10001"
+    },
+    {
+     "nama": "Blind Box Fatui Harbingers Chibi (2 kotak acak)",
+     "harga": 347000,
+     "dp": 174000,
+     "stok": 19,
+     "foto": "assets/foto/fig-100-v01.webp",
+     "habis": false,
+     "sku": "FIG10002"
+    },
+    {
+     "nama": "Blind Box Fatui Harbingers Chibi (3 kotak acak)",
+     "harga": 502000,
+     "dp": 251000,
+     "stok": 8,
+     "foto": "assets/foto/fig-100-v02.webp",
+     "habis": false,
+     "sku": "FIG10003"
+    },
+    {
+     "nama": "Blind Box Fatui Harbingers Chibi (1 box isi 9, peluang secret)",
+     "harga": 1834000,
+     "dp": 917000,
+     "stok": 8,
+     "foto": "assets/foto/fig-100-v03.webp",
+     "habis": false,
+     "sku": "FIG10004"
+    },
+    {
+     "nama": "Figure Chibi Childe / Tartaglia (sudah dibuka, dipastikan)",
+     "harga": 192000,
+     "dp": 96000,
+     "stok": 4,
+     "foto": "assets/foto/fig-100-v04.webp",
+     "habis": false,
+     "sku": "FIG10005"
+    },
+    {
+     "nama": "Figure Chibi Il Dottore (sudah dibuka, dipastikan)",
+     "harga": 360000,
+     "dp": 180000,
+     "stok": 10,
+     "foto": "assets/foto/fig-100-v05.webp",
+     "habis": false,
+     "sku": "FIG10006"
+    },
+    {
+     "nama": "Figure Chibi Sandrone (sudah dibuka, dipastikan)",
+     "harga": 288000,
+     "dp": 144000,
+     "stok": 9,
+     "foto": "assets/foto/fig-100-v06.webp",
+     "habis": false,
+     "sku": "FIG10007"
+    },
+    {
+     "nama": "Figure Chibi Pierro (sudah dibuka, dipastikan)",
+     "harga": 106000,
+     "dp": 53000,
+     "stok": 10,
+     "foto": "assets/foto/fig-100-v07.webp",
+     "habis": false,
+     "sku": "FIG10008"
+    },
+    {
+     "nama": "Figure Chibi Pantalone (sudah dibuka, dipastikan)",
+     "harga": 278000,
+     "dp": 139000,
+     "stok": 7,
+     "foto": "assets/foto/fig-100-v08.webp",
+     "habis": false,
+     "sku": "FIG10009"
+    },
+    {
+     "nama": "Figure Chibi Capitano (sudah dibuka, dipastikan)",
+     "harga": 163000,
+     "dp": 82000,
+     "stok": 9,
+     "foto": "assets/foto/fig-100-v09.webp",
+     "habis": false,
+     "sku": "FIG10010"
+    },
+    {
+     "nama": "Figure Chibi Arlecchino (sudah dibuka, dipastikan)",
+     "harga": 192000,
+     "dp": 96000,
+     "stok": 4,
+     "foto": "assets/foto/fig-100-v10.webp",
+     "habis": false,
+     "sku": "FIG10011"
+    },
+    {
+     "nama": "Figure Chibi Pulcinella (sudah dibuka, dipastikan)",
+     "harga": 134000,
+     "dp": 67000,
+     "stok": 18,
+     "foto": "assets/foto/fig-100-v11.webp",
+     "habis": false,
+     "sku": "FIG10012"
+    },
+    {
+     "nama": "Figure Chibi Columbina (sudah dibuka, dipastikan)",
+     "harga": 263000,
+     "dp": 132000,
+     "stok": 9,
+     "foto": "assets/foto/fig-100-v12.webp",
+     "habis": false,
+     "sku": "FIG10013"
+    },
+    {
+     "nama": "Figure Chibi Scaramouche – Secret Kecil (sudah dibuka, dipastikan)",
+     "harga": 597000,
+     "dp": 299000,
+     "stok": 5,
+     "foto": "assets/foto/fig-100-v13.webp",
+     "habis": false,
+     "sku": "FIG10014"
+    },
+    {
+     "nama": "Figure Chibi La Signora – Secret Besar (sudah dibuka, dipastikan)",
+     "harga": 726000,
+     "dp": 363000,
+     "stok": 1,
+     "foto": "assets/foto/fig-100-v14.webp",
+     "habis": false,
+     "sku": "FIG10015"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-100-1.webp",
+    "assets/foto/fig-100-2.webp",
+    "assets/foto/fig-100-3.webp",
+    "assets/foto/fig-100-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG10000",
+   "baru": "2026-12-28T15:00"
   }
  ],
  "kloter": [
