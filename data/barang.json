@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T16:40",
+ "diperbarui": "2026-12-29T15:20",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12165,6 +12165,57 @@
    "siapKirim": "",
    "sku": "FIG10200",
    "baru": "2026-12-28T16:40"
+  },
+  {
+   "kode": "MER-030",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Boneka Plush Seragam Akademiya Genshin Impact (Kaveh, Alhaitham, Wanderer)",
+   "deskripsi": "Boneka plush resmi Genshin Impact dengan kostum seragam pelajar Akademiya lengkap dengan baret: Kaveh, Alhaitham, dan Wanderer. Pakaiannya bisa dilepas-pasang (dress-up). Lembut dan cocok untuk koleksi atau hadiah. Produk resmi berlisensi HoYoverse, baru dan bersegel. Pilih karakter di daftar varian.",
+   "harga": 581000,
+   "dp": 291000,
+   "varian": [
+    {
+     "nama": "Boneka Plush Kaveh",
+     "harga": 581000,
+     "dp": 291000,
+     "stok": 17,
+     "foto": "assets/foto/mer-030-v00.webp",
+     "habis": false,
+     "sku": "MER03001"
+    },
+    {
+     "nama": "Boneka Plush Alhaitham",
+     "harga": 581000,
+     "dp": 291000,
+     "stok": 20,
+     "foto": "assets/foto/mer-030-v01.webp",
+     "habis": false,
+     "sku": "MER03002"
+    },
+    {
+     "nama": "Boneka Plush Wanderer",
+     "harga": 581000,
+     "dp": 291000,
+     "stok": 27,
+     "foto": "assets/foto/mer-030-v02.webp",
+     "habis": false,
+     "sku": "MER03003"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-030-1.webp",
+    "assets/foto/mer-030-2.webp",
+    "assets/foto/mer-030-3.webp",
+    "assets/foto/mer-030-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER03000",
+   "baru": "2026-12-29T15:20"
   }
  ],
  "kloter": [
