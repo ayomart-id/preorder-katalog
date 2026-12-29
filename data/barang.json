@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T16:05",
+ "diperbarui": "2026-12-29T16:20",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12564,6 +12564,75 @@
    "siapKirim": "",
    "sku": "FIG10300",
    "baru": "2026-12-29T16:05"
+  },
+  {
+   "kode": "FIG-104",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Koleksi Figure Lima Kage (Gokage) Naruto Shippuden (Banpresto)",
+   "deskripsi": "Prize figure resmi kelima Kage dari Naruto Shippuden produksi Banpresto: Onoki (Tsuchikage), Mei Terumi (Mizukage), Gaara (Kazekage), Tsunade (Hokage), dan A (Raikage). Masing-masing berdiri di atas alas bertuliskan kanji desanya, sehingga kelimanya cocok dipajang berjajar. Sudah dicat dan siap dipajang. Baru dan masih dalam box asli. Stok 1 per figure. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 276000,
+   "dp": 138000,
+   "varian": [
+    {
+     "nama": "Figure Onoki – Tsuchikage (±14 cm)",
+     "harga": 286000,
+     "dp": 143000,
+     "stok": 1,
+     "foto": "assets/foto/fig-104-v00.webp",
+     "habis": false,
+     "sku": "FIG10401"
+    },
+    {
+     "nama": "Figure Mei Terumi – Mizukage (±18 cm)",
+     "harga": 276000,
+     "dp": 138000,
+     "stok": 1,
+     "foto": "assets/foto/fig-104-v01.webp",
+     "habis": false,
+     "sku": "FIG10402"
+    },
+    {
+     "nama": "Figure Gaara – Kazekage",
+     "harga": 419000,
+     "dp": 210000,
+     "stok": 1,
+     "foto": "assets/foto/fig-104-v02.webp",
+     "habis": false,
+     "sku": "FIG10403"
+    },
+    {
+     "nama": "Figure Tsunade – Hokage (±17 cm)",
+     "harga": 333000,
+     "dp": 167000,
+     "stok": 1,
+     "foto": "assets/foto/fig-104-v03.webp",
+     "habis": false,
+     "sku": "FIG10404"
+    },
+    {
+     "nama": "Figure A – Raikage (±20 cm)",
+     "harga": 329000,
+     "dp": 165000,
+     "stok": 1,
+     "foto": "assets/foto/fig-104-v04.webp",
+     "habis": false,
+     "sku": "FIG10405"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-104-1.webp",
+    "assets/foto/fig-104-2.webp",
+    "assets/foto/fig-104-3.webp",
+    "assets/foto/fig-104-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG10400",
+   "baru": "2026-12-29T16:20"
   }
  ],
  "kloter": [
