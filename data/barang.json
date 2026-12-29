@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T15:20",
+ "diperbarui": "2026-12-29T15:30",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12216,6 +12216,93 @@
    "siapKirim": "",
    "sku": "MER03000",
    "baru": "2026-12-29T15:20"
+  },
+  {
+   "kode": "MER-031",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Koleksi Merchandise Snezhnaya Genshin Impact (Badge & Gantungan Akrilik)",
+   "deskripsi": "Merchandise resmi Genshin Impact bertema Snezhnaya: badge kaleng Alyosha, Sandrone, Pantalone, Mitya, dan Odette dengan nama berefek hologram, serta gantungan akrilik Odette dan Tartaglia. Produk resmi berlisensi HoYoverse, baru dan bersegel. Stok tiap item terbatas. Harga berbeda per item; pilih di daftar varian.",
+   "harga": 73000,
+   "dp": 37000,
+   "varian": [
+    {
+     "nama": "Badge Alyosha",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 9,
+     "foto": "assets/foto/mer-031-v00.webp",
+     "habis": false,
+     "sku": "MER03101"
+    },
+    {
+     "nama": "Badge Sandrone",
+     "harga": 87000,
+     "dp": 44000,
+     "stok": 21,
+     "foto": "assets/foto/mer-031-v01.webp",
+     "habis": false,
+     "sku": "MER03102"
+    },
+    {
+     "nama": "Badge Pantalone",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 9,
+     "foto": "assets/foto/mer-031-v02.webp",
+     "habis": false,
+     "sku": "MER03103"
+    },
+    {
+     "nama": "Badge Mitya",
+     "harga": 87000,
+     "dp": 44000,
+     "stok": 19,
+     "foto": "assets/foto/mer-031-v03.webp",
+     "habis": false,
+     "sku": "MER03104"
+    },
+    {
+     "nama": "Badge Odette",
+     "harga": 87000,
+     "dp": 44000,
+     "stok": 17,
+     "foto": "assets/foto/mer-031-v04.webp",
+     "habis": false,
+     "sku": "MER03105"
+    },
+    {
+     "nama": "Gantungan Akrilik Odette",
+     "harga": 195000,
+     "dp": 98000,
+     "stok": 5,
+     "foto": "assets/foto/mer-031-v05.webp",
+     "habis": false,
+     "sku": "MER03106"
+    },
+    {
+     "nama": "Gantungan Akrilik Tartaglia",
+     "harga": 156000,
+     "dp": 78000,
+     "stok": 10,
+     "foto": "assets/foto/mer-031-v06.webp",
+     "habis": false,
+     "sku": "MER03107"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-031-1.webp",
+    "assets/foto/mer-031-2.webp",
+    "assets/foto/mer-031-3.webp",
+    "assets/foto/mer-031-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER03100",
+   "baru": "2026-12-29T15:30"
   }
  ],
  "kloter": [
