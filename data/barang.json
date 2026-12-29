@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T15:50",
+ "diperbarui": "2026-12-29T16:05",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12441,6 +12441,129 @@
    "siapKirim": "",
    "sku": "MER03300",
    "baru": "2026-12-29T15:50"
+  },
+  {
+   "kode": "FIG-103",
+   "status": "Tayang",
+   "kategori": "Figure",
+   "ip": "Naruto",
+   "nama": "Koleksi Figure Memorable Saga Naruto (Banpresto)",
+   "deskripsi": "Kumpulan prize figure resmi seri Memorable Saga dari Naruto produksi Banpresto, menampilkan adegan ikonik: Itachi dengan bulan darah, Naruto Sage Mode, Naruto mode Kyuubi, Naruto edisi 20th Anniversary, Choji, Haku, Shikamaru, Neji, Rock Lee, dan Zabuza, plus Gaara VIBRATION STARS II. Masih dalam box asli. Stok 1 per figure. Harga berbeda per figure; pilih di daftar varian.",
+   "harga": 358000,
+   "dp": 179000,
+   "varian": [
+    {
+     "nama": "Figure Itachi Uchiha Memorable Saga (Bulan Darah)",
+     "harga": 1096000,
+     "dp": 548000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v00.webp",
+     "habis": false,
+     "sku": "FIG10301"
+    },
+    {
+     "nama": "Figure Naruto Uzumaki Sage Mode Memorable Saga Special",
+     "harga": 537000,
+     "dp": 269000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v01.webp",
+     "habis": false,
+     "sku": "FIG10302"
+    },
+    {
+     "nama": "Figure Naruto Uzumaki II Memorable Saga (Mode Kyuubi)",
+     "harga": 896000,
+     "dp": 448000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v03.webp",
+     "habis": false,
+     "sku": "FIG10303"
+    },
+    {
+     "nama": "Figure Choji Akimichi Memorable Saga",
+     "harga": 448000,
+     "dp": 224000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v04.webp",
+     "habis": false,
+     "sku": "FIG10304"
+    },
+    {
+     "nama": "Figure Haku Memorable Saga",
+     "harga": 1028000,
+     "dp": 514000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v05.webp",
+     "habis": false,
+     "sku": "FIG10305"
+    },
+    {
+     "nama": "Figure Shikamaru Nara Memorable Saga",
+     "harga": 960000,
+     "dp": 480000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v06.webp",
+     "habis": false,
+     "sku": "FIG10306"
+    },
+    {
+     "nama": "Figure Neji Hyuga Memorable Saga",
+     "harga": 788000,
+     "dp": 394000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v07.webp",
+     "habis": false,
+     "sku": "FIG10307"
+    },
+    {
+     "nama": "Figure Rock Lee Memorable Saga",
+     "harga": 573000,
+     "dp": 287000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v08.webp",
+     "habis": false,
+     "sku": "FIG10308"
+    },
+    {
+     "nama": "Figure Zabuza Momochi Memorable Saga",
+     "harga": 552000,
+     "dp": 276000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v09.webp",
+     "habis": false,
+     "sku": "FIG10309"
+    },
+    {
+     "nama": "Figure Naruto Uzumaki Memorable Saga (Edisi 20th Anniversary)",
+     "harga": 924000,
+     "dp": 462000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v11.webp",
+     "habis": false,
+     "sku": "FIG10310"
+    },
+    {
+     "nama": "Figure Gaara VIBRATION STARS II",
+     "harga": 358000,
+     "dp": 179000,
+     "stok": 1,
+     "foto": "assets/foto/fig-103-v12.webp",
+     "habis": false,
+     "sku": "FIG10311"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/fig-103-v00.webp",
+    "assets/foto/fig-103-v03.webp",
+    "assets/foto/fig-103-v05.webp",
+    "assets/foto/fig-103-v12.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "FIG10300",
+   "baru": "2026-12-29T16:05"
   }
  ],
  "kloter": [
