@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T15:40",
+ "diperbarui": "2026-12-29T15:50",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12390,6 +12390,57 @@
    "siapKirim": "",
    "sku": "MER03200",
    "baru": "2026-12-29T15:40"
+  },
+  {
+   "kode": "MER-033",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Gantungan Plush Kostum Musim Dingin Genshin Impact (Zhongli, Tartaglia, Citlali)",
+   "deskripsi": "Gantungan boneka plush resmi Genshin Impact seri musim dingin di rumah: Zhongli berkostum rusa, Tartaglia berkostum paus biru, dan Citlali berkostum ungu. Lembut, dengan gantungan cincin untuk tas. Produk resmi berlisensi HoYoverse, baru dan bersegel. Stok sangat terbatas (1 per karakter). Pilih karakter di daftar varian.",
+   "harga": 594000,
+   "dp": 297000,
+   "varian": [
+    {
+     "nama": "Gantungan Plush Zhongli",
+     "harga": 594000,
+     "dp": 297000,
+     "stok": 1,
+     "foto": "assets/foto/mer-033-v00.webp",
+     "habis": false,
+     "sku": "MER03301"
+    },
+    {
+     "nama": "Gantungan Plush Tartaglia",
+     "harga": 594000,
+     "dp": 297000,
+     "stok": 1,
+     "foto": "assets/foto/mer-033-v01.webp",
+     "habis": false,
+     "sku": "MER03302"
+    },
+    {
+     "nama": "Gantungan Plush Citlali",
+     "harga": 594000,
+     "dp": 297000,
+     "stok": 1,
+     "foto": "assets/foto/mer-033-v02.webp",
+     "habis": false,
+     "sku": "MER03303"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-033-1.webp",
+    "assets/foto/mer-033-2.webp",
+    "assets/foto/mer-033-3.webp",
+    "assets/foto/mer-033-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER03300",
+   "baru": "2026-12-29T15:50"
   }
  ],
  "kloter": [
