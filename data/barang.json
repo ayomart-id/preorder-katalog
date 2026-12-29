@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T15:30",
+ "diperbarui": "2026-12-29T15:40",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12303,6 +12303,93 @@
    "siapKirim": "",
    "sku": "MER03100",
    "baru": "2026-12-29T15:30"
+  },
+  {
+   "kode": "MER-032",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "Genshin Impact",
+   "nama": "Merchandise Sandrone \"What Reflects Itself in Mirror Water\" Genshin Impact",
+   "deskripsi": "Merchandise resmi Genshin Impact seri Sandrone \"What Reflects Itself in Mirror Water\": badge kaleng 5 desain, kartu pos dengan bingkai berdiri, dan set kartu pos isi 5. Artwork bernuansa biru malam dengan nama Sandrone berefek hologram. Produk resmi berlisensi HoYoverse, baru dan bersegel. Harga berbeda per item; pilih di daftar varian.",
+   "harga": 73000,
+   "dp": 37000,
+   "varian": [
+    {
+     "nama": "Badge Sandrone Desain A",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 14,
+     "foto": "assets/foto/mer-032-v00.webp",
+     "habis": false,
+     "sku": "MER03201"
+    },
+    {
+     "nama": "Badge Sandrone Desain B",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 10,
+     "foto": "assets/foto/mer-032-v01.webp",
+     "habis": false,
+     "sku": "MER03202"
+    },
+    {
+     "nama": "Badge Sandrone Desain C",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 13,
+     "foto": "assets/foto/mer-032-v02.webp",
+     "habis": false,
+     "sku": "MER03203"
+    },
+    {
+     "nama": "Badge Sandrone Desain D",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 14,
+     "foto": "assets/foto/mer-032-v03.webp",
+     "habis": false,
+     "sku": "MER03204"
+    },
+    {
+     "nama": "Badge Sandrone Desain E",
+     "harga": 73000,
+     "dp": 37000,
+     "stok": 16,
+     "foto": "assets/foto/mer-032-v04.webp",
+     "habis": false,
+     "sku": "MER03205"
+    },
+    {
+     "nama": "Kartu Pos dengan Bingkai Berdiri Sandrone",
+     "harga": 138000,
+     "dp": 69000,
+     "stok": 10,
+     "foto": "assets/foto/mer-032-v05.webp",
+     "habis": false,
+     "sku": "MER03206"
+    },
+    {
+     "nama": "Set Kartu Pos Sandrone (isi 5)",
+     "harga": 138000,
+     "dp": 69000,
+     "stok": 9,
+     "foto": "assets/foto/mer-032-v06.webp",
+     "habis": false,
+     "sku": "MER03207"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-032-1.webp",
+    "assets/foto/mer-032-2.webp",
+    "assets/foto/mer-032-3.webp",
+    "assets/foto/mer-032-4.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER03200",
+   "baru": "2026-12-29T15:40"
   }
  ],
  "kloter": [
