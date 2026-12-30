@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-29T16:20",
+ "diperbarui": "2026-12-30T16:40",
  "toko": {
   "nama": "Ayomart",
   "wa": "6285285390206",
@@ -12633,6 +12633,130 @@
    "siapKirim": "",
    "sku": "FIG10400",
    "baru": "2026-12-29T16:20"
+  },
+  {
+   "kode": "MER-034",
+   "status": "Tayang",
+   "kategori": "Merchandise",
+   "ip": "The Quintessential Quintuplets",
+   "nama": "Boneka Plush Telinga Kucing The Quintessential Quintuplets (Taito)",
+   "deskripsi": "Boneka plush resmi Taito dari film The Quintessential Quintuplets: kelima saudari Nakano (Ichika, Nino, Miku, Yotsuba, Itsuki) dengan telinga kucing dan seragam sekolah. Untuk boneka ukuran biasa, tiap karakter punya 2 desain wajah dan yang dikirim acak 1 dari 2 (lihat foto). Tersedia juga versi gantungan kecil. Barang baru, produk Jepang. Harga berbeda per varian; pilih di daftar varian.",
+   "harga": 367000,
+   "dp": 184000,
+   "varian": [
+    {
+     "nama": "Ichika – Boneka plush telinga kucing (acak 1 dari 2 desain)",
+     "harga": 764000,
+     "dp": 382000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v00.webp",
+     "habis": false,
+     "sku": "MER03401"
+    },
+    {
+     "nama": "Nino – Boneka plush telinga kucing (acak 1 dari 2 desain)",
+     "harga": 1187000,
+     "dp": 594000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v01.webp",
+     "habis": false,
+     "sku": "MER03402"
+    },
+    {
+     "nama": "Miku – Boneka plush telinga kucing (acak 1 dari 2 desain)",
+     "harga": 1481000,
+     "dp": 741000,
+     "stok": 3,
+     "foto": "assets/foto/mer-034-v02.webp",
+     "habis": false,
+     "sku": "MER03403"
+    },
+    {
+     "nama": "Yotsuba – Boneka plush telinga kucing (acak 1 dari 2 desain)",
+     "harga": 1194000,
+     "dp": 597000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v03.webp",
+     "habis": false,
+     "sku": "MER03404"
+    },
+    {
+     "nama": "Itsuki – Boneka plush telinga kucing (acak 1 dari 2 desain)",
+     "harga": 1194000,
+     "dp": 597000,
+     "stok": 2,
+     "foto": "assets/foto/mer-034-v04.webp",
+     "habis": false,
+     "sku": "MER03405"
+    },
+    {
+     "nama": "Itsuki – Boneka plush telinga kucing, tanpa tag (desain mengedip)",
+     "harga": 829000,
+     "dp": 415000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v05.webp",
+     "habis": false,
+     "sku": "MER03406"
+    },
+    {
+     "nama": "Ichika – Gantungan plush kecil telinga kucing",
+     "harga": 367000,
+     "dp": 184000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v00.webp",
+     "habis": false,
+     "sku": "MER03407"
+    },
+    {
+     "nama": "Nino – Gantungan plush kecil telinga kucing",
+     "harga": 654000,
+     "dp": 327000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v01.webp",
+     "habis": false,
+     "sku": "MER03408"
+    },
+    {
+     "nama": "Miku – Gantungan plush kecil telinga kucing",
+     "harga": 797000,
+     "dp": 399000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v02.webp",
+     "habis": false,
+     "sku": "MER03409"
+    },
+    {
+     "nama": "Yotsuba – Gantungan plush kecil telinga kucing",
+     "harga": 511000,
+     "dp": 256000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v03.webp",
+     "habis": false,
+     "sku": "MER03410"
+    },
+    {
+     "nama": "Itsuki – Gantungan plush kecil telinga kucing",
+     "harga": 511000,
+     "dp": 256000,
+     "stok": 1,
+     "foto": "assets/foto/mer-034-v04.webp",
+     "habis": false,
+     "sku": "MER03411"
+    }
+   ],
+   "kuota": null,
+   "terisi": 0,
+   "foto": [
+    "assets/foto/mer-034-1.webp",
+    "assets/foto/mer-034-2.webp",
+    "assets/foto/mer-034-3.webp",
+    "assets/foto/mer-034-4.webp",
+    "assets/foto/mer-034-5.webp"
+   ],
+   "catatan": "",
+   "siapKirim": "",
+   "sku": "MER03400",
+   "baru": "2026-12-30T16:40"
   }
  ],
  "kloter": [
